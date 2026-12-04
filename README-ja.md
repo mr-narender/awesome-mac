@@ -48,6 +48,7 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">私のアプリ</a>を使うことも、<a href="https://wangchujiang.com/#/sponsor" target="_blank">支援</a>する方法のひとつです:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -247,6 +248,7 @@ Awesome Mac
 * [Downright](https://downright.cc/) - 普通のファイルをそのまま開ける、ネイティブでオープンソースのMarkdownリーダー兼エディタ。Quick LookプレビューとFinderサムネイルに対応し、他のアプリやエージェントがファイルを変更するとライブで更新。 [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - ライブプレビュー付きのミニマルなMarkdownエディタ。既存ファイルをそのまま編集でき、保管庫不要。 [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE]
 * [EME](https://github.com/egoist/eme) - Chromeのようなインターフェースを持つオープンソースMarkdownエディタ。 ![][OSS]
+* [Glim](https://github.com/glimapp/glim) - Markdownの図表・数式、文書やデータのプレビュー、基本的なテキスト編集に対応したオープンソースのファイルビューア。 [![][OSS]](https://github.com/glimapp/glim) ![][FREE]
 * [iA Writer](https://ia.net/writer/) - シンプルさとデザインを重視したライティングアプリ。
 * [Imark](https://github.com/migsilva89/imark) - コメントをHTMLコメントとしてドキュメント自体に保存するオープンソースのMarkdownビューア。 [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 選択したノートからWikiを作成し、AIの回答から原文を参照できるオープンソースのMarkdownワークスペース（Apple Silicon向けのソースプレビュー）。 [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
@@ -288,7 +290,7 @@ Awesome Mac
 * [Inkdrop](https://www.inkdrop.info/) - Electron上に構築されたMarkdown愛好者のためのノートブックアプリ。
 * [Joplin](https://joplinapp.org/) - Markdownサポートとタスク管理機能を備えたクロスプラットフォームオープンソースメモアプリ。 [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
 * [Knopo](https://github.com/alkalim/Knopo) - ノートをプレーンMarkdownファイルとして保存するmacOSネイティブのローカルファーストアウトライナー。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
-* [Knovum](https://github.com/madebyzan/knovum) - 埋め込みLanceDBベクトル検索、無限キャンバス、デバイス内Whisper文字起こしを備えたローカルファースト2D空間AIナレッジスペース。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
+* [Knovum](https://github.com/madebyzan/knovum) - 知っていることを結びつけ、次の創作につなげる、ローカルファーストの AI ナレッジワークスペース。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - デバイス間のエンドツーエンド暗号化同期に対応した、Rust製のオフラインファーストなオープンソースのノート・ドキュメント用ワークスペース。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [Logseq](https://logseq.com/) - プライバシー重視のオープンソースナレッジベース。 [![OSS][OSS Icon]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
@@ -479,6 +481,7 @@ Awesome Mac
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android エミュレーターと端末、iOS シミュレーターと iPhone を並べてミラーリング・操作・テストできるツール。 [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - 開発者向けのプロセス・ポートモニター。開発サーバー、ポート、プロジェクト、コンテナ、データベースを一覧表示し、起動や停止ができます。 [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - ファイルの視覚的な比較とマージを行うアプリケーション。 ![][FREE]
+* [EasyAlias](https://easyalias.org) - スケジュール実行とグローバルホットキーに対応した、シェルエイリアスと複数ステップのターミナル自動化を管理するオープンソースツール。 [![][OSS]](https://github.com/hannesgnann-hub/easyalias) ![][FREE] [![][APP]](https://apps.apple.com/app/easyalias/id6794944241)
 * [Eleven](https://github.com/Zfinix/eleven) - AI エージェントがバイナリ、Android アプリ、GPU カーネルを読み取り、リネームし、パッチを当てるオープンソースのリバースエンジニアリングアプリ。 [![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
 * [EnvPane](https://github.com/hschmidt/EnvPane) - 環境変数用のOS Xプリファレンスペイン。 [![][OSS] ![][FREE]](https://github.com/hschmidt/EnvPane)
 * [FinderGo](https://github.com/onmyway133/FinderGo) - Finderからターミナルを素早く開く。 [![][FREE] ![][OSS]](https://github.com/onmyway133/FinderGo)
@@ -489,6 +492,7 @@ Awesome Mac
 * [Gas Mask](https://github.com/2ndalpha/gasmask) - Mac OS X用のシンプルなhostsファイルマネージャー。 [![][OSS] ![][FREE]](https://github.com/2ndalpha/gasmask)
 * [Gemini](https://macpaw.com/gemini) - インテリジェントな重複ファイル検索ツール。
 * [GraphCode](https://graphcode.app) - コーディングエージェントのセッションをグラフとして実行。各ノードは実行中に接続できるライブターミナル、各エッジは無人で発火するハンドオフ。Claude Code、Copilot CLI、Codex に対応。![][FREE]
+* [Helmr](https://neelrocketbots.github.io/helmr/) - プライベートリポジトリ用のGitHub Actionsセルフホストランナーをセットアップ・監視・修復するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 高速で賢いオープンソースのHexエディター。 [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE] [![][APP]](https://apps.apple.com/app/hex-fiend/id1342896380?platform=mac)
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - hostsファイルを管理するためのシステム環境設定パネル。 [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
 * [Icon Preview](https://sindresorhus.com/icon-preview) - アプリアイコンとメニューバーアイコンをプレビューできるツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6480373509?platform=mac)
@@ -614,6 +618,7 @@ Awesome Mac
 
 ### バージョン管理
 
+* [Branchline](https://vladboyarinov1.github.io/branchline/) - 差分のレビューとプッシュ前のコミット確認ができるネイティブ Git クライアント。 [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 美しいインターフェースを備えた強力なバージョン管理ツール。
 * [Fork](https://git-fork.com/) - Mac用の高速でフレンドリーなGitクライアント。
 * [Git Cola](https://git-cola.github.io/) - 強力で高速、軽量でフレンドリーなGit GUI。カフェイン中毒のユーザー向け。 ![][OSS]
@@ -715,6 +720,7 @@ Awesome Mac
 
 * [alacritty](https://github.com/jwilm/alacritty) - クロスプラットフォームでGPUアクセラレーションに対応したターミナルエミュレーター。 [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 複数プロバイダープロファイルと音声入力に対応したAIネイティブのターミナルエミュレーター。 [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
+* [C2D Terminal](https://c2dterminal.com) - Claude Code を本物のターミナルで実行し、エディタ、ファイルエクスプローラー、Git パネルを並べて使えるネイティブ macOS ワークスペース。 [![][OSS]](https://github.com/cemozbeyy/c2d-terminal) ![][FREE] ![][NAT]
 * [Calyx](https://github.com/yuuichieguchi/Calyx) - コーディングエージェントを並列に実行・管理するためのネイティブ macOS ターミナル。 [![][OSS]](https://github.com/yuuichieguchi/Calyx) ![][FREE]
 * [ClaudeTTY](https://github.com/aqilc/ClaudeTTY) - アプリを終了しても各タブが動き続ける、大量の Claude Code を同時に実行するためのネイティブ macOS ターミナル。 [![][OSS]](https://github.com/aqilc/ClaudeTTY) ![][FREE]
 * [Command Book](https://commandbookapp.com) - 長時間実行されるターミナルコマンド用のターミナルコンパニオン（フリーミアム）。
@@ -882,6 +888,7 @@ Awesome Mac
 * [Screenize](https://syi0808.github.io/screenize/) - 自動ズーム、カーソル効果、タイムライン編集に対応したオープンソース画面録画ツール。 [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
 * [Screenpipe](https://github.com/screenpipe/screenpipe) - ソースコードを公開する画面・音声記録ツールで、ローカル履歴の検索、任意のクラウドAI処理、無料・有料プランに対応。
 * [Snagit](https://www.techsmith.com/screen-capture.html) - 画面キャプチャおよび録画ソフトウェア。シンプルで強力。
+* [StepCast](https://stepcast.meloza.app) - クリック操作を自動で記録し、インタラクティブなHTMLガイド、Markdown手順書、機密情報をマスクしたスクリーンショットを生成するメニューバーアプリ。ローカル検索可能な知識庫を備え、無料・有料プランに対応。 [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - スマートズーム、字幕、AIボイスオーバーに対応した画面録画ツール。
 * [TinyRecorder](https://www.tinyrecorder.app/ja/) - 画面、ウインドウ、アプリ、システム音声、接続した iPhone や iPad を録画できる軽量な画面録画ツールで、メンテナンスが続く QuickRecorder のフォーク。 [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
 * [Zappy](https://zapier.com/zappy) - スクリーンショットと画面録画を1つにまとめたアプリ。シンプルな編集ツールを内蔵。
@@ -940,6 +947,8 @@ Awesome Mac
 
 ## AIツール
 
+* [AccordAgents](https://accordagents.com/) - Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。 [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
+* [Agent Duel](https://agentduel.com) - AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - チームメッセージ、タスクボード、コードレビューを通じて自律型 AI コーディングエージェントを連携させるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - AIコーディングエージェントのセッション、コスト、トークン、遅延、ツール失敗、健全性、差分を確認できるローカルファーストTUI。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - Claude、Codex、Copilot、Gemini CLI、Cursor の使用量上限を表示し、実行中のエージェントセッションを一覧にして、権限リクエストに通知から応答できるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
@@ -966,6 +975,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Claude Code向けのメニューバー型ブロックピッカーおよびセッションブラウザ。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 複数の大規模言語モデル（LLM）プロバイダーをサポートするデスクトップクライアント。 [![][OSS] ![][FREE]](https://github.com/CherryHQ/cherry-studio)
 * [Chatbox](https://chatboxai.app) - AIモデル/LLM（GPT、Claude、Gemini、Ollama...）向けのユーザーフレンドリーなデスクトップクライアントアプリ。 [![][OSS] ![][FREE]](https://github.com/chatboxai/chatbox)
+* [CodePad](https://github.com/Himanshu8881212/codepad) - Xbox や PlayStation のコントローラーで Claude Code、Codex、OpenCode、Pi を操作でき、音声入力をデバイス上で処理するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - ログイン不要でOpenAI CodexとClaude Codeの使用状況を表示。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [Cove](https://huyanxius.github.io/Cove/) - Claude Code と Codex 向けのネイティブ入力欄、セッションサイドバー、差分ビューアを備えた、Apple Silicon 用のオープンソースプレビュー版。 [![][OSS]](https://github.com/huyanxius/Cove) ![][FREE]
 * [CoWork OS](https://coworkosapp.com) - 自分のAPIキーやローカルモデルで動く、ファイル・ブラウザ・チャットアプリの作業をこなすオープンソースのデスクトップAIエージェント。 [![][OSS]](https://github.com/CoWork-OS/CoWork-OS) ![][FREE]
@@ -973,6 +983,7 @@ Awesome Mac
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 複数のデータベースを、読み取り専用保護と監査を備えた単一のアクセスポイントに集約し、AIエージェントに提供するオープンソースのデスクトップ向けデータベースMCPゲートウェイ。 [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - DeepSeek Harnessを基盤とし、Webサイト上のタスク向けにWebMCPツールを作成・再利用できるデスクトップAIワークスペース。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Enconvo](https://www.enconvo.com/ja) - 画面を理解し、さまざまなアプリで作業をこなすAIエージェント。
+* [Even](https://even.dev) - Claude Code、Codex、opencode、Grokを実際のターミナルペインで実行し、エージェントごとに独立したGit worktreeを使い、エージェントがMCP経由で操作できるブラウザを内蔵したデスクトップワークスペース。 ![][FREE]
 * [Fazm](https://fazm.ai) - アプリ、ファイル、ワークフローを音声で操作できるオープンソースのAIエージェント。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - 1つのワークスペースで複数のClaude Codeとシェルセッションを並列実行できるターミナルマルチプレクサ。 [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - 各種アプリでモデルとコンテキストを使えるAIアシスタント。
@@ -1235,6 +1246,7 @@ Awesome Mac
 * [Shiyin](https://shiyin.weibuilds.com) - 会議を録音してデバイス上で文字起こしし、話者を識別して、手持ちの Claude や ChatGPT のサブスクリプションでタイムスタンプ付きの議事録を作るオープンソースのレコーダー。 [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
 * [Stargate DAW](https://github.com/stargatedaw/stargate) - オールインワンのデジタルオーディオワークステーション（DAW）およびプラグインスイート。 [![][OSS]](https://github.com/aria2) ![][FREE]
 * [Stelix](https://getstelix.com) - Mac向けのリアルタイムステム分離：あらゆるアプリで再生中の音声をボーカル、ドラム、ベース、その他に分け、各パートの音量調整や単独再生ができ、すべてデバイス上で動作する。 [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
+* [Stenografista](https://github.com/pantafive/stenografista) - あらゆるアプリの通話を録音し、デバイス上で文字起こし、話者の識別、要約を行う通話レコーダーで、全文検索と AI エージェント向けのローカル MCP サーバーを備える。 [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - 無料のオープンソース全体音声向けパラメトリックEQで、AutoEQプリセット、聴力キャリブレーション、リアルタイム可視化に対応。 [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
 * [Tingo](https://github.com/tancheng33/tingo) - あらゆる通話を録音し、デバイス上で文字起こしと話者分離を行い、好きな LLM で各項目が元の音声にリンクされた議事録を作るオープンソースの会議メモアプリ。 [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [Utter](https://github.com/h3x-levi/Utter) - whisper.cpp と Metal を活用した完全ローカルな音声入力・会議書き起こしツール。 [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
@@ -1262,6 +1274,7 @@ Awesome Mac
 * [Swads](https://swads.app/) - Synology Download Stationクライアント。モダンでネイティブ、直感的に再設計。
 * [TBD](https://tbd.yt/) - 同じWi-Fi上のスマートフォンからも操作できる、yt-dlpベースのオープンソースYouTube動画・音声ダウンローダー。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 高速で簡単、無料のBitTorrentクライアント。 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
+* [VODForge](https://getvodforge.com/?ref=awesome-mac) - YouTubeの動画と音声をダウンロードし、メディアライブラリを閲覧できるオープンソースツール。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 主要サイトから動画や音声を保存できるメディアダウンローダー。 ![][FREE]
 * [You-Get](https://you-get.org/) - Webからメディアコンテンツ（ビデオ、オーディオ、画像）をダウンロードするための小さなコマンドラインユーティリティ。 [![][OSS]](https://github.com/soimort/you-get) ![][FREE]
 * [youtube-dl](https://github.com/rg3/youtube-dl/) - YouTube.comおよびその他のビデオサイトからビデオをダウンロードするコマンドラインプログラム [![][OSS]](https://github.com/rg3/youtube-dl/) ![][FREE]
@@ -1367,6 +1380,7 @@ Awesome Mac
 * [Yalqen](https://yalqen.com/) - 垂直タブ、キーボード中心のコマンドバー、組み込みの開発者ツール、広告とトラッカーのブロック機能を備えた、開発者向けのオープンソースChromiumブラウザ。 [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - Yandexによるコンピューター用の高速でセキュアなブラウザ。 ![][FREE]
 * [Zen](https://zen-browser.app/) - 美しくデザインされた、プライバシー重視で機能豊富なブラウザ ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
+* [Zigzag](https://zigzagbrowser.com/) - Safari と同じ WebKit を使った軽量なネイティブブラウザ。サイドバーのタブをスペースで整理でき、分割表示、Arc からの読み込み、Chrome と Firefox の拡張機能に対応。 [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 
 ## 翻訳ツール
 
@@ -1384,6 +1398,7 @@ Awesome Mac
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - AIモデルを使った翻訳アプリ兼ブラウザ拡張。 [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 画面領域キャプチャやテキスト選択をその場で翻訳できるオンデバイス翻訳ツール。 [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - スペースキーで選択テキストを翻訳し、Enterキーでその場で上書き翻訳できる超軽量（2MB未満）ネイティブメニューバーツール。Appleのオンデバイスモデル対応。 [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
+* [Tlumach](https://github.com/jlab13/tlumach) - キーボード操作中心のメニューバー翻訳ツール。任意のアプリで選択したテキストを、Google・DeepL・Apple のオンデバイス翻訳で翻訳。 [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 配信・アニメ・ゲーム・会議向けのリアルタイム二言語字幕＆画面内テキスト翻訳。固有名詞を守る用語集を備え、Mac 上での完全オフライン動作にもクラウドにも対応。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - Claude、ChatGPT、Grok を使って任意のアプリで選択したテキストを自分の文体で翻訳・置換するオープンソースのメニューバー翻訳ツール。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
 * [Translatium](https://translatium.app) - 100以上の言語でテキストや画像を翻訳できるアプリ。 [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
@@ -1397,6 +1412,7 @@ Awesome Mac
 ## ファイナンス
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Windows の HTS のように韓国株・米国株を閲覧できる参照専用ツール。10段の板情報、4チャート配置、ウォッチリスト、ワークスペース保存に対応し、リアルタイム相場は自分の Kiwoom REST API キーで取得。 ![][FREE]
+* [OpenWick](https://openwick.netlify.app) - 6つの市場の株式・指数・暗号資産・FXに対応したチャートアプリ。92種類のインジケーター、スクリーナー、アラート、トレード日誌を備え、アカウント不要でデータは Mac 内に保存。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 小売店とレストラン向けのオフラインファーストなオープンソース POS・請求ソフトウェア。 [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 米国株・香港株・中国株、暗号資産、指数、ETF、ポートフォリオ損益を表示するネイティブのメニューバー相場ツール。 [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [SubManager](https://submanager.app) - 更新通知に対応したサブスクリプション管理ツール。 [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
@@ -1843,6 +1859,7 @@ Awesome Mac
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - macOSに欠けていたキーボードショートカットユーティリティ。 [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)
 * [Keyboard Maestro](http://www.keyboardmaestro.com) - トリガーとマクロで繰り返し作業を自動化するツール。
 * [Keylane](https://github.com/Acckion/Keylane) - アプリやファイルの検索、クリップボード履歴、システム操作に対応する macOS 26 以降向けのソース公開型キーボードランチャー。
+* [Keyly](https://keyly-docs.com) - Caps Lock をダブルタップして、使用中のアプリのキーボードショートカットをメニューバーから読み取りすべて表示するアプリ。 [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](http://keytty.com) - キーボードから手を離さずに操作できるアプリ。数回のキー操作で移動、クリック、スクロール、ドラッグなどが可能。
 * [Launchy](https://apple.co/3PLI2AH) - ラジアルメニューを活用したアプリランチャー＆スイッチャー。
 * [Lazy](https://www.lazy-app.com/) - キーボード駆動のコマンドでMacから直接周囲の環境を管理。
@@ -2078,6 +2095,7 @@ Awesome Mac
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 電源接続中は自動ロックせず、ふたを閉じても動作を続け、バッテリーに切り替わると通常のスリープに戻すツール。 [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - macOS SierraでNTFSへの読み書きアクセス。
 * [RamDock](https://github.com/simonsruggi/RamDock) - 負荷に応じて色が変わる軽量なメニューバー RAM・CPU モニター。プロセス一覧からリソースを食っているプロセスを終了・強制終了できる。 [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
+* [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - macOS 27でApple Intelligenceをオフにし、ダウンロード済みのモデルを削除するオープンソースのコマンドラインツール。 [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
 * [stats](https://github.com/exelban/stats) - メニューバー用の無料Macシステムモニター。 [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - 監視、クリーンアップ、診断を行うパフォーマンス管理ツール。
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
