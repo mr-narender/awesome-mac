@@ -283,6 +283,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dnote](https://www.getdnote.com/) - Um bloco de notas simples de linha de comando, com sincronização entre dispositivos e interface web. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - Envie e-mails para você mesmo e muito mais com um toque, nativo para macOS, iOS e WatchOS. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - App de anotações famoso, disponível em muitas plataformas. ![][FREE]
+* [Flow Notes](https://inchigor.com/flow-notes/) - Notas local-first em uma conversa com você mesmo, com sincronização criptografada opcional entre macOS e Android. [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [FSNotes](https://fsnot.es/) - File System Notes é um gerenciador de notas moderno, nativo para macOS e iOS. [![][OSS]](https://github.com/glushchenko/fsnotes) [![][APP]](https://apps.apple.com/gb/app/fsnotes/id1277179284?platform=mac)
 * [Gooba](https://goobapp.com/) - App de escrita e gerenciador de tarefas com design simples e interativo.
 * [Inkdrop](https://www.inkdrop.info/) - App de cadernos para amantes de Markdown, construído sobre o Electron.
@@ -643,6 +644,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Virtual Box](https://www.virtualbox.org) - Produto de virtualização x86 e AMD64/Intel64 poderoso. ![][FREE]
 * [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Execute máquinas virtuais com macOS e Linux ARM em Macs com Apple silicon. [![][OSS]](https://github.com/insidegui/VirtualBuddy) ![][FREE]
 * [VMware Fusion](https://www.vmware.com/) - VM poderosa e comercial desenvolvida pela VMware.
+* [vz](https://rayanparsa.github.io/vz/) - Ferramenta de linha de comando de código aberto que cria laboratórios de VMs Linux, switches e cabos a partir de um único arquivo YAML. [![][OSS]](https://github.com/rayanparsa/vz) ![][FREE]
 
 ### Bancos de dados
 
@@ -711,6 +713,8 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [KubeSwitch](https://www.kubeswitch.com/) - A forma mais rápida de alternar entre contextos e namespaces do Kubernetes no macOS. ![][FREE]
 * [lmux](https://github.com/sooftware/lmux) - Terminal leve construído com libghostty para executar sessões do Claude Code e do Codex, com o status dos agentes na barra lateral. [![][OSS]](https://github.com/sooftware/lmux) ![][FREE]
 * [Localix Terminal](https://terminal.localix.ai) - Terminal nativo para você e seus agentes de programação, com sessões por projeto que voltam como você as deixou e um navegador e um quadro ao lado. [![][OSS]](https://github.com/localixai/localix-terminal) ![][FREE]
+* [MyXterm](https://myxterm.org) - Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas. [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
+* [Lokyr](https://lokyr.dev) - Terminal rápido escrito em Rust em que abas, painéis divididos e busca são plugins, com plugins de terceiros isolados em uma sandbox Luau. [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - Cliente SSH multiplataforma com terminal, gerenciador de sessões e navegador SFTP que acompanha o diretório atual. [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - Terminal SSH, Telnet e serial compatível com PuTTY, com abas, painéis divididos, gerenciador de arquivos SFTP/SCP e importação de sessões do PuTTY com um clique. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/tabby) - Ferramenta de terminal gratuita, desenvolvida com TypeScript e muito inspirada no Hyper. [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
@@ -1234,6 +1238,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [AllInOneIME](https://allinoneime.com) - Método de entrada que adiciona comandos de IA como @improve, @translate e @question a qualquer campo de texto, com entrada pinyin integrada. ![][FREE] ![][NAT]
 * [Kawa](https://github.com/utatti/kawa) - Seletor de fonte de entrada melhor para OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
+* [FastRevers](https://fastrevers.com) - Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - Ferramenta de código aberto que dá a cada teclado físico sua própria fonte de entrada e troca automaticamente para ela enquanto você digita. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - Conversor de layout de teclado para texto digitado errado. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Método de entrada Pinyin multiplataforma baseado em Rust que exibe traduções no idioma que você está aprendendo, junto com as palavras candidatas. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
@@ -1510,6 +1515,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Repose](https://github.com/fikrikarim/repose) - Cronômetro de pausas na barra de menus que escurece a tela e pausa durante chamadas. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - Luzes de Natal sob a barra de menus e no Dock, com neve que se acumula sobre as janelas. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - Exibe tendências em tempo real de fundos chineses na barra de menus. [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
+* [Frostline](https://yorben.me/frostline/) - Neve que se acumula sobre as janelas, e um pequeno limpa-neve vermelho que passa para a empurrar. Também para Windows. [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - Um app da barra de menus para sincronização contínua com o Google Drive. [![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [GravityBox](https://github.com/Enzoo404/gravitybox) - Painel nativo em Swift na barra de menus e console para Google Antigravity, com monitoramento de cotas 5h/semanais, HUD de telemetria em tempo real, análise de custos de API, troca segura de contas e proxy HTTP. [![][OSS]](https://github.com/Enzoo404/gravitybox) ![][FREE] ![][NAT]
 * [Folder Peek](https://sindresorhus.com/folder-peek) - Acesse rapidamente documentos, arquivos, pastas e apps pela barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id1615988943?platform=mac)
@@ -1571,6 +1577,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Thaw](https://github.com/stonerl/Thaw) - Uma ferramenta poderosa de gerenciamento da barra de menus para ocultar e mostrar itens da barra de menus. [![][OSS]](https://github.com/stonerl/Thaw)
 * [SketchyBar](https://github.com/FelixKratz/SketchyBar) - Um substituto altamente personalizável para a barra de status do macOS. [![][OSS]](https://github.com/FelixKratz/SketchyBar) ![][FREE]
 * [Spaced](https://sindresorhus.com/spaced) - Organize os itens da barra de menus em grupos. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
+* [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Mostra o espaço usado e livre de cada disco na barra de menus (anel, barra ou números) e em widgets da área de trabalho, com cores de alerta. [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - Substituto personalizável da barra de menus com temas, widgets, pop-ups e espaços de trabalho do AeroSpace, yabai ou OmniWM. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
 * [Streaker](https://github.com/jamieweavis/streaker) - App na barra de menus para acompanhar a sequência de contribuições no GitHub. [![][OSS] ![][FREE]](https://github.com/jamieweavis/streaker)
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - Conversor de arquivos na barra de menus: arraste um arquivo, toque em uma tecla e solte-o em uma roda para converter vídeo, áudio, imagens e PDFs. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
@@ -1624,6 +1631,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MacOSCleaner](https://github.com/AlexTkDev/MacOSCleaner) - Limpador para macOS gratuito e de código aberto, com analisador de disco, desinstalador de apps e limpeza inteligente. [![][OSS]](https://github.com/AlexTkDev/MacOSCleaner) ![][FREE]
 * [MacSift](https://lcharvol.github.io/MacSift/) - Limpador de disco de código aberto que agrupa arquivos por app e os move para a Lixeira. [![][OSS]](https://github.com/Lcharvol/MacSift) ![][FREE]
 * [MangoDisk](https://mangodisk.app/) - Limpador de disco e analisador de espaço gratuito e de código aberto, que escaneia localmente e mostra caminhos e tamanhos antes da exclusão. [![][OSS]](https://github.com/harry0703/MangoDisk) ![][FREE]
+* [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - Limpador gratuito e de código aberto em SwiftUI para lixo, arquivos grandes, duplicados e restos de apps, com mapa de disco em sunburst, que move tudo para o Lixo e nunca toca em pastas protegidas. [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - Utilitário nativo de manutenção para Mac com limpeza, gerenciamento de apps, análise de disco e monitoramento do sistema. ![][NAT]
 * [OmniDiskSweeper](https://www.omnigroup.com/more) - Analisa arquivos por tamanho para que você encontre rapidamente o que ocupa espaço. ![][FREE]
 * [OpenClean](https://leoanimesh.github.io/OpenClean/) - Limpador para Mac gratuito e de código aberto que explica cada item antes da remoção e coloca em quarentena qualquer coisa que não possa ser recriada trivialmente, para que você possa restaurar. Inclui desinstalador de apps, mapa de disco e monitor na barra de menus. [![][OSS]](https://github.com/leoAnimesh/OpenClean) ![][FREE] ![][NAT]
@@ -1676,6 +1684,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Deskmark](https://apps.apple.com/app/Deskmark/6755948110?platform=mac) - Adiciona marcas d'água à área de trabalho, ideal para gravar vídeos. [![][APP]](https://apps.apple.com/app/Deskmark/6755948110?platform=mac)
 * [Etcher](https://www.balena.io/etcher/) - Grave imagens de SO em cartões SD e pendrives USB com segurança e facilidade. [![][OSS]](https://github.com/balena-io/etcher) ![][FREE]
 * [Equinox](https://github.com/rlxone/Equinox) - Crie papéis de parede dinâmicos para macOS. ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/us/app/equinox-create-wallpaper/id1591510203?platform=mac)
+* [Freshen](https://freshen.gatheon.com) - Atualiza todos os apps da pasta Aplicativos a partir do feed de cada app, do Homebrew, do GitHub ou da App Store, guarda a versão anterior por 3 dias para reverter e traz uma lista de apps com assinatura de desenvolvedor verificada. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [HTTrack](https://www.httrack.com) - Ferramenta útil para baixar um site inteiro e navegar offline. ![][FREE]
 * [Latest](https://github.com/mangerlahn/Latest) - Um pequeno app que verifica se todos os seus apps, de qualquer origem, estão atualizados. [![][OSS] ![][FREE]](https://github.com/mangerlahn/Latest)
 * [Liftoff](https://github.com/firstfu/Liftoff) - Substituto de código aberto para o Launchpad, com prévias ao vivo das janelas, busca por título de janela e organização de pastas com um clique. [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
@@ -1930,6 +1939,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Luminescent](https://naden.co) - Traga de volta os Atalhos de Retroiluminação do Teclado para o MacBook.
 * [MaCursor](https://github.com/writronic/MaCursor) - Temas de cursor personalizados para macOS. [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [Lunar](https://lunar.fyi/) - Ajuda você a ajustar o brilho, o contraste e o volume do seu monitor externo. [![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
+* [LuxCurve](https://github.com/nonml/LuxCurve) - App de código aberto na barra de menus que substitui o brilho automático da tela integrada por uma curva de brilho e temperatura de cor calibrada conforme suas preferências. [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - Um app leve e divertido para macOS que dá vida ao cursor com personagens animados, efeitos de clique e sons. [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - App de código aberto na barra de menus que agenda o filtro de cor, o brilho e a aparência Claro/Escuro, escurecendo a tela para vermelho profundo à noite. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [Shifty](https://shifty.natethompson.io) - App para macOS na barra de menus que oferece mais controle sobre o Night Shift. [![][OSS]](https://github.com/thompsonate/Shifty)
