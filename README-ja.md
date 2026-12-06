@@ -358,6 +358,7 @@ Awesome Mac
 * [Scribus](https://www.scribus.net/) - プロフェッショナルなレイアウト・出版ソフトウェア。 [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - マルチプラットフォームEPUB電子書籍エディタ。 [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - PDF、CBZ、CBRフォーマットに対応し、Live Text検索機能を備えた電子書籍リーダー。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
+* [VoxCarrel](https://voxcarrel.com/) - オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。 [![][OSS]](https://github.com/gemglobalventures/voxcarrel) ![][FREE] ![][NAT]
 
 ### RSS
 
@@ -841,6 +842,7 @@ Awesome Mac
 * [capcap](https://capcap.skyrin.fun) - Commandキーのダブルタップでキャプチャ、注釈、スクロールキャプチャ、美化、ピン留め、画像ホスティングへのアップロードに対応するネイティブなメニューバースクリーンショットツール。 [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Macの画面をキャプチャする優れた方法を発見。
 * [CloudApp](https://www.getcloudapp.com/) - 視覚のスピードで仕事を。 ![][FREE]
+* [DingCode](https://dingkit.dev) - 885 KB のネイティブ Swift/AppKit 画面ピン留め＆ゼロ依存 stdio MCP ツール。`⌥⌘A` で UI 要素をクリックするだけで座標・オンデバイス Vision OCR・DOM セレクタを Claude Code や Cursor に渡せます。 [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
 * [Dropbox](https://www.dropbox.com/) - Dropboxアプリは簡単なスクリーンショットのキャプチャと共有を提供。 ![][FREE]
 * [Flameshot](https://github.com/flameshot-org/flameshot) - 強力でありながらシンプルなスクリーンショットソフトウェア。 ![][OSS] ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - 共有する前に、メールアドレス、IBAN、カード番号、APIキーをデバイス上で検出してモザイク処理するオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
@@ -1023,7 +1025,7 @@ Awesome Mac
 * [Tura](https://turaai.net/) - Tura は、曖昧なスキルの主張、根拠のないトークン節約拡張機能、リポジトリを理解する前に変更するエージェントにうんざりした開発者向けの、ローカルでオープンソースのコーディングエージェントです。 [![][OSS]](https://github.com/Tura-AI/tura) ![][FREE]
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - GoogleのGemma AI（26B-A4B MoE）を自分のデバイス上でプライバシーを守りながら実行できる、低スペックの8 GB MシリーズMacにも対応したChatGPT風のネイティブMacアプリ。 [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - Claudeの各種使用量上限をリアルタイムに監視できるツール。 [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
-* [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code、Codex、Cursor、Kimi Code、z.ai、DeepSeekの使用量の上限とリセット時刻をメニューバーに表示するツール。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
+* [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen、DeepSeekの使用量の上限とリセット時刻をメニューバーに表示するツール。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [Jan](https://jan.ai/) - コンピューター上で完全にオフラインで動作するChatGPTのオープンソース代替。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - コーディングエージェント（Claude Code、Codex、OpenCode）向けのネイティブSwiftUIワークスペース。ファイルを横に開いたまま、MCPによる共有メモリ、夜間タスク、ローカルまたはAPIモデルに対応。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - ネイティブの Metal カーネルと Neural Engine で動く Apple シリコン向けのオープンソース LLM 推論エンジンで、OpenAI・Anthropic 互換 API とワンコマンドで起動するローカルのコーディングエージェントを備える。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
@@ -1061,6 +1063,7 @@ Awesome Mac
 ### コラボレーションとチームツール
 
 * [Adium](https://adium.im/) - Mac OS X用の無料インスタントメッセージングアプリケーション。AIM、MSN、SMPP、Yahooなどに接続。 ![][FREE]
+* [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - SwiftUIで作られた、Liquid GlassポップオーバーのWhatsApp Web向け非公式ネイティブメニューバークライアント。 [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 録画や画面共有中の機密情報を即座にぼかせるツール。
 * [Caprine](https://github.com/sindresorhus/caprine) - プライバシー重視のサードパーティFacebook Messengerアプリ。 ![][OSS] ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - チーム向けのコミュニケーションとコラボレーションのプラットフォーム。 ![][FREE]
@@ -1216,6 +1219,7 @@ Awesome Mac
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非公式の軽量な macOS 向け SoundCloud アプリ。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 再生操作をすばやく行える軽量なSpotifyプレイヤー。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - メニューバーにSpotifyとiTunesを表示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
+* [Spotube](https://spotube.org) - クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
 * [Stremio](https://www.stremio.com/) - 映画、テレビ、ライブ配信、各種ストリーミングソースをまとめて扱うメディアセンター。 ![][FREE]
 * [Stringed 2](http://stringed.buenosapps.com/) - ユーザーがお気に入りの曲の演奏を学ぶのを助けるために設計された音楽練習ソフトウェア。
 * [Subele](https://github.com/carlostapiacl/subele) - ドライバ不要でシステム音量を100%以上に上げるメニューバーアプリ。macOS 14.2 の process tap API を使い、リミッターでクリッピングを防ぐ。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
@@ -1368,6 +1372,7 @@ Awesome Mac
 * [Chrome](https://www.google.com/chrome/) - Googleが開発したChrome ![][FREE]
 * [Chromium](https://www.chromium.org/Home) - Google Chromeの基盤となるオープンソースのブラウザプロジェクト。 [![][OSS] ![][FREE]](https://chromium.googlesource.com/chromium/src/)
   * [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Google Webサービスへの依存を取り除く軽量なアプローチ。 [![][OSS]](https://github.com/ungoogled-software/ungoogled-chromium) ![][FREE]
+* [Donut Browser](https://donutbrowser.com/) - プロファイルごとに独自のフィンガープリント、Cookie、プロキシを持ち、アカウント不要でテレメトリも送信しないアンチディテクトブラウザ。 [![][OSS]](https://github.com/donutbrowser/donutbrowser) ![][FREE]
 * [Firefox](https://www.firefox.com/) - Mozillaが開発した無料のオープンソースWebブラウザ。 [![][OSS] ![][FREE]](https://hg.mozilla.org/)
   * [LibreWolf](https://librewolf.net) - プライバシー、セキュリティ、自由に焦点を当てたFirefoxのフォーク。 [![][OSS]](https://gitlab.com/librewolf-community) ![][FREE]
 * [Helium](https://helium.computer/) - 広告ブロックを内蔵したプライバシー重視のChromiumブラウザ。 [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
@@ -1410,6 +1415,7 @@ Awesome Mac
 * [Nani](https://nani.now) - 解説付きの高速AI翻訳。
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - AIモデルを使った翻訳アプリ兼ブラウザ拡張。 [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 画面領域キャプチャやテキスト選択をその場で翻訳できるオンデバイス翻訳ツール。 [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
+* [Seven](https://github.com/crismakes/Seven) - スクリーンショット上の元の位置に翻訳を表示し、注釈とオンデバイスOCRにも対応するメニューバーツール。 [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - スペースキーで選択テキストを翻訳し、Enterキーでその場で上書き翻訳できる超軽量（2MB未満）ネイティブメニューバーツール。Appleのオンデバイスモデル対応。 [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
 * [Tlumach](https://github.com/jlab13/tlumach) - キーボード操作中心のメニューバー翻訳ツール。任意のアプリで選択したテキストを、Google・DeepL・Apple のオンデバイス翻訳で翻訳。 [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 配信・アニメ・ゲーム・会議向けのリアルタイム二言語字幕＆画面内テキスト翻訳。固有名詞を守る用語集を備え、Mac 上での完全オフライン動作にもクラウドにも対応。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
@@ -1501,6 +1507,7 @@ Awesome Mac
 * [Vafa](https://github.com/k33ssa/vafa) - 許可された出口国の VPN が接続されるまで、選んだアプリを凍結して通信を遮断するオープンソースの VPN キルスイッチ。 [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - 特定のドメインやサービスの通信をVPN経由から除外できるメニューバーツール。 [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
 * [Windscribe](https://windscribe.com) - 広告ブロックとサーバー切り替えに対応したVPN/プロキシサービス。 ![][FREE]
+* [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - プロバイダーがDPIでYouTubeやDiscordを制限している場合に、zapret2エンジンでVPNなしにアクセスを回復するメニューバーアプリ。 [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - デバイス、サービス、ユーザーを安全につなぐメッシュVPN。 ![][FREE]
 
 ## ユーティリティ
@@ -1683,7 +1690,7 @@ Awesome Mac
 * [twistel](https://github.com/jonasnlt/twistel) - メニューバーのファイル変換ツール。ファイルをドラッグ中にキーを押したままリングメニューにドロップするだけで、画像・音声・動画・文書の変換、圧縮、OCR、PDFの墨消しや署名ができ、完全にオフラインで動作します。 [![][OSS]](https://github.com/jonasnlt/twistel) ![][FREE] ![][NAT]
 * [TypeCue](https://typecue.app) - 用意したスクリプトをホットキー1回につき1行ずつ、実際のキーストロークとして自然なペースで任意のアプリに入力。デモ録画やライブプレゼンに。 [![][OSS]](https://github.com/alexpolonsky/TypeCue) ![][FREE]
 * [UTC Time](https://sindresorhus.com/utc-time) - メニューバーまたはウィジェットにUTC時刻を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1538245904?platform=mac)
-* [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code、Codex、Cursor、Kimi Code、z.ai、DeepSeekの使用量の上限とリセット時刻をメニューバーに表示するツール。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
+* [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen、DeepSeekの使用量の上限とリセット時刻をメニューバーに表示するツール。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [Vanilla](https://matthewpalmer.net/vanilla/) - Macのメニューバーアイコンを非表示にする。 ![][FREE]
 * [Vorssaint](https://vorssaint.com) - アプリごとの音量、システム監視、ウィンドウ操作、クリップボード履歴、スリープ防止、アプリのクリーンアップをまとめたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/vorssaint/vorssaint-utils) ![][FREE] ![][NAT]
 * [Vortex](https://vortex-notch.web.app) - 集中タイマー、クリップボード履歴、新しいビルドを自動で受け取るファイル置き場、OCR付きで画面から作るタスク、Claude Codeが値を見ないまま使えるキーをまとめたMacBookノッチアプリ。 [![][OSS]](https://github.com/OrtexIsArtem/vortex) ![][FREE] ![][NAT]
@@ -1783,6 +1790,7 @@ Awesome Mac
 * [Equinox](https://github.com/rlxone/Equinox) - macOS用のダイナミック壁紙を作成。 ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/us/app/equinox-create-wallpaper/id1591510203?platform=mac)
 * [Freshen](https://freshen.gatheon.com) - 「アプリケーション」内のすべてのアプリを各アプリの配信元、Homebrew、GitHub、App Storeから更新。旧バージョンを3日間保持して元に戻せ、開発者署名を確認済みのアプリ一覧も付属。 [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [HTTrack](http://www.httrack.com) - Webサイト全体をダウンロードしてオフラインブラウジングするのに便利なツール。 ![][FREE]
+* [Hue Configurator](https://github.com/syky27/hue-configurator) - Philips Hueのホームを設定。部屋とゾーン、シーン、スイッチとモーションセンサーのプログラム、ファームウェア更新、ブリッジのバックアップを、ローカルネットワークだけで扱う。 [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [Latest](https://github.com/mangerlahn/Latest) - あらゆるソースからインストールしたアプリが最新かどうかをチェックする小さなアプリ。 [![][OSS] ![][FREE]](https://github.com/mangerlahn/Latest)
 * [Liftoff](https://github.com/firstfu/Liftoff) - ウインドウのライブプレビュー、ウインドウタイトル検索、ワンクリックのフォルダ整理に対応したオープンソースのLaunchpad代替アプリ。 [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - ローカルのAIモデルで写真や動画をアップスケール・ノイズ除去・修復するオープンソースアプリ。 [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
@@ -1891,7 +1899,7 @@ Awesome Mac
 * [Mos](https://mos.caldis.me/) - Macでスムーズスクロールを提供し、マウスのスクロール方向を反転できるシンプルなツール。 [![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - アーカイブファイルのプレビューと展開をサポートするアーカイブマネージャー。 [![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
 * [Magic Switch](https://magic-switch.com/) - 複数のMac間でMagic Keyboard、Mouse、Trackpadを切り替えるツール。
-* [MagicInput](https://bullfighterstudio.com/magicinput) - 画面の端からポインタを移動するだけで、MacとWindows PCの間で1組のキーボードとマウスを共有するツール。クリップボード同期とファイル転送にも対応。 ![][FREE]
+* [MagicInput](https://bullfighterstudio.com/magicinput) - 画面の端からポインタを移動するだけで、MacとWindows PCの間で1組のキーボードとマウスを共有するツール。クリップボード同期とファイル転送にも対応。 [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
 * [nnScreenshots](https://www.nearnorthsoftware.com/software/screenshots.php) - 定期スクリーンショットで一日の作業を振り返れるツール。
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - プロジェクトを視覚化、管理、簡素化する最良の方法。プロジェクト管理を簡単に。
 * [OpenClip](https://getopenclip.app) - 選択したテキストから即座にアクションを実行できる、macOS向けの軽量フローティングアクションバー。 [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
@@ -2015,6 +2023,7 @@ Awesome Mac
 
 ### Finderツール
 
+* [Blankly](https://github.com/Guf-Hub/blankly) - ショートカットまたは右クリックメニューから、開いている Finder フォルダに新規ファイルやフォルダを作成。独自テンプレートにも対応。 [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Command X](https://sindresorhus.com/command-x) - Finderでファイルの切り取り＆貼り付け。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - あらゆるアプリからファイルやフォルダに素早くアクセス。
 * [AppPorts](https://github.com/wzh4869/AppPorts) - `/Applications` の起動リンクを保ったままアプリを外部ストレージへ移せるツール。 [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
@@ -2083,6 +2092,7 @@ Awesome Mac
 * [ExtendFS](https://apps.kpchew.com/extendfs/) - macOS Sequoia以降でカーネル拡張なしにLinux ext2/3/4への読み取り専用アクセスを提供。 [![][OSS]](https://github.com/kthchew/ExtendFS) [![][APP]](https://apps.apple.com/us/app/mount-ext4-drives-extendfs/id6755664332?platform=mac)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/ja/) - macFUSE と NTFS-3G を使い、外付け NTFS ドライブを読み書き可能な状態でマウント。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
 * [Fan Curve](https://github.com/8thlyr/fan-curve) - Apple Silicon Mac向けのオープンソースのファンカーブコントローラー。CPU温度に応じてファン速度を調整。 [![][OSS]](https://github.com/8thlyr/fan-curve) ![][FREE] ![][NAT]
+* [Fannic](https://github.com/HanryYu/Fannic) - Macの高負荷時の冷却を予測可能にするネイティブファン制御アプリ。カスタム温度カーブ、温度に応じて色が変わるメニューバーと時間指定の回転数固定、フェイルセーフなXPCヘルパーを搭載。 [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac向けのファン制御・温度モニター。メニューバーに温度を表示し、手動・最大・Auto Boostルール・カスタムカーブで制御。フェイルセーフなヘルパーとCLI付き。 [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
 * [FanShift](https://github.com/KrisWonka/FanShift) - Apple Silicon Mac向けのメニューバー型ファン制御ツール。1つのグローバルショートカットで自作の温度カーブを切り替え。 [![][OSS]](https://github.com/KrisWonka/FanShift) ![][FREE] ![][NAT]
 * [FixStat](https://github.com/BurakFixLab/fixstat) - Mac修理向けのメニューバーモニター兼診断ツール。機種ごとのセンサー名、バッテリーセルのデータ、SSDのSMART（USB外付けドライブを含む）、パニック履歴、ガイド付きハードウェアテスト。 [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
