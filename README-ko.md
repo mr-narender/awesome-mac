@@ -309,6 +309,7 @@ Awesome Mac
 * [Pagekin (AI Novel Writer)](https://github.com/EthanYoQ/Pagekin) - 인물, 세계관, 개요, 장 집필, 검토와 수정을 하나의 소설 프로젝트에서 관리하는 오픈 소스 AI 글쓰기 작업 공간. [![][OSS]](https://github.com/EthanYoQ/Pagekin) ![][FREE]
 * [Drifting](https://drifting.cc/) - 장, 개요, 인물, 스토리라인을 갖추고 프로젝트 전체를 읽고 편집하는 AI 에이전트가 있는 오픈 소스 로컬 우선 장편 소설 집필 앱. [![][OSS]](https://github.com/chihumyum/Drifting) ![][FREE]
 * [Meboki](https://meboki.com) - Mac에서 로컬 모델을 실행해 모든 앱의 텍스트를 고쳐 주는 오픈 소스 문법 검사기. [![][OSS]](https://github.com/mebokihq/meboki) ![][NAT]
+* [Iris](https://iris.imabhishek.fyi/) - Apple Silicon(MLX)에서 100% 오프라인으로 실행되는 무료 오픈 소스 로컬 AI 문법 검사 및 톤 재작성 도구. 단축키로 클라우드 전송 없이 모든 앱의 텍스트를 수정합니다. [![][OSS]](https://github.com/imaxisXD/iris) ![][FREE]
 * [Retrotype](https://retrotype.ink/) - 실제 타자기 느낌을 주는 미니멀한 쓰기 앱. ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 텍스트를 다시 쓰고 문법을 고치며 Word, LaTeX, PDF 파일을 편집하는 앱. ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 소설 작성을 위한 오픈 소스 일반 텍스트 편집기. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![][FREE]
@@ -405,6 +406,7 @@ Awesome Mac
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - AI 코딩 에이전트를 위한 네이티브 IDE로, 각 에이전트에 저장소의 샌드박스 클론과 공유 심볼·호출 그래프 인덱스를 제공하며 병합 전에 diff를 검토할 수 있습니다. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [Friday](https://www.tryfridaywork.com) - Claude Code, Codex, Cursor 등 코딩 에이전트를 하나의 팀으로 실행하는 무료 오픈 소스 앱으로, 공유 작업 보드, 에이전트별 git worktree, 줄 단위 메모가 있는 diff 검토를 제공하며 사용 한도에 도달하면 다른 에이전트에게 작업을 넘깁니다. [![][OSS]](https://github.com/splashxmoon/friday-code) ![][FREE]
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/) - 가장 지능적인 Java IDE. ![][FREE]
+* [Kagan](https://kagan.sh) - 코딩 에이전트를 위한 오픈소스 데스크톱 IDE로, 스레드마다 별도의 Git 워크트리를 사용합니다. [![][OSS]](https://github.com/kagan-sh/kagan) ![][FREE] ![][NAT]
 * [LightTable](http://lighttable.com/) - 차세대 코드 편집기. [![][OSS]](https://github.com/LightTable/LightTable) ![][FREE]
 * [NetBeans](https://netbeans.org/) - 데스크톱, 모바일 및 웹 애플리케이션 개발. [![][OSS]](https://netbeans.org/community/sources/) ![][FREE]
 * [Oxide](https://github.com/vialer/oxide) - 고성능 오픈 소스 코드 편집기. [![][OSS]](https://github.com/vialer/oxide) ![][FREE]
@@ -508,6 +510,7 @@ Awesome Mac
 * [SYM](https://github.com/zqqf16/SYM) - iOS 크래시 로그 심볼화 앱. [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
 * [tapflow](https://tapflow.dev) - 팀이 이미 가진 Mac에서 iOS 시뮬레이터와 Android 에뮬레이터를 브라우저로 테스트하는 셀프 호스팅 도구. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - XCTest 테스트를 Swift Testing으로 변환하는 도구.
+* [Tokenfield](https://github.com/Lysandrazyq/tokenfield) - Claude Code, Codex, Gemini CLI, Cursor, Antigravity의 실시간 진행 상태와 5시간/7일 할당량을 로컬에서 모니터링하고 GitHub 프로필용 SVG 사용량 카드를 생성하는 오픈 소스 네이티브 메뉴 막대 앱. [![][OSS]](https://github.com/Lysandrazyq/tokenfield) ![][FREE] ![][NAT]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - 로컬 포워딩, 원격 포워딩 및 동적 SOCKS5 프록시를 지원하는 최신 SSH 터널 및 포트 포워딩 관리 도구. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
 * [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) - 여러 Xcode 버전 설치 및 전환. [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/XcodesApp)
 * [zeplin](https://www.zeplin.io/) - 디자이너와 개발자 협업 도구. ![][FREE]
@@ -567,10 +570,12 @@ Awesome Mac
 * [Fork](https://git-fork.com/) - 빠르고 친절한 Git 클라이언트.
 * [GitButler](https://gitbutler.com/) - 병렬 및 스택 브랜치 관리. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
 * [Gitfox](https://www.gitfox.app) - 더 빠른 커밋과 우수한 diff.
+* [GitHalo](https://github.com/chobitsX/githalo) - Rust와 GPUI로 구축된 네이티브 Git 클라이언트. 다중 저장소 그룹 동기화 보드, 전용 Git Worktree 워크스페이스, 대화형 rebase, 3-way 충돌 편집기, hunk 단위 스테이징을 지원. [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - 공식 GitHub GUI. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - 인기 있는 Git GUI.
 * [GitOS](https://gitos.angelsaikia.com/) - 저장소마다 올바른 GitHub 계정을 자동으로 선택하는 Git 클라이언트. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
 * [GitUp](http://gitup.co/) - 단순하고 강력한 Git 클라이언트. [![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
+* [Heres](https://github.com/trenchrun/heres) - worktree 개요, 에이전트 노트, diff 리뷰를 갖춘, AI 코딩 에이전트와 함께 작업하기 위한 가벼운 Git 클라이언트. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - 메뉴 막대에서 GitHub 풀 리퀘스트, 이슈, Projects 보드를 확인. [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
 * [Sourcetree](https://www.sourcetreeapp.com/) - 무료 Git & Mercurial 클라이언트. ![][FREE]
 * [Sublime Merge](https://www.sublimemerge.com/) - Sublime Text 제작자의 Git 클라이언트.
@@ -863,7 +868,9 @@ Awesome Mac
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - 비공개 로컬 우선 AI 도구. 로컬 LLM 채팅, 이미지 생성, 음성 받아쓰기, 메모리 검색을 모두 기기 내에서 실행. [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
 * [Olympus Coder](https://github.com/martianacademy/olympus-coder) - Claude Code, Codex, Antigravity 등 18개 이상의 ACP 코딩 에이전트를 하나로 통합하는 오픈 소스 데스크톱 워크벤치 겸 헤드리스 서버. 공유 프로젝트 메모리, 병렬 서브세션 오케스트레이션, Git worktree, 헝크 단위 diff 리뷰, 내장 터미널 및 E2E 암호화 모바일 원격 접속을 지원합니다. [![][OSS]](https://github.com/martianacademy/olympus-coder) ![][FREE]
 * [OmegaStar](https://github.com/itsfutsy/OmegaStar) - 쓰던 Claude Code를 브라우저, 모델, 로그인 그대로 AI 직원 팀으로 바꿔 주는 앱. 직원마다 목표가 있고, 대화로 가르친 내용은 스킬로 남는다. [![][OSS]](https://github.com/itsfutsy/OmegaStar) ![][FREE]
+* [Openpals](https://github.com/borjasolerme/Openpals) - 모든 연락처가 각자의 기억, 스킬, 자동화, 연결된 앱을 가진 AI 봇인 오픈 소스 셀프 호스팅 채팅 앱으로, 이미 쓰고 있는 Claude Code 또는 Codex 요금제로 실행. [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - AI 어시스턴트를 Apple 앱에 연결하는 MCP 서버.
+* [Oya Factory (Keel)](https://oyafactory.com) - 각각의 Git 브랜치에서 코딩 에이전트를 실행하고 변경 사항과 테스트 결과를 검토하는 데스크톱 소프트웨어 팩토리. [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 컴파일된 PDF에 직접 주석을 달고, Claude Code, Codex, Cursor 같은 코딩 에이전트를 격리된 Git 워크트리에서 실행한 뒤, 조판된 전후 비교로 검토하고 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [Prevail](https://prevail.sh) - 로컬 우선 AI 라이프 OS. 생활 영역별로 원하는 모델을 실행하며 데이터는 Mac의 일반 Markdown 볼트에 저장. 서명 및 공증 완료. [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - Claude Code, Codex, Cursor, Copilot 등 70개 이상의 AI 코딩 서비스의 남은 사용량을 화면 가장자리에 고정된 링으로 표시하는 네이티브 앱. [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
@@ -985,6 +992,7 @@ Awesome Mac
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - AutoEq 프로필을 불러올 수 있고 오디오 드라이버가 필요 없는 무료 오픈 소스 시스템 전체 파라메트릭 이퀄라이저. [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [Fader](https://github.com/pantafive/fader) - 앱별 볼륨, 원클릭 출력 전환, 블루투스 헤드폰 제어를 지원하는 메뉴 막대 볼륨 믹서. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - 다중 장치 출력과 10밴드 EQ를 지원하는 앱별 볼륨 제어 도구. [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
+* [Gophony](https://chengaoshen.github.io/gophony/) - 싱크 가사, 데스크톱 가사, 10밴드 이퀄라이저를 지원하는 macOS·Windows·Linux용 오픈 소스 YouTube Music 클라이언트입니다. [![][OSS]](https://github.com/ChengAoShen/gophony) ![][FREE]
 * [HandBrake](https://handbrake.fr/) - 미디어를 현대적인 포맷으로 변환하는 비디오 트랜스코더. [![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [Hertzwise](https://zeetabit.github.io/Hertzwise/) - Apple Music 또는 Tidal의 곡마다 DAC 샘플레이트를 자동으로 전환해 무손실을 비트 퍼펙트로 재생하는 메뉴 막대 앱으로, 기기별 AutoEq 헤드폰 EQ를 제공합니다. [![][OSS]](https://github.com/zeetabit/Hertzwise) ![][FREE]
 * [Hongguo Drama](https://github.com/jackotom/hongguo-drama) - Apple Silicon 및 Intel Mac용 비공식 플레이어 및 다운로더로, 중국 숏폼 드라마 서비스 Hongguo, Xifan, Hema를 지원합니다. [![][OSS]](https://github.com/jackotom/hongguo-drama) ![][FREE]
@@ -1033,6 +1041,7 @@ Awesome Mac
 * [Tingo](https://github.com/tancheng33/tingo) - 모든 통화를 녹음해 기기에서 전사하고 화자를 구분하며, 원하는 LLM으로 각 항목이 원래 음성으로 연결되는 회의록을 작성하는 오픈 소스 회의 노트 앱. [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 오디오 변환과 태그 편집을 지원하는 음악 라이브러리 관리 도구. [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tuneful](https://www.tuneful.dev) - 메뉴 막대나 미니 플레이어에서 Spotify와 Apple Music을 제어하는 도구. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
+* [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Zoom, Teams, Google Meet에서 브이, 합장, 손 흔들기 제스처로 3D 연기 속에 사라지는 오프라인 가상 카메라 도구. [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
 * [VLC](https://www.videolan.org/vlc/) - 다양한 오디오, 비디오, 스트리밍 포맷을 재생하는 오픈 소스 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 * [Kaset](https://github.com/sozercan/kaset) - 라이브러리, 가사, 팟캐스트를 지원하는 오픈 소스 YouTube Music 클라이언트입니다. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 플러그인 확장을 지원하는 YouTube Music 데스크톱 플레이어. [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
@@ -1125,6 +1134,7 @@ Awesome Mac
 * [Brave](https://brave.com/) - 개인정보 보호와 속도에 중점을 둔 브라우저. [![][OSS]](https://github.com/brave/brave-browser) ![][FREE]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Chromium(Electron) 기반 오픈소스 Arc 스타일 브라우저. Spaces, 고정 탭, 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
 * [Chrome](https://www.google.com/chrome/) - Google의 웹 브라우저. ![][FREE]
+* [Cra](https://crabrowser.app/) - 스페이스, 고정 탭, Peek, Little Windows, 분할 보기, Arc 사이드바 한 번에 가져오기를 갖추고 Arc의 사용 방식을 그대로 이어가는 Chromium 기반 오픈 소스 네이티브 브라우저. [![][OSS]](https://github.com/VictorKildahl/cra) ![][FREE]
 * [Donut Browser](https://donutbrowser.com/) - 프로필마다 고유한 핑거프린트, 쿠키, 프록시를 갖고 계정이나 텔레메트리 없이 동작하는 안티디텍트 브라우저. [![][OSS]](https://github.com/donutbrowser/donutbrowser) ![][FREE]
 * [Firefox](https://www.mozilla.org/firefox/) - Mozilla의 자유 오픈 소스 웹 브라우저. [![][OSS]](https://hg.mozilla.org/mozilla-central) ![][FREE]
 * [Helium](https://helium.computer/) - 광고 차단 기능을 내장한 프라이버시 중심 Chromium 브라우저. [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
@@ -1250,6 +1260,7 @@ Awesome Mac
 * [Mask This](https://github.com/tseylerd/MaskThis) - 클립보드의 민감한 정보를 마스킹해 주는 메뉴 바 도구. [![][OSS]](https://github.com/tseylerd/MaskThis) ![][FREE]
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - 검색, 태그, 이미지 기록을 지원하는 로컬 우선 클립보드 기록 관리자. [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
 * [Paste](https://pasteapp.io/) - 세계 최고의 클립보드 관리자.
+* [PastePlus](https://pasteplus.akang.store/en) - 네이티브 Swift 6 기반 클립보드 기록(빨래줄·카드·커서 추적), 스크린샷 주석 및 스크롤 캡처, 자동 줌 화면 녹화, 화면 고정 및 콜라주를 지원하는 로컬 우선 도구(macOS / Windows 지원). [![][OSS]](https://github.com/k7airos/PastePlus) ![][FREE] ![][NAT]
 * [Pastille](https://getpastille.pages.dev) - Mac과 GNOME용 오픈소스 키보드 중심 클립보드 관리자로, 이미지 속 텍스트 검색과 보드를 지원하며 기록은 디스크에 암호화됩니다. [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![][NAT]
 * [Pesty](https://github.com/momenbasel/pesty) - 색상 구분된 슬라이딩 스트립으로 클립보드 기록을 보여주는 무료 오픈소스 클립보드 관리자. [![][OSS]](https://github.com/momenbasel/pesty) ![][FREE]
 * [SaneClip](https://saneclip.com) - 기록, Touch ID 보호, 민감 정보 감지를 갖춘 클립보드 관리자. [![][OSS]](https://github.com/sane-apps/SaneClip)
@@ -1268,6 +1279,7 @@ Awesome Mac
 * [Atoll](https://github.com/Ebullioscopic/Atoll) - 노치를 미디어 제어, 라이브 활동, 빠른 유틸리티를 담은 다이내믹 아일랜드형 허브로 바꿔준다. [![][OSS]](https://github.com/Ebullioscopic/Atoll)
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - 앱별로 메뉴 바 아이콘을 숨기고 클릭, 마우스 오버, 단축키로 다시 표시하는 macOS 27용 메뉴 바 관리 도구. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com/) - 메뉴 바 아이콘 정리 및 관리.
+* [Bartu](https://github.com/bvrtu/bartu) - macOS·iPhone 알림, 지금 재생 중, 라이브 활동, 파일 선반, 클립보드 기록, 코딩 에이전트 상태 카드을 노치에 모은 오픈 소스 다이내믹 아일랜드. [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 실시간 와트 수, 앱별 에너지 사용량, 충전 기록, 배터리 소모 분석으로 무엇이 배터리를 소모하는지 100% 로컬로 보여주는 도구. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [Belay](https://perfectoweb.github.io/Belay/) - Keeps your Mac awake only while a local AI coding agent is working, and lets it sleep the moment the work stops. ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
 * [Candela](https://candela.fyi) - 외장 모니터를 돌보는 메뉴 막대 앱. OLED 번인 방지, 패널 상태 기록, 그리고 밝기, 음량, 대비의 일상 제어. [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
@@ -1287,6 +1299,7 @@ Awesome Mac
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - 메모리 압력에 초점을 맞춘 RAM, CPU, 네트워크, 디스크용 경량 메뉴 막대 모니터. [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - Apple Silicon Mac용 팬 제어 도구. 메뉴 막대 앱, 온도 기반 프로필, CLI를 제공. [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
 * [Nook](https://github.com/siliconile/Nook) - 브라우저를 포함한 모든 플레이어의 재생 컨트롤, 볼륨·밝기 HUD, 집중 타이머, 미리 알림, 할 일, Markdown 메모, 파일 선반을 노치에 담은 오픈 소스 앱. [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
+* [Openbar](https://openbar.run) - Claude Code, Codex 등 31가지 코딩 에이전트 세션을 노치에 모아 보여 주고, 전체 명령이나 diff를 보며 도구 실행을 허용하고 질문에 답하고 답장을 보낼 수 있는 앱. 메뉴 막대 도구 모음 포함. [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - 메뉴 막대 휴식 알림 앱. 휴식 시간이 되면 실시간으로 그려지는 바다가 화면을 채우고, 먼 곳을 바라보게 한 뒤 1분간 느린 호흡을 안내합니다. [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
 * [Perch](https://perchapp.dev) - Claude Code, Codex, OpenCode, pi 세션을 한곳에서 다루는 키보드 중심 MacBook 노치 앱으로, 각 세션의 진행 상황을 보고 노치에서 바로 답하며 해당 창이나 터미널 패널로 바로 돌아갈 수 있다. [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - 노치를 VPN 연결, 모든 브라우저의 탭 그룹, 현재 재생 중인 곡, 캘린더, 온디바이스 번역, 클립보드 기록을 모은 제어 센터로 바꿔준다. [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
@@ -1304,12 +1317,14 @@ Awesome Mac
 * [DynamicHorizon](https://dynamichorizon.app) - 노치 영역에 미디어 제어, 알림, 시스템 표시를 추가하는 도구.
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 메뉴 막대 아래와 Dock에 크리스마스 조명을 달고 창 위에 눈이 쌓이게 하는 도구. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Frostline](https://yorben.me/frostline/) - 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원. [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
+* [Glowbar](https://kombuchelada.github.io/glowbar/) - GIGABYTE AORUS FO 시리즈 모니터의 RGB LED 라이트 바를 제어하는 오픈 소스 메뉴 막대 앱으로, CLI와 Home Assistant를 지원합니다. [![][OSS]](https://github.com/Kombuchelada/glowbar) ![][FREE] ![][NAT]
 * [GravityBox](https://github.com/Enzoo404/gravitybox) - Google Antigravity용 네이티브 Swift 메뉴 막대 패널 및 콘솔로, 5시간/주간 할당량 모니터링, 실시간 생성 텔레메트리 HUD, API 비용 분석, 안전한 계정 전환 및 HTTP 프록시를 지원합니다. [![][OSS]](https://github.com/Enzoo404/gravitybox) ![][FREE] ![][NAT]
 * [GravityNotch](https://adrielakak.github.io/GravityNotch/) - 노치를 macOS Tahoe에서 작동하는 시스템 HUD, 싱크 가사를 지원하는 잠금 화면 플레이어, 클립보드 기록, Claude Code 에이전트 실시간 추적을 갖춘 다이내믹 아일랜드형 허브로 바꿔준다. [![][OSS]](https://github.com/adrielakak/GravityNotch) ![][FREE] ![][NAT]
 * [HeyMate](https://getheymate.vercel.app) - 화면에 대해 음성으로 답하고 계획을 승인한 뒤 Claude Code, Codex, OpenCode 에이전트를 실행하는 MacBook 노치 AI 어시스턴트로, 미디어, 파일 선반, 캘린더 위젯도 제공합니다. [![][OSS]](https://github.com/UmarSiddiqui/heymate) ![][FREE] ![][NAT]
 * [Hidden Bar](https://github.com/dwarvesf/hidden) - 메뉴 바 아이콘을 숨겨주는 초경량 도구. [![][OSS]](https://github.com/dwarvesf/hidden) ![][FREE]
 * [HideNotch](https://hidenotch.app) - 메뉴 막대를 검은색으로 칠해 MacBook 노치가 자연스럽게 섞이도록 하며, 화면 모서리를 둥글게 만들 수도 있습니다. [![][OSS]](https://github.com/niklasravnsborg/HideNotch) ![][FREE] ![][NAT]
 * [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - 인디 메이커를 위한 무료 오픈 소스 커맨드 센터로, 메뉴 막대에서 성과, 주의할 점, 다음 할 일을 보여 줍니다. [![][OSS]](https://github.com/priyevsingh/hmunmawi) ![][FREE] ![][NAT]
+* [Laylakqor](https://github.com/Abbos29/laylakqor) - 창 위에 쌓이는 눈을 내리게 하고 실제 날씨를 따를 수도 있으며, 화면 아래 눈 더미가 집중 타이머가 되고 마우스로 울리는 새해 조명과 눈사람도 있는 앱. [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - 단축키와 자동화로 블루투스 기기를 관리하는 메뉴 막대 도구. [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - 원활한 Google Drive 동기화를 위한 메뉴 바 앱. [![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [Itsytv](https://itsytv.app/) - 메뉴 바에서 Apple TV를 제어. [![][OSS]](https://github.com/nickustinov/itsytv-macos) ![][FREE]
@@ -1335,6 +1350,7 @@ Awesome Mac
 * [Stats](https://github.com/exelban/stats) - 메뉴 바의 시스템 상태 모니터. [![][OSS]](https://github.com/exelban/stats) ![][FREE]
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - 파일을 드래그하는 중 키를 누르고 휠에 놓으면 비디오, 오디오, 이미지, PDF를 변환할 수 있는 메뉴 바 파일 변환기. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
 * [SwitchStation Rail](https://switchstation.sssflow.com/rail) - Claude Code, Codex, Antigravity 중 어떤 세션이 입력을 기다리는지 메뉴 막대에 보여주고 한 번의 클릭으로 해당 창을 앞으로 가져오는 오픈 소스 도구. [![][OSS]](https://github.com/sssflow/switchstation-rail-mac) ![][FREE]
+* [Sysbar](https://sysbar.atanur.dev/) - 창 전환기, 실행기, 받아쓰기, 시스템 모니터 같은 일상 도구를 노치 주변에 모아 주는 오픈 소스 앱. [![][OSS]](https://github.com/Atanur/sysbar) ![][FREE] ![][NAT]
 * [NetFluss](https://www.ranagmbh.de/netfluss/) - 실시간 업로드·다운로드 속도와 대역폭 사용 앱을 보여주는 네이티브 메뉴 바 앱입니다. [![][OSS]](https://github.com/rana-gmbh/netfluss) ![][FREE] ![][NAT]
 * [Netty](https://alvaldes.github.io/netty/) - 인터넷이 실제로 응답하는지 보여 주고 지연 시간, 지터, 패킷 손실, 속도 테스트도 제공하는 오픈 소스 메뉴 바 앱입니다. [![][OSS]](https://github.com/alvaldes/netty) ![][FREE] ![][NAT]
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 시스템 지표, 미디어 제어, 빠른 메모, 화면 녹화, 작업 프로필을 갖춘 MacBook 노치 중심의 컨트롤 센터. [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
@@ -1422,6 +1438,7 @@ Awesome Mac
 
 * [AppPorts](https://github.com/wzh4869/AppPorts) - `/Applications`의 실행 링크를 유지한 채 앱을 외부 저장소로 옮기는 도구. [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - 파일을 휠에 끌어다 놓아 압축하고 푸는 메뉴 바 아카이브 도구. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
+* [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) - SFTP, FTP, S3를 지원하는 듀얼 패널 파일 관리자로, 네트워크 공유는 잠자기 후 자동으로 다시 연결되고 7z와 RAR 압축을 다루며 macFUSE 없이 USB로 Android 휴대폰을 열 수 있음. 개인 및 비상업적 이용은 무료. ![][NAT]
 * [Blankly](https://github.com/Guf-Hub/blankly) - 단축키나 우클릭 메뉴로 열려 있는 Finder 폴더에 새 파일이나 폴더를 만들고, 사용자 템플릿도 지원. [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Dazzi](https://dazziapp.com/) - 문서, 채팅, 메일 안의 내용을 검색하고 출처와 함께 답하며, 같은 파일의 여러 버전을 하나로 묶어 보여주는 AI 파일 관리자.
 * [DropKeeper](https://direcat.net/dropkeeper/) - 새로 다운로드한 파일마다 만료 시간을 지정하고 만료된 파일을 휴지통으로 옮기는 오픈 소스 앱(실행 취소 지원). [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
