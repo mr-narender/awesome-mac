@@ -317,6 +317,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [QOwnNotes](https://www.qownnotes.org/) - Bloco de notas de código aberto com suporte a Markdown e gerenciador de lista de tarefas. [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Quick Note](https://quicknoteapp.com) - Notas adesivas coloridas na barra de menus. [![][APP]](https://apps.apple.com/in/app/quick-note-in-the-menu/id1472935217?platform=mac)
 * [Quiver](https://happenapps.com/#quiver) - Combine texto, código, Markdown e LaTeX em uma única nota com visualização ao vivo.
+* [Tisty](https://www.tisty.app/) - Espaço de trabalho local-first e de código aberto para notas, documentos e tarefas em Markdown puro, com sincronização criptografada opcional e servidor MCP local. [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://docs.vnote.fun) - Aplicativo de anotações em Markdown de código aberto, com editor refinado. [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - Aplicativo de anotações minimalista e sem distrações, com Markdown e organização por hashtags. [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 
@@ -352,6 +353,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - Leitor RSVP de código aberto para EPUB, PDF e artigos da web, com visualização de texto completo. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - Leitor de e-books de código aberto com interface limpa e recursos de leitura poderosos. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - Leitor de e-books com IA, busca semântica, chat e gerenciamento de anotações. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - Leitor de PDF para estudar em que só a página fica à vista: todo o resto congela sob uma camada de gelo fosco. [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - Software profissional de diagramação e publicação. [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - Editor de ebooks EPUB multiplataforma. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - Leitor de e-books para os formatos PDF, CBZ e CBR, com busca por Texto ao Vivo. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
@@ -505,6 +507,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PPRows](https://github.com/jkpang/PPRows) - Aplicativo para calcular quantas linhas de código você escreve. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - Um monitor de processos limpo e poderoso.
 * [PushMate](https://pushmate.app) - Resolve problemas comuns de notificações push no macOS.
+* [Qubit](https://usequbit.app) - App nativo de código aberto para Kubernetes e SSH: navegue por todos os recursos do cluster, acompanhe logs, execute comandos em contêineres e gerencie hosts SSH, chaves, SFTP e encaminhamento de portas. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - Uma ferramenta indispensável para desenvolvedores web, para um desenvolvimento responsivo mais rápido. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Espaço de trabalho de código aberto em que agentes de programação de CLI, como Claude Code, Codex, Copilot CLI e pi, trabalham juntos em uma tarefa como uma equipe, cada um em seu próprio terminal real. [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - Conjunto de scripts de shell (para bash e zsh) que melhora sua interação com o git. ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
@@ -608,6 +611,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [GitHub Desktop](https://desktop.github.com/) - O GUI oficial do GitHub. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - O cliente Git com GUI mais popular para Windows, Mac e Linux.
 * [GitOS](https://gitos.angelsaikia.com/) - Cliente Git que escolhe automaticamente a conta certa do GitHub para cada repositório. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
+* [GitPico](https://github.com/WillSuo-Github/GitPico) - Cliente Git nativo em SwiftUI para macOS com staging por bloco/linha, rebase interativo, worktrees e recuperação local. ![][FREE] ![][NAT]
 * [GitUp](https://gitup.co/) - Um cliente Git simples e poderoso。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitX-dev](https://rowanj.github.io/gitx/) - Fork do [cliente GUI do Git para OS X de Pieter](https://github.com/pieter/gitx). Inclui barra lateral de branches/tags e várias correções. [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
 * [Heres](https://github.com/trenchrun/heres) - Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
@@ -1085,6 +1089,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Ardour](https://ardour.org/) - Software de áudio multiplataforma para gravação e edição multipista. [![][OSS]](https://github.com/Ardour/ardour)
 * [Audacity](https://www.audacityteam.org/) - Software de áudio gratuito, de código aberto e multiplataforma para gravação e edição multipista. [![][OSS] ![][FREE]](https://github.com/audacity/audacity)
 * [Audio Hijack](https://www.rogueamoeba.com/audiohijack/) - Grave o áudio de qualquer aplicativo, incluindo chamadas VoIP do Skype, transmissões da web no Safari e muito mais.
+* [AudioAnchor](https://github.com/wata/AudioAnchor) - App na barra de menus que mantém a saída de som no dispositivo que você escolher, como seus AirPods, e a traz de volta quando o macOS a muda. [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - Reproduza o áudio do seu Mac no AirPlay, Google Cast e alto-falantes locais ao mesmo tempo, sincronizado. [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
 * [BeMyEars](https://www.bemyears.cn/) - Ferramenta de legendas ao vivo com transcrição no dispositivo e suporte a vários idiomas. ![][FREE]
 * [BitSpring](https://bitspring.app/) - Player de música bit-perfect de código aberto com DSD nativo, taxa de amostragem por faixa até 768 kHz e EQ de fones AutoEQ. [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
@@ -1132,6 +1137,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Muxie](https://muxie.duhnnie.com) - Scrobbler do Last.fm para Apple Music, Spotify Desktop, iPod Classic, dispositivos Rockbox e alguns outros. ![][FREE]
 * [Natron](https://natrongithub.github.io/) - Software de composição baseado em nós e de código aberto. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - Cliente nativo do SoundCloud com reprodução contínua sem pausas, fila com arrastar e soltar, Chromecast e um player de vinil em tela cheia. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
+* [Needle](https://yorben.me/needle/) - Mostra o que está tocando no canto vazio ao lado do Dock: a capa e o título na cor da capa. Funciona com Música, Spotify e qualquer app em Reproduzindo Agora. [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/) - Letras sincronizadas de código aberto para Spotify, Apple Music, NetEase Cloud Music, QQ Music e Soda Music na barra de menus, ao lado do notch ou acima do Dock. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Nuclear](https://nuclearplayer.com/) - Player de música em streaming que encontra música gratuita para você. [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenSpatial](https://github.com/dortanes/openspatial) - Áudio espacial de código aberto para qualquer fone de ouvido, reproduzindo cada app como surround 7.1 com rastreamento de cabeça. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
@@ -1427,6 +1433,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tunnelbear](https://www.tunnelbear.com) - Serviço de VPN simples para navegação segura e troca de localização. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Interface gráfica gratuita e de código aberto para OpenVPN no OS X. ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - App na barra de menus para direcionar domínios e serviços específicos para fora da sua VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
+* [Waygate](https://github.com/blitzederich/waygate) - Transforma o Mac em um gateway de rede local que compartilha sua VPN com outros dispositivos, com roteamento por dispositivo e kill switch. [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - Serviço de VPN e proxy com bloqueio de anúncios e troca flexível de servidores. ![][FREE]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN. [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - VPN em malha para conectar dispositivos, serviços e usuários com segurança. ![][FREE]
@@ -1791,7 +1798,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
 * [Linear Mouse](https://linearmouse.app/) - Controle total do mouse. Altere a velocidade, a direção da rolagem, o tipo de ponteiro e muito mais. [![][OSS]](https://github.com/linearmouse/linearmouse)
-* [LinkUnbound](https://www.linkunbound.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
+* [TaBear](https://www.tabear.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Macaify](https://macaify.com) - Uso rápido do ChatGPT, leve, limpo e com foco no teclado. ![][FREE]
 * [Mac Mouse Fix](https://macmousefix.com) - Uma forma simples de melhorar o seu mouse. [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
 * [Memo Widget](https://sindresorhus.com/memo-widget) - Notas adesivas na sua área de trabalho. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
@@ -1839,6 +1846,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Trello](https://trello.com) - Uma ferramenta de colaboração que organiza seus projetos em quadros Kanban.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [Ukelele](https://software.sil.org/ukelele/) - Editor de layout de teclado Unicode.
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Widget de calendário para a área de trabalho que reúne Google, iCloud, Outlook, Lembretes da Apple, Canvas e outros prazos de LMS, Todoist, Asana e Trello, com adição rápida na barra de menus. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
+* [Veil](https://yorben.me/veil/) - Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando. [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Velja](https://sindresorhus.com/velja) - Seletor de navegador que permite abrir links em um navegador específico ou em um aplicativo de desktop.  [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Volant](https://usevolant.com) - Launcher privado e de código aberto para aplicativos, arquivos, cálculos, notas, histórico da área de transferência e agentes de programação. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - Launcher de código aberto multiplataforma com busca local rápida e extensibilidade por plugins. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
@@ -1913,9 +1921,9 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MacPass](https://macpass.github.io/) - Cliente KeePass de código aberto para Mac OS. [![][OSS] ![][FREE]](https://github.com/mstarke/MacPass)
 * [Mactokio](https://github.com/dalirnet/mactokio) - Autenticador TOTP/HOTP nativo que importa contas por leitura de QR code pela webcam e mantém os segredos criptografados com AES-256 no dispositivo. [![][OSS]](https://github.com/dalirnet/mactokio) ![][FREE] ![][NAT]
 * [NotchOTP](https://github.com/Photon94/NotchOTP) - Autenticador TOTP nativo com painel do tamanho do notch, atalhos de teclado e armazenamento local no Keychain. ![][FREE] ![][NAT]
+* [Rowel](https://rowel.app/) - Gerenciador de senhas e segredos local-first, com passkeys, TOTP e chaves SSH em um cofre criptografado no dispositivo. [![][OSS]](https://github.com/fwdai/rowel) ![][FREE]
 * [SafeInCloud](https://safe-in-cloud.com/en/) - Gerenciamento de senhas multiplataforma, app de baixo custo! [![][APP]](https://apps.apple.com/app/safeincloud-password-manager/id883070818?platform=mac)
 * [Strongbox](https://strongboxsafe.com/) - Gerenciador de senhas compatível com o KeePass e suporte ao Password Safe. [![][OSS]](https://github.com/strongbox-password-safe/Strongbox) [![][APP]](https://apps.apple.com/us/app/strongbox/id1270075435?platform=mac)
-* [Swifty](https://getswifty.pro/) - Gerenciador de senhas gratuito, offline-first, para macOS, Windows e Linux. [![][OSS]](https://github.com/swiftyapp/swifty) ![][FREE]
 
 ### Ferramentas do Finder
 
