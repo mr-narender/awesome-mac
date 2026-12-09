@@ -740,6 +740,7 @@ Awesome Mac
 * [Atomic Agent](https://atomicagent.io/) - 本地优先的 CLI 和 TUI 编程代理，在本机完全运行开源权重模型，支持 MCP 与 56 个内置工具。 [![][OSS]](https://github.com/AtomicBot-ai/atomic-agent) ![][FREE]
 * [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - 支持本地和云模型并集成 MCP 的开源 AI 聊天客户端。 [![][OSS]](https://github.com/AtomicBot-ai/Atomic-Chat)
 * [Atticus](https://saarthurr.github.io/atticus-mac/) - 开源语音助手，使用你的 Claude 订阅运行，做过一次的任务就会学会，支持听写、屏幕指引和后台代理。 [![][OSS]](https://github.com/SaarthurR/atticus-mac) ![][FREE]
+* [Autark](https://openautark.com/) - 开源桌面应用，由管理者智能体组建 AI 智能体团队，成员之间互相派发任务并按计划工作，使用你现有的 Claude 或 ChatGPT 订阅。 [![][OSS]](https://github.com/teydra/OpenAutark) ![][FREE]
 * [BaseHalf](https://basehalf.com) - 把文件夹打开成画布的开源桌面应用，笔记、PDF 和媒体都在画布上，Claude Code、Codex 等 AI 智能体在旁边处理同一批文件。 [![][OSS]](https://github.com/Pointa-Labs/basehalf) ![][FREE]
 * [BitFun](https://openbitfun.com/) - 为每个任务生成专属交互界面的开源 AI 智能体，并将聊天与实时状态联动。 [![][OSS]](https://github.com/GCWing/BitFun) ![][FREE]
 * [BotArk](https://qybaihe.github.io/botark/) - 开源（MIT）跨平台原生桌面工作台，聚合 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue 与 Hermes，支持跨平台多 Agent 协作室、单账号独立代理隔离与受控本地 MCP。 [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
@@ -761,6 +762,7 @@ Awesome Mac
 * [Cursor Voice](https://cursorvoice.app) - 常驻光标旁的语音助手，可看屏幕并通过 OpenAI Realtime API 控制应用。 [![][OSS]](https://github.com/cursorvoice/cursor-voice) ![][FREE]
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 开源的桌面端数据库 MCP 网关，把多种数据库聚合为一个具备只读防护且可审计的入口，供 AI Agent 访问。 [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - 基于 DeepSeek Harness 的桌面 AI 工作区，可为网站任务创建并复用 WebMCP 工具。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
+* [Doan](https://doan.design) - 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。 [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [Enconvo](https://www.enconvo.com/zh-CN) - 能看懂屏幕并在各类应用中执行任务的 AI 智能体。
 * [Even](https://even.dev) - 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。 ![][FREE]
 * [Fazm](https://fazm.ai) - 一款可用语音控制应用、文件和工作流的开源 AI 代理。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
@@ -776,6 +778,7 @@ Awesome Mac
 * [Hush](https://github.com/OgnjenAdzic28/hush) - 开源的 CLI 和 MCP 服务器，让 AI Agent 在后台操作任意 Mac 应用，每个动作约 178 毫秒，不抢焦点，也不移动你的鼠标指针。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [Jan](https://jan.ai/) - 开源的 ChatGPT 替代方案，可完全离线在你的电脑上运行。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - 面向编码智能体（Claude Code、Codex、OpenCode）的原生 SwiftUI 工作区，文件在旁边打开，支持通过 MCP 共享记忆、夜间任务，以及本地或 API 模型。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
+* [Kaeso](https://kaeso.app/mac) - 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。 [![][OSS]](https://github.com/logicplanes/kaeso/tree/dev/apps/desktop) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - 开源的 Apple 芯片大语言模型推理引擎，基于原生 Metal 内核与神经网络引擎，提供 OpenAI 和 Anthropic 兼容 API，并可一条命令启动本地编码智能体。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
 * [kwant](https://kwant.si) - 自托管的 AI 机器人团队，以一个 Rust 二进制运行，支持空间、本地模型、交接与审批。 [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
 * [Linggen](https://linggen.dev) - 本地优先的个人 AI 助手，照看音乐、财务、健康和游戏，并在这些领域间共享同一份记忆，在你的 Mac 上使用你选择的模型运行。 [![][OSS]](https://github.com/linggen/linggen)
@@ -791,6 +794,8 @@ Awesome Mac
 * [Relay](https://github.com/ahmetcankacar54/relay) - 在多个账号之间切换 Claude 应用，在所有账号上保留 Claude Code 历史，并查看每个账号的 5 小时和每周限额。 [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
 * [Rota](https://github.com/psardana/rota) - 开源的守门工具，带菜单栏应用，告诉 Claude Code、Codex 等编程智能体何时可以使用 Mac 的 CPU、内存和 GPU，并让它们的任务避开你预留的时间。 [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
 * [MiniClaw](https://miniclaw.bot) - 具备记忆和自动化能力的本地优先个人 AI 代理。 ![][FREE]
+* [Miolo](https://miolo.migsilva.dev) - 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。 [![][OSS]](https://github.com/migsilva89/miolo) ![][FREE]
+* [MLX Stack](https://github.com/mukhanov/mlx-stack) - 原生菜单栏应用：按内存预算加载 MLX 与 llama.cpp 模型，为编程智能体提供本机 OpenAI/Anthropic 兼容 API、配置备份与恢复及实时监控。 [![][OSS]](https://github.com/mukhanov/mlx-stack) ![][FREE] ![][NAT]
 * [MoMo Agent](https://github.com/Miri-Labs/MoMo-Agent) - 专为 Apple Watch、iPhone 与 Mac 原生打造的开源自托管全天候个人智能体，支持端侧 CoreML 免费语音转录、内置 Tailscale 与多级双链 Markdown 记忆库。 [![][OSS]](https://github.com/Miri-Labs/MoMo-Agent) ![][FREE] ![][NAT]
 * [mu](https://github.com/qybaihe/mu) - 开源编程智能体，提供命令行和桌面端，由小型判定模型做例行判断，比如哪些内容进入上下文、被拦下的命令是不是用户要求的。 [![][OSS]](https://github.com/qybaihe/mu) ![][FREE]
 * [Mudroom](https://github.com/Kernel-Hunter/mudroom) - 开源应用和命令行工具，在 Linux 微虚拟机中基于项目的写时复制克隆运行 Claude Code、Codex 等编程智能体，并可像审查 Pull Request 一样审阅和应用其改动。 [![][OSS]](https://github.com/Kernel-Hunter/mudroom) ![][FREE] ![][NAT]
@@ -938,6 +943,7 @@ Awesome Mac
 * [Point](https://point-site-opal.vercel.app) - 开源的按住说话听写工具，说话时可圈出屏幕区域，把文字和标注截图一起发送给 Claude Code、Cursor 或任意聊天应用，语音在本地识别。 [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - 基于 Parakeet TDT v3（CoreML/ANE）的 Apple Silicon Mac 本地极速全局热键语音输入工具。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - 开源的本地语音听写工具，使用 Parakeet 或 Whisper 在任意应用中输入文字，还能记录会议笔记、区分发言人并生成摘要。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
+* [Resonant](https://www.onresonant.com) - 免费开源的本地语音听写与无机器人会议记录 Mac 应用，内置包含 11 个工具的 MCP 服务器。 [![][OSS]](https://github.com/tohmsc/resonant-community) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - 免费的按住说话听写工具，支持 99 种语言：Whisper 和本地大语言模型按当前应用的语气去除口头语和自我更正，数据不离开你的 Mac；附带命令行工具和 MCP 服务器。 [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - 开源的本地语音听写工具，在神经网络引擎上运行 NVIDIA Parakeet 模型，并在任意应用的光标处输入文字。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - 免费开源的 Mac 菜单栏应用，可在本地完成会议记录和按住说话听写，并将笔记保存为普通 Markdown，还带有本地只读 MCP 服务器。 [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
@@ -1324,6 +1330,7 @@ Awesome Mac
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - 把 iPhone 变成 Mac / Windows 电脑的无线键盘、触控板和语音输入，通过局域网 Wi-Fi 连接。 [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Type2Phone](https://www.houdah.com/support/) - 把 Macbook 键盘变为 iPhone 的蓝牙键盘。 [![][APP]](https://apps.apple.com/cn/app/type2phone-bluetooth-keyboard/id472717129?platform=mac)
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 支持拼音与注音，配备简体中文和繁体中文专用词库的中文输入法。 [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
+* [字游 Zyo](https://github.com/owenuone/Zyo) - 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。 [![][OSS]](https://github.com/owenuone/Zyo) ![][FREE]
 * [WBIM](http://www.glamtime.com.cn/wbim) - 五笔输入法。[![][APP]](https://apps.apple.com/cn/app/wbim-%E5%86%99%E5%AD%97%E6%9D%BF/id929844708?platform=mac)
 * [搜狗输入法](http://pinyin.sogou.com/mac/) - 搜狗输入法。![][FREE]
 * [百度输入法](https://srf.baidu.com/input/mac.html) - 支持拼音五笔输入。![][FREE]
@@ -1377,6 +1384,7 @@ Awesome Mac
 
 * [Bob](https://apps.apple.com/cn/app/id1630034110?platform=mac) - 简小好用的翻译工具，支持语言自动检测，截图翻译。[![][APP]](https://apps.apple.com/cn/app/id1630034110?platform=mac)
 * [DeepL](https://www.deepl.com/zh/macos-app) - 拥有深度神经学习网络的翻译软件，自称世界上最准确的翻译软件，在学术论文和科技文章方面优于其他同类软件。![][FREE]
+* [Dranslate](https://itchworks.net/en/dranslate) - 菜单栏翻译工具，在所选文字旁边的小窗口中显示译文，使用 Apple 翻译，也可选用 Gemini。 [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easydict](https://github.com/tisfeng/Easydict) - 简洁的词典与翻译工具，用于查词和翻译文本。 [![][OSS]](https://github.com/tisfeng/Easydict)
 * [eudic](https://www.eudic.net/v4/en/app/download) - 欧路词典,权威的英语词典软件 英语学习者必备的工具
 * [Grammarly](https://app.grammarly.com/) - 修正英语语法及用语
@@ -1475,6 +1483,7 @@ Awesome Mac
 * [sing-box](https://github.com/SagerNet/sing-box) - 通用代理平台。 [![][OSS]](https://github.com/SagerNet/sing-box) ![][FREE]
 * [Shimo](https://www.shimovpn.com/) - 连接大量 VPN 的应用。
 * [Surge](https://nssurge.com/) - 科学上网。
+* [tailmux](https://github.com/GrowlyX/tailmux) - 同时连接多个 Tailscale tailnet，并把每个连接发往对应的 tailnet，带菜单栏应用。 [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
 * [tinc](https://www.tinc-vpn.org) - VPN 软件。[![][OSS]](https://github.com/gsliepen/tinc)![][FREE]
 * [Tailscale](https://tailscale.com) - 用于安全连接设备、服务和用户的网状 VPN。 ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - 现代开源 VPN 协议，最初由 AdGuard VPN 开发。 [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
@@ -1557,6 +1566,7 @@ Awesome Mac
 * [MessAuto](https://github.com/LeeeSe/MessAuto) - 自动提取Mac平台的短信和邮箱验证码 [![][OSS]](https://github.com/LeeeSe/MessAuto) ![][FREE]
 * [Metrune](https://treafree.github.io/Metrune/) - 本地优先的专注工作台，将任务、AI 编程、GitHub 活动、设备事件、徽章和报告汇入 MacBook 刘海。 ![][FREE]
 * [MindMac](https://mindmac.app/) - 在一个客户端中使用多种 AI 模型与服务。
+* [Mirrorcord](https://az-13.github.io/mirrorcord/) - 开源应用，在窗口中查看并控制通过 USB 连接的 iPhone，适用于无法使用 iPhone 镜像的 Mac。 [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Mos](https://mos.caldis.me/) - 让你的鼠标滚轮丝滑如触控板。[![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - 归档管理工具，支持归档文件的预览和提取。[![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
 * [Magic Switch](https://magic-switch.com/) - 在多台电脑之间切换 Magic Keyboard、Mouse 和 Trackpad。
@@ -1642,6 +1652,7 @@ Awesome Mac
 * [CopyQ](https://hluk.github.io/CopyQ) - 高级功能剪贴板管理工具。 [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
 * [Cue](https://cue.hridya.tech) - 读取当前输入框，只粘贴剪贴内容中合适部分（如邮箱地址或电话号码）的剪贴板工具。 [![][OSS]](https://github.com/hridaya423/cue) ![][FREE] ![][NAT]
 * [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop) - 在任意设备间复制粘贴，就像在同一台设备上操作一样自然流畅。 [![][OSS]](https://github.com/CrossPaste/crosspaste-desktop) ![][FREE]
+* [Deck](https://deckclip.app/) - 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。 ![][FREE] ![][NAT]
 * [Flycut](https://github.com/TermiT/Flycut) - 面向开发者的干净简单的剪贴板管理器。 [![][OSS]](https://github.com/TermiT/Flycut) ![][FREE]
 * [iCopy](https://apps.apple.com/cn/app/icopy-%E5%89%AA%E5%88%87%E6%9D%BF-%E5%BF%AB%E6%8D%B7%E5%9B%9E%E5%A4%8D%E5%B7%A5%E5%85%B7/id1638023723?platform=mac) - 剪贴板管理，快捷回复，效率倍增神器 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/icopy-%E5%89%AA%E5%88%87%E6%9D%BF-%E5%BF%AB%E6%8D%B7%E5%9B%9E%E5%A4%8D%E5%B7%A5%E5%85%B7/id1638023723?platform=mac)
 * [iPaste](https://en.toolinbox.net/iPaste) - 轻巧高效的剪贴板工具。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1056935452?ls=1&at=1000lv4R&ct=iPaste_me&platform=mac)
@@ -1696,6 +1707,7 @@ Awesome Mac
 * [Lafz Prompter](https://lafz.waqasrana.space/) - 位于 MacBook 刘海下方的提词器，可在屏幕共享中隐藏，随你说话自动滚动，并以波斯体（Nastaliq）显示乌尔都语。 [![][OSS]](https://github.com/ranawaqas-ai/lafz-prompter) ![][FREE] ![][NAT]
 * [MacResourceMonitor](https://github.com/x0c/MacResourceMonitor) - 菜单栏 CPU 监控工具，直观查看高占用进程并支持一键结束。 [![][OSS]](https://github.com/x0c/MacResourceMonitor) ![][FREE] ![][NAT]
 * [Nook](https://github.com/siliconile/Nook) - 开源刘海应用，提供支持任意播放器（包括浏览器）的正在播放控制、音量与亮度 HUD、专注计时器、提醒事项、任务、Markdown 笔记和文件暂存架。 [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
+* [Notch Studio](https://dark-shaun.github.io/NotchStudio/) - 开源刘海岛设计工具，可拖入专注计时器、正在播放、下一场会议和字数目标等小组件，并发布到真实的刘海中。 [![][OSS]](https://github.com/Dark-Shaun/NotchStudio) ![][FREE] ![][NAT]
 * [Openbar](https://openbar.run) - 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。 [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - 菜单栏休息提醒应用：休息时间到时，实时渲染的海面铺满屏幕，提示你远眺，并引导一分钟的缓慢呼吸。 [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
 * [Perch](https://perchapp.dev) - 键盘优先的 MacBook 刘海应用，集中管理 Claude Code、Codex、OpenCode 与 pi 会话：查看每个会话的进展、直接在刘海中回复，并一键跳回对应的窗口或终端窗格。 [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
@@ -1712,6 +1724,7 @@ Awesome Mac
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - 将必应每日图片设为桌面和锁屏壁纸的菜单栏应用。 [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [DayBar](https://wangchujiang.com/daybar/) - 菜单栏本地日历(农历)和提醒事件应用。 [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
 * [Deskbridge](https://getdeskbridge.com) - 菜单栏应用，通过 USB 或 Wi-Fi 在 Mac 窗口中打开三星 Galaxy 手机的 DeX 桌面，并支持手机应用独立窗口、来电横幅和通知。
+* [DetectRadarBar](https://detectradar.com/macos/) - 原生菜单栏网络出口伴侣，实时显示出口 IP 与网络类型（DCH / RES / ISP）、TUN/PAC/系统代理状态、IPv6 泄露提醒及按需 AI 接口连通性。 [![][OSS]](https://github.com/harrisonwang/detect-radar) ![][FREE] ![][NAT]
 * [Dimble](https://dimble.fif7y.com) - 为 macOS 27 全新菜单栏打造的菜单栏管理工具，隐藏不需要的图标，需要时再显示。 [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
 * [DisplayLatch](https://hitesh-sisara.github.io/DisplayLatch/) - 让外接显示器在睡眠和重启后保持连接，并提供 DDC 亮度调节、分辨率切换和无需拔线即可断开显示器的功能。 [![][OSS]](https://github.com/Hitesh-Sisara/DisplayLatch) ![][FREE] ![][NAT]
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - 改变 macOS 菜单栏的颜色和形状：实时取色、渐变、音乐可视化和按应用配置。
@@ -1888,6 +1901,7 @@ Awesome Mac
 * [ShinyMac](https://github.com/pballada/shinyMac) - 开源 SwiftUI Mac 清理工具，提供一键智能护理、可查找残留文件的应用卸载、Xcode 清理、Space Lens 磁盘图和隐藏设置。 [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - 磁盘空间分析工具，将磁盘绘制为可逐层放大的嵌套矩形树图，扫描过程中实时填充。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 免费开源的磁盘空间分析工具，用旭日图和矩形树图可视化磁盘与云存储占用。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
+* [Sseuksak](https://itchworks.net/en/sseuksak) - 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 开源磁盘清理工具，只将项目移至废纸篓，并在删除重复文件前检查项目脚本是否仍在引用它。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 * [腾讯柠檬清理](https://lemon.qq.com/) - 一款免费的 Mac 系统清理软件，替代原来的 Mac 电脑管家，腾讯出品。[![][OSS] ![][FREE]](https://github.com/Tencent/lemon-cleaner)
 
