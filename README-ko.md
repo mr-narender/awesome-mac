@@ -815,6 +815,7 @@ Awesome Mac
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 자르기, 크기 조정, 주석, PNG·JPG·WebP·HEIC 변환을 지원하는 이미지 뷰어 겸 편집기. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 이미지를 일괄 변환·압축·크기 조정·이름 변경하여 웹용 JPEG, PNG, WebP, AVIF로 내보내는 도구. 반응형 너비와 프리셋을 지원하며 아무것도 업로드하지 않습니다. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
+* [Refbin](https://github.com/unreadcode/refbin) - 이미지, 동영상, 글꼴 등 참고 자료를 원래 위치에서 정리하고 OCR과 색상으로 검색하는 오픈 소스 라이브러리. [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
 * [RightFont](http://rightfontapp.com/) - 글꼴 관리 및 동기화 앱.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Swift와 Metal로 작성된 Apple 실리콘용 로컬 AI 이미지 생성 및 지시 기반 이미지 편집 오픈 소스 앱. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Seedance 2.5 또는 Wan 2.2 Animate로 영상 속 캐릭터를 교체하고 Apple 실리콘에서 전처리를 수행하는 오픈 소스 도구. [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
@@ -876,6 +877,7 @@ Awesome Mac
 * [Godmode Bot](https://usegodmode.com) - Claude 구독을 전용 브라우저에서 사용자의 로그인 정보로 컴퓨터 작업을 처리하는 상주 에이전트 팀으로 바꿔 주는 AI 동료.
 * [GroAsk](https://groask.com) - 선택한 텍스트를 AI 어시스턴트와 CLI 에이전트로 보내는 메뉴 막대 런처.
 * [Grux](https://gruxai.com) - 활성 창을 읽고 로컬 메일, 캘린더, 메모, 파일에 접근하는 메뉴 막대 어시스턴트. 자신의 API 키 또는 로컬 모델로 실행. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
+* [Holler](https://fermium.ltd.uk/apps/holler/) - AI 에이전트를 위한 크고 요란한 알림 앱으로, 로컬 MCP 서버나 HTTP API를 통해 알림음, 음성 메시지, 화면 가득한 큰 글씨를 보여줍니다. [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - AI 에이전트가 모든 Mac 앱을 백그라운드에서 조작하게 해 주는 오픈 소스 CLI 및 MCP 서버. 동작당 약 178ms이며, 포커스를 빼앗거나 포인터를 움직이지 않습니다. [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [Jan](https://jan.ai/) - 완전히 오프라인으로 실행 가능한 ChatGPT 오픈 소스 대안. [![][OSS]](https://github.com/menloresearch/jan) ![][FREE]
 * [JoeBro](https://joebro.pages.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode)를 위한 네이티브 SwiftUI 작업 공간. 파일을 옆에 열어 둔 채 MCP 공유 메모리, 야간 작업, 로컬 또는 API 모델을 지원합니다. [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
@@ -996,6 +998,7 @@ Awesome Mac
 * [Airmail](https://airmailapp.com/) - Mac용 빠른 메일 클라이언트.
 * [Canary Mail](https://canarymail.io/) - PGP 및 AI를 지원하는 안전한 이메일 앱. ![][FREE]
 * [Foxmail](http://www.foxmail.com/) - 빠른 이메일 클라이언트. ![][FREE]
+* [Hyperbox](https://hyperbox.email) - 오프라인 검색을 지원하고 HTML 메일을 웹 뷰 없이 그리는, Rust와 Qt로 작성된 오픈 소스 이메일 및 캘린더 클라이언트. [![][OSS]](https://github.com/daedlock/hyperbox) ![][FREE]
 * [Mailspring](https://getmailspring.com/) - 아름답고 빠른 오픈 소스 메일 클라이언트. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - 즉시 결과가 나오는 로컬 전문 검색과 스크립트 및 AI 에이전트용 명령줄을 갖춘 오픈 소스 IMAP 메일 클라이언트. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
 * [Spark](https://sparkmailapp.com/) - 스마트한 이메일 클라이언트. ![][FREE]
@@ -1076,6 +1079,7 @@ Awesome Mac
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - 다양한 포맷, 가사, 재생목록, 큐 관리를 지원하는 오프라인 음악 플레이어. [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - 템포를 바꾸지 않고 모든 앱 오디오의 키를 실시간으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
 * [Plays](https://github.com/velocityzen/Plays) - 여러 파일을 각자의 블록에 나란히 놓고 동시에 재생하는 오픈 소스 비디오·오디오 플레이어. [![][OSS]](https://github.com/velocityzen/Plays) ![][FREE]
+* [Plugin Organizer](https://github.com/Retromadee/plugin-organizer) - FL Studio의 플러그인 목록을 카테고리와 제조사별 폴더로 정리하고, 곡에서 사용하는 플러그인을 보여 줌. [![][OSS]](https://github.com/Retromadee/plugin-organizer) ![][FREE]
 * [Popcorn Time](https://popcorn-time.site/) - 토렌트 영화를 찾아보고 감상할 수 있는 스트리밍 도구. [![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
 * [Radif](https://www.yuvrajangadsingh.com/radif) - Tauri로 만든 비공식 오픈 소스 YouTube Music 클라이언트로, 동기화된 가사와 비디오 모드를 지원하며 YouTube Music Premium이 필요합니다. [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - 무대 조명, 레이저, MilkDrop 프리셋으로 Mac에서 재생 중인 음악의 비트에 맞춰 움직이는 페스티벌 라이트 쇼. [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
@@ -1290,6 +1294,7 @@ Awesome Mac
 * [Hiddify](https://github.com/hiddify/hiddify-app) - 여러 프록시 프로토콜과 구독을 관리할 수 있는 멀티플랫폼 클라이언트. [![][OSS]](https://github.com/hiddify/hiddify-app) ![][FREE]
 * [LockPlus](https://github.com/steiale/lockplus) - macOS가 직접 적용하는 킬 스위치를 갖춘 WireGuard 및 OpenVPN 클라이언트. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - 익명 계정과 강한 개인정보 보호를 앞세운 VPN 서비스. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
+* [Sail](https://github.com/unreadcode/sail) - 시스템 프록시와 TUN 모드, 구독, 규칙 기반 라우팅, 실시간 트래픽 모니터링을 지원하는 sing-box 기반 네이티브 프록시 클라이언트. [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
 * [TrustTunnel](https://trusttunnel.org/) - 현대적인 오픈 소스 VPN 프로토콜로, 원래 AdGuard VPN에서 개발되었습니다. [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
 * [Tunnelbear](https://www.tunnelbear.com) - 안전한 브라우징과 위치 전환을 위한 간단한 VPN 서비스. ![][FREE]
 * [unbraid](https://unbraid.app) - 앱별 VPN 클라이언트. 앱마다 다른 출구를 쓰거나 VPN을 거치지 않게 할 수 있고, 그동안 Tailscale은 계속 연결됩니다. [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
@@ -1403,6 +1408,7 @@ Awesome Mac
 * [HideNotch](https://hidenotch.app) - 메뉴 막대를 검은색으로 칠해 MacBook 노치가 자연스럽게 섞이도록 하며, 화면 모서리를 둥글게 만들 수도 있습니다. [![][OSS]](https://github.com/niklasravnsborg/HideNotch) ![][FREE] ![][NAT]
 * [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - 인디 메이커를 위한 무료 오픈 소스 커맨드 센터로, 메뉴 막대에서 성과, 주의할 점, 다음 할 일을 보여 줍니다. [![][OSS]](https://github.com/priyevsingh/hmunmawi) ![][FREE] ![][NAT]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - 창 위에 쌓이는 눈을 내리게 하고 실제 날씨를 따를 수도 있으며, 화면 아래 눈 더미가 집중 타이머가 되고 마우스로 울리는 새해 조명과 눈사람도 있는 앱. [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
+* [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - PDF, 스크린샷, SVG를 감열 프린터 라벨로 인쇄하는 메뉴 바 앱으로, Zebra ZPL을 기본 지원합니다. [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - 단축키와 자동화로 블루투스 기기를 관리하는 메뉴 막대 도구. [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - 원활한 Google Drive 동기화를 위한 메뉴 바 앱. [![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [Itsytv](https://itsytv.app/) - 메뉴 바에서 Apple TV를 제어. [![][OSS]](https://github.com/nickustinov/itsytv-macos) ![][FREE]
@@ -1418,6 +1424,7 @@ Awesome Mac
 * [Dimly](https://feuerbacher.me/projects/dimly) - 하나의 메뉴 막대 앱에서 여러 모니터의 밝기를 함께 제어하는 도구. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [RamDock](https://github.com/simonsruggi/RamDock) - 부하에 따라 색이 바뀌는 가벼운 메뉴 바 RAM·CPU 모니터. 프로세스 목록에서 자원을 많이 쓰는 프로세스를 종료하거나 강제 종료할 수 있음. [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - 디스플레이별 밝기, 색온도, 대비를 조절하고 프리셋, 일정, DDC/CI 모니터 제어를 지원하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
+* [DockTwin](https://github.com/docktwin356/DockTwin) - 두 번째 디스플레이에 Dock을 실시간으로 복제하는 오픈 소스 앱으로, 같은 앱, 확대 효과, 라이트/다크 모드, 터치 모니터를 지원합니다. [![][OSS]](https://github.com/docktwin356/DockTwin) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - 색상 필터, 밝기, 라이트/다크 모드를 일정에 따라 조절하고 밤에는 화면을 짙은 빨간색으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - 테마, 위젯, 팝업과 AeroSpace, yabai, OmniWM 워크스페이스를 지원하는 커스터마이즈 가능한 메뉴 바 대체 도구. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15에 macOS 26 스타일의 투명한 메뉴 막대를 제공하여 배경화면이 비쳐 보이게 합니다. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
@@ -1435,6 +1442,7 @@ Awesome Mac
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 시스템 지표, 미디어 제어, 빠른 메모, 화면 녹화, 작업 프로필을 갖춘 MacBook 노치 중심의 컨트롤 센터. [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - AI 코딩 에이전트 알림을 지원하는 macOS용 경량 Dynamic Island입니다. [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - 알림 배너의 위치와 모양을 바꾸고 알림 센터 패널을 사용자 지정 패널로 대체할 수 있는 앱. [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
+* [PanelBar](https://github.com/Retromadee/PanelBar) - macOS 13~15용 메뉴 막대 제어 패널로, 컨트롤을 이동, 크기 조절, 추가, 제거하고 직접 만든 단축어와 앱도 추가할 수 있음. [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - 애니메이션 캐릭터와 클릭 효과, 사운드로 마우스 커서에 개성을 더하는 가볍고 재미있는 macOS 앱. [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - MacBook 노치를 음악, 파일, 클립보드, 캘린더, 메모, 도구를 위한 라이브 활동과 커맨드 센터로 바꿔 줍니다. [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - SSH로 원격 NVIDIA GPU 서버를 모니터링하는 오픈소스 메뉴 바 앱입니다. [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
@@ -1577,7 +1585,7 @@ Awesome Mac
 * [Fannic](https://github.com/HanryYu/Fannic) - 예측 가능한 Mac 냉각을 위한 네이티브 팬 제어 앱. 사용자 지정 온도 곡선, 온도에 따라 반응하는 메뉴 막대와 시간 제한 속도 고정, 안전 복구 XPC 헬퍼 제공. [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac용 팬 제어 및 온도 모니터. 메뉴 막대 온도 표시, 수동·최대·Auto Boost 규칙·사용자 곡선 제어, 안전 장치가 있는 헬퍼와 CLI 제공. [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
 * [FanShift](https://github.com/KrisWonka/FanShift) - Apple Silicon Mac용 메뉴 막대 팬 제어 도구. 전역 단축키 하나로 직접 만든 온도 곡선을 전환. [![][OSS]](https://github.com/KrisWonka/FanShift) ![][FREE] ![][NAT]
-* [FixStat](https://github.com/BurakFixLab/fixstat) - Mac 수리를 위한 메뉴 막대 모니터 겸 진단 도구. 모델별 센서 이름, 배터리 셀 데이터, SSD SMART(USB 외장 드라이브 포함), 패닉 기록, 안내형 하드웨어 테스트 제공. [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
+* [FixStat](https://github.com/Lapsely/fixstat) - Mac 수리를 위한 메뉴 막대 모니터 겸 진단 도구. 모델별 센서 이름, 배터리 셀 데이터, SSD SMART(USB 외장 드라이브 포함), 패닉 기록, 안내형 하드웨어 테스트 제공. [![][OSS]](https://github.com/Lapsely/fixstat) ![][FREE] ![][NAT]
 * [ftop](https://github.com/Nongfsq/ftop) - 어떤 창 크기에도 레이아웃이 맞춰지는 Apple Silicon용 플로팅 시스템 모니터로, 코어별 사용률과 주파수, GPU, 메모리 압력, 네트워크를 표시합니다. [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 메뉴 막대나 단축키로 흑백 화면을 켜고 끄는 도구. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 어떤 Mac 앱이든 익숙한 이름과 아이콘으로 바꿔 줍니다. 앱 자체는 변경되지 않습니다. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
@@ -1634,6 +1642,7 @@ Awesome Mac
 * [Hungrymark](https://zhengying.github.io/hungrymark) - 파일, 폴더, 링크를 북마크하고 메뉴 막대에서 여는 도구.
 * [Hyperkey](https://hyperkey.app/) - Caps Lock이나 다른 보조 키를 Hyper 키로 바꾸는 도구. ![][FREE]
 * [iCMD](https://icmd.app) - 전역 퍼지 메뉴 검색과 Vim 스타일 탐색을 제공하는 도구.
+* [InputBridge](https://fourques.github.io/InputBridge/) - Mac의 키보드와 마우스로 Linux X11을 제어하고 Finder와 Nautilus 간에 파일을 끌어다 놓을 수 있는 도구. [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [Journey Navigation](https://gowithjourney.com) - 날씨와 교통 정보를 함께 보여주는 경로 계획 도구. [![][APP]](https://apps.apple.com/us/app/journey-navigation/id1662059644?platform=mac)
 * [JUMP](https://alvaldes.github.io/jump/) - 클릭할 수 있는 모든 요소에 라벨을 붙여 어떤 앱에서든 키보드로 클릭, 스크롤, 검색할 수 있게 해 주는 오픈 소스 도구. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - macOS에서 키를 재배치하고 키보드 동작을 사용자 지정하는 도구. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
@@ -1747,6 +1756,7 @@ Awesome Mac
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - libretro 코어를 사용하는 오픈 소스 레트로 게임 에뮬레이터 프런트엔드. [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - Mac을 게임기로 바꿔 줍니다. 직접 만든 웹 게임이나 Mac 앱을 추가하고 Xbox 또는 PlayStation 컨트롤러로 즐기세요. [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
 * [DropExe](https://hollowbit.dev/dropexe/) - Wine을 통해 Apple Silicon에서 Windows 게임과 앱을 실행합니다. Steam과 Epic을 원클릭으로 설치하고, 아무 .exe나 끌어다 놓을 수 있으며, 'Make it run' 버튼이 게임이 실행될 때까지 그래픽 설정(DXMT, DXVK, D3DMetal)을 자동으로 시도합니다. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/dropexe)
+* [DualSenseMac](https://github.com/samuelsluiter-cyber/DualSenseMac) - PS5 DualSense 및 DualShock 4 컨트롤러용 네이티브 Swift 6 macOS 앱. 커스텀 어댑티브 트리거, USB-C 실시간 Audio-to-Haptics(BlackHole 불필요), 전체 Mac 데스크톱 제어 및 Wine/CrossOver UDP 브리지를 지원합니다. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/DualSenseMac)
 * [Highball](https://gethighball.com) - Wine을 통해 Apple Silicon에서 Windows 게임을 실행하며, 공개 호환성 데이터베이스에서 게임별로 그래픽 계층(DXMT, DXVK 또는 D3DMetal)을 선택합니다. [![][OSS] ![][FREE]](https://github.com/gauthierpiarrette/highball)
 * [OpenEmu](https://openemu.org/) - 여러 콘솔을 지원하는 레트로 게임 에뮬레이터 프런트엔드. [![][OSS]](https://github.com/OpenEmu/OpenEmu) ![][FREE]
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - 키 한 번으로 컷신과 Wine으로 실행되는 Windows 게임을 포함한 게임을 일시정지합니다. 창이 얼음으로 덮이고 다시 시작하면 깨집니다. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
