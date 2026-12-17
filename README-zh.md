@@ -333,6 +333,7 @@ Awesome Mac
 * [mirroir-mcp](https://mirroir.dev) - 开源 MCP 服务器和命令行工具，让 AI 代理通过 iPhone 镜像查看、点按、滑动并输入真实 iPhone，无需开发者模式或 Xcode。 [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - 简化设计回应电子邮件的方式。[![][OSS] ![][FREE]](https://github.com/mjmlio/mjml)
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - 本地 Web 开发环境，提供 Apache、按站点设置的 PHP 版本、数据库和本地 HTTPS。 [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
+* [NovaCast](https://app.needai.top/app/novacast) - 菜单栏无线调试网桥，支持通过 Tailscale、Netbird 或 ZeroTier 跨网段进行 Xcode 远程 iPhone 真机调试。 ![][NAT]
 * [PaintCode](https://www.paintcodeapp.com/) - 将设计转换成 Objective-C, Swift 或 C# 代码。
 * [PortKiller](https://github.com/productdevbook/port-killer) - 用于查看端口、管理转发与隧道并结束占用进程的工具。 [![][OSS]](https://github.com/productdevbook/port-killer)
 * [PushMate](https://pushmate.app) - 可通过确保推送有效载荷正确来解决常见的推送通知问题。
@@ -843,6 +844,7 @@ Awesome Mac
 * [Orchbee](https://orchbee.com) - 开源应用，让 Claude Code、Codex、Antigravity CLI 等 33 个编程智能体并排运行，各自在独立的终端中，关闭窗口后仍继续工作。 [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
 * [Oya Factory (Keel)](https://oyafactory.com) - 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 开源桌面应用，支持直接在排好版的 PDF 上画框批注，由 Claude Code、Codex、Cursor 等编程智能体在独立 Git 工作树中改稿，并以渲染后的排版级前后对比审阅合并。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [Pi Bot](https://pibot.space) - 开源、本地优先的 AI Agent 团队桌面应用，在系统沙箱中运行 Claude Code、Codex、Cursor、Ollama 与自带密钥，支持先检查 0-Token 例行任务、MCP 与手机端审批。 [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
 * [Prevail](https://prevail.sh) - 本地优先的 AI「人生操作系统」：按生活领域运行任意模型，数据保存在本机的纯 Markdown 库中。已签名并公证。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - 原生应用，以停靠在屏幕边缘的圆环显示 Claude Code、Codex、Cursor、Copilot 等 70 多个 AI 编程服务的剩余额度。 [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
 * [Quail](https://quail-ai.app) - 在 Apple 芯片上运行 GGUF 与 MLX 模型的本地模型服务器，提供 OpenAI 和 Anthropic 兼容 API，可连接 Claude Code、Codex 等工具。 [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
@@ -850,6 +852,7 @@ Awesome Mac
 * [QuotaView](https://quotaview.app/zh-hans/) - 在 Mac 灵动岛查看 17 个 AI 编程 Agent 的任务、处理 Claude Code 审批和跟踪 Codex 重置卡，提供独立的开源版和正式版。 [![][OSS]](https://github.com/Duoasa/QuotaView)
 * [Sesame](https://github.com/qiwei66/sesame) - 开源工具，在本机收录 Claude Code 和 Codex 交付过的看板、报告、网站、PR 和文件，打几个字或说一句话就能重新打开。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - 开源菜单栏应用，找出已关闭的 Claude Code 会话遗留的开发服务器、监听进程和浏览器，并将其结束。 [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
+* [SnipToss](https://github.com/Moy339339/SnipToss) - 开源工具，在图片、视频或屏幕上的任何内容上钉批注，以一张图或 Claude Code、Codex 能直接读取的文件交给 AI。 [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
 * [SpecWithCode](https://specwithcode.com) - 开源（MIT）桌面应用，可并排运行 Claude Code、Codex 和 GitHub Copilot 线程，带项目协调器，每个任务使用独立的 git worktree。 [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 * [SpotAsk](https://github.com/shiquda/SpotAsk) - 原生 macOS 菜单栏 AI 提问工具：先记录问题，再使用自己配置的 AI 服务获得回答，或将问题发送给其他 AI、应用或终端命令。 [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
 * [SummonOS](https://sumonos.rohi-lab.org/) - 菜单栏应用和命令行工具，通过 MCP 为编程智能体提供 Mac 实时状态，并在修改受支持的系统设置前保存快照，以便撤销。 [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
@@ -900,6 +903,7 @@ Awesome Mac
 * [Rambox](http://rambox.pro/) - 消息和电子邮件应用程序，将常见的Web应用程序组合成一个程序。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal](https://signal.org/) - 畅所欲言来尝试一种别样的通讯体验吧。Signal 不仅提供各种常见的功能，还尤为注重隐私安全。![][FREE]
 * [Slack](https://slack.com/) - 团队协作，沟通工具。
+* [Supermessage](https://github.com/tairabun/supermessage) - 键盘优先的 Apple 信息（iMessage）客户端，提供快速的本地搜索和可选的自带模型 AI 助手。 [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
 * [Teams](https://teams.live.com/) - 免费在线会议和视频通话。
 * [Telegram](https://desktop.telegram.org) - 通讯新时代。
 * [Textual](https://www.codeux.com/textual) - 最受欢迎的世界与我们相关的 KPI 应用 for OS X。[![][OSS]](https://github.com/Codeux-Software/Textual)
@@ -2000,6 +2004,7 @@ Awesome Mac
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 显示是什么在消耗电池：实时瓦数、各应用能耗、充电历史与耗电分析，100% 本地运行。 [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - 为 Wacom Intuos Pro M（2025，PTK-670）设置按 App 切换的快捷键、长按动作和多模式波轮，与官方驱动一起运行。 [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]
 * [BetterMouse](https://better-mouse.com) - 为第三方鼠标提供滚动、加速度、按键和手势自定义。
+* [BlueNap](https://app.needai.top/app/bluenap) - Mac 蓝牙与 Wi-Fi 休眠管理工具（蓝憩），合盖睡眠自动断连外设并在唤醒时恢复，支持按 Wi-Fi 自动绑定静态 IP。 [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
 * [blueutil](https://github.com/toy/blueutil) - 命令行蓝牙控制工具，可以配合[SleepWatcher](https://www.bernhard-baehr.de/)实现MacBook合盖瞬间关闭蓝牙，开盖自动打开蓝牙。这在使用蓝牙耳机时尤其有用。[![][OSS]](https://github.com/toy/blueutil) ![][FREE]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - 显示Mac中有关电池的实时信息。
 * [Core Tunnel](https://codinn.com/tunnel/) - 管理你的 SSH。 [![][APP]](https://apps.apple.com/cn/app/core-tunnel/id1354318707?platform=mac)
@@ -2143,6 +2148,7 @@ Awesome Mac
 * [fman](https://fman.io) - 先进的双窗口文件管理器，拥有很多特性。
 * [ForkLift](http://binarynights.com/forklift/) - 先进的双窗口文件管理器和文件传输客户端。
 * [FlowVision](https://flowvision.app) - 瀑布流式图像与视频查看器。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
+* [Lighter](https://github.com/416rehman/Lighter) - 基于 Rust 的开源本地文件压缩与格式转换桌面应用、访达快捷操作、CLI 与本地 Web UI，离线支持 136 种格式。 [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 * [Lokii](https://lokii.huangy.top) - 基于 Rust 与 AppKit 的原生 macOS 极速即时文件搜索工具，带来 Everything 级的检索体验。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 * [Hazel](https://www.noodlesoft.com) - 设计精美的自动文件管理软件。
 * [Marta](https://marta.sh) - 完全用 Swift 编写的 macOS 文件管理器 ![][FREE]
