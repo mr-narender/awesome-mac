@@ -1396,6 +1396,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Buddy](https://github.com/projects-hacks/buddy) - Assistente de estudos no notch que explica em voz alta o que está na tela enquanto desenha sobre ela. [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - Consulte qualquer palavra na tela com ⌥A, inclusive em PDFs e imagens, e salve-a em uma biblioteca local pesquisável. ![][FREE]
+* [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
 * [Wokabulary](https://wokabulary.com/) - Reúna, pratique e organize seu próprio vocabulário de idiomas estrangeiros. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## Finanças
@@ -1715,10 +1716,12 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ShinyMac](https://github.com/pballada/shinyMac) - Limpador de Mac de código aberto em SwiftUI, com Smart Care de escaneamento único, desinstalador de apps que encontra resíduos, limpeza do Xcode, um mapa de disco Space Lens e configurações ocultas. [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - Analisador de uso de disco que desenha seu disco como um mapa de árvore aninhado no qual você pode dar zoom, preenchendo-o ao vivo enquanto a varredura roda. [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - Analisador de uso de disco de código aberto com visualizações em sunburst e mapa de árvore para discos e armazenamento em nuvem. [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
+* [TidyLeft](https://github.com/seanay-sys/tidyleft) - Limpador de código aberto que desinstala apps com seus arquivos, encontra restos de apps já apagados, limpa caches de desenvolvimento, mostra o uso de disco e redefine ajustes corrompidos, movendo tudo para a Lixeira. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - Limpador de disco de código aberto que apenas move itens para a Lixeira e verifica se seus scripts de projeto ainda referenciam uma duplicata antes de removê-la. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 
 ### Ferramentas de Organização de Arquivos
 
+* [7-Zip for Mac](https://github.com/marekkijo/7zip-mac) - Port nativo do gerenciador de arquivos do 7-Zip que permite navegar em arquivos compactados antes de extrair, com menu no Finder e checksums. [![][OSS]](https://github.com/marekkijo/7zip-mac) ![][FREE] ![][NAT]
 * [AppPorts](https://github.com/wzh4869/AppPorts) - Mova apps para armazenamento externo mantendo links de inicialização funcionais em `/Applications`. [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - Ferramenta de arquivamento na barra de menus que comprime e extrai arquivos arrastando-os para uma roda radial. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [BetterZip](https://macitbetter.com/) - Ferramenta de arquivamento com suporte a ZIP, TAR, TGZ, TBZ, TXZ (novo), 7-ZIP, RAR.
