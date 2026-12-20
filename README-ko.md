@@ -373,6 +373,7 @@ Awesome Mac
 * [Garnet PDF](https://garnetpdf.com/) - 오프라인으로 작동하는 오픈 소스 PDF 편집기로, PDF의 텍스트와 이미지를 편집하고, 페이지 순서를 바꾸고, 양식을 작성하고, 서명하고, 민감한 정보를 검게 가려 지울 수 있습니다. [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [Highlights](https://highlightsapp.net) - 학습 및 연구를 위한 PDF 리더. ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Web of Science에서 내보낸 데이터를 계량서지학적으로 분석하고 인용 네트워크를 시각화하는 오픈소스 도구. [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
+* [LeanRows](https://abooodbah.github.io/leanrows/) - Excel로는 너무 큰 CSV, TSV, JSONL, 로그 파일을 열 수 있는 오픈 소스 뷰어로, 화면에 보이는 행만 메모리에 유지합니다(macOS 버전은 프리뷰). [![][OSS]](https://github.com/abooodbah/leanrows) ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - 수학 교재와 논문을 위한 PDF 리더. 정리와 수식 참조를 링크로 바꾸고, 증명을 접고, 직접 작성한 유도 과정을 검사. [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]
 * [OffPDF](https://offpdf.com/) - Apple Silicon이 탑재된 Mac용 오픈 소스 PDF 도구 모음으로, 파일 병합·분할·변환·압축·OCR을 모두 로컬에서 오프라인으로 처리합니다. [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Auditor](https://pura-vida.in/apps/pdf-auditor/?utm_source=github&utm_medium=awesome-mac) - 메타데이터, 구조, 보안 위험을 분석하는 PDF 검사 도구. [![][APP]](https://apps.apple.com/app/apple-store/id6738956506?pt=127483661&ct=GitHub&mt=8&platform=mac)
@@ -925,6 +926,7 @@ Awesome Mac
 * [Orchbee](https://orchbee.com) - Claude Code, Codex, Antigravity CLI 등 33개의 코딩 에이전트를 각자의 터미널에서 나란히 실행하고, 창을 닫아도 계속 작동하게 하는 오픈 소스 앱. [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
 * [Oya Factory (Keel)](https://oyafactory.com) - 각각의 Git 브랜치에서 코딩 에이전트를 실행하고 변경 사항과 테스트 결과를 검토하는 데스크톱 소프트웨어 팩토리. [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 컴파일된 PDF에 직접 주석을 달고, Claude Code, Codex, Cursor 같은 코딩 에이전트를 격리된 Git 워크트리에서 실행한 뒤, 조판된 전후 비교로 검토하고 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [PinShell](https://pinshell.looplooptech.com/) - AI 에이전트가 MCP 또는 CLI를 통해 콘텐츠를 표시하고 질문하며 페이지 이벤트를 받을 수 있는 오픈 소스 상시 최상위 HTML 창. [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - OS 샌드박스 안에서 Claude Code, Codex, Cursor, Ollama 및 개인 API 키를 실행하는 오픈 소스 로컬 우선 AI 에이전트 팀 앱. 변경 감지 시에만 깨우는 0토큰 루틴, MCP 및 모바일 승인을 지원. [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
 * [Prevail](https://prevail.sh) - 로컬 우선 AI 라이프 OS. 생활 영역별로 원하는 모델을 실행하며 데이터는 Mac의 일반 Markdown 볼트에 저장. 서명 및 공증 완료. [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - Claude Code, Codex, Cursor, Copilot 등 70개 이상의 AI 코딩 서비스의 남은 사용량을 화면 가장자리에 고정된 링으로 표시하는 네이티브 앱. [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
@@ -1715,6 +1717,7 @@ Awesome Mac
 * [Driftwall](https://driftwall.kamaldhital.com) - 어떤 동영상 파일이든 데스크톱 아이콘 뒤에서 반복 재생되는 라이브 배경화면으로 사용하세요. 모든 디스플레이를 지원합니다. [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - 링크를 열 때마다 어떤 브라우저, 브라우저 프로필 또는 Zen 스페이스로 열지 고르는 오픈 소스 링크 선택 도구. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Google, iCloud, Outlook, Apple 미리 알림, Canvas 등 LMS 마감일, Todoist, Asana, Trello를 한곳에 모아 보여 주고 메뉴 막대에서 빠르게 추가할 수 있는 데스크톱 캘린더 위젯. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
+* [UsageOS](https://usageos.app/) - 앱, 웹사이트, 프로젝트별로 시간이 어디에 쓰였는지 보여 주고 모든 데이터를 Mac에 보관하는 오픈 소스 시간 추적 도구. [![][OSS]](https://github.com/f-gozie/usage-os) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 작업 중인 한두 개의 앱만 남기고 화면 전체를 서리로 덮는 집중 도구. [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Volant](https://usevolant.com) - 앱, 파일, 계산, 메모, 클립보드 기록과 코딩 에이전트를 한곳에서 다루는 프라이버시 중심의 오픈소스 런처. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - 움직이는 우크라이나 자수, 날씨 예보, 시스템 제어를 갖춘 오픈 소스 Touch Bar 대체 도구. [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]

@@ -851,6 +851,7 @@ Awesome Mac
 * [Orchbee](https://orchbee.com) - 开源应用，让 Claude Code、Codex、Antigravity CLI 等 33 个编程智能体并排运行，各自在独立的终端中，关闭窗口后仍继续工作。 [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
 * [Oya Factory (Keel)](https://oyafactory.com) - 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 开源桌面应用，支持直接在排好版的 PDF 上画框批注，由 Claude Code、Codex、Cursor 等编程智能体在独立 Git 工作树中改稿，并以渲染后的排版级前后对比审阅合并。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [PinShell](https://pinshell.looplooptech.com/) - 开源、始终置顶的 HTML 桌面窗口，让 AI Agent 通过 MCP 或 CLI 展示内容、提问并接收页面事件。 [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - 开源、本地优先的 AI Agent 团队桌面应用，在系统沙箱中运行 Claude Code、Codex、Cursor、Ollama 与自带密钥，支持先检查 0-Token 例行任务、MCP 与手机端审批。 [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
 * [Prevail](https://prevail.sh) - 本地优先的 AI「人生操作系统」：按生活领域运行任意模型，数据保存在本机的纯 Markdown 库中。已签名并公证。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - 原生应用，以停靠在屏幕边缘的圆环显示 Claude Code、Codex、Cursor、Copilot 等 70 多个 AI 编程服务的剩余额度。 [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
@@ -1296,6 +1297,7 @@ Awesome Mac
 * [Garnet PDF](https://garnetpdf.com/) - 开源离线 PDF 编辑器，可编辑 PDF 中的文字和图片、调整页面顺序、填写表单、签名，并涂黑敏感信息。 [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - 用于分析 Web of Science 导出数据并可视化引文网络的开源文献计量工具。 [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - 读 chm 文件的软件。[![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
+* [LeanRows](https://abooodbah.github.io/leanrows/) - 开源表格文件查看器，可打开 Excel 无法处理的大型 CSV、TSV、JSONL 和日志文件，只在内存中保留可见的行（macOS 版本为预览版）。 [![][OSS]](https://github.com/abooodbah/leanrows) ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - 面向数学教材和论文的 PDF 阅读器，可将定理和公式引用变为链接、折叠证明，并检查你写下的推导。 [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]
 * [OffPDF](https://offpdf.com/) - 一款适用于搭载 Apple 芯片的 Mac 电脑的开源离线 PDF 工具箱，可在本地合并、拆分、转换和压缩文件，并进行 OCR。 [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) - 一个用于标记和归档任务的好工具。[![][OSS]](https://github.com/JulianKahnert/PDF-Archiver) [![][APP]](https://apps.apple.com/cn/app/pdf-archiver/id1433801905?platform=mac)
@@ -1949,6 +1951,7 @@ Awesome Mac
 * [Trace](https://github.com/lxyeternal/Trace) - 自动记录应用、窗口、文件和网页的时间追踪工具，数据全部保存在本机。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - 通过一个面板来帮助你高效管理所有项目信息。[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台的截止日期以及 Todoist、Asana、Trello，并支持菜单栏快速添加。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
+* [UsageOS](https://usageos.app/) - 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。 [![][OSS]](https://github.com/f-gozie/usage-os) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - 用 Rust 编写的快速键盘启动器，内置剪贴板历史、文本片段、窗口管理和 275 种本地文件转换。 [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
 * [Zapthen](https://zapthen.com) - 按住右键叫出面板的菜单栏工具，可搜 App、算算式、跳系统设置，选中文字旁边有翻译等操作小条，剪贴板历史和笔记只存本机。 [![Open-Source Software][OSS Icon]](https://github.com/depthsky2016/zapthen) ![Freeware][Freeware Icon]
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
