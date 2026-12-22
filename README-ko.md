@@ -441,6 +441,7 @@ Awesome Mac
 * [Nimbalyst](https://nimbalyst.com/) - AI 코딩 세션, 작업, 프로젝트 파일을 관리하는 시각적 워크스페이스.
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 기존 CLI 구독으로 Claude Code, Codex, Gemini가 한 공간에서 상호 리뷰하고 git 기반 Markdown 공유 메모리를 함께 쓰는 로컬 우선 오픈소스 작업 공간. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
+* [Piⁿ](https://github.com/zhexusun10/Pi-n) - Pi 에이전트 하나로 코드를 작성하거나 작업을 나눠 여러 Pi 에이전트로 병렬 실행할 수 있는 오픈소스 개발 환경. [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
 * [Sikemux](https://sikemux.com) - 각 채팅 옆에 터미널, Git, 편집기, 브라우저 탭을 갖춘 코딩 에이전트(Claude Code, Codex, OpenCode, Pi)용 오픈소스 네이티브 작업 공간. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor)를 위한 오픈소스 데스크톱 앱. 여러 에이전트가 하나의 스레드를 함께 쓰고, 스레드마다 독립된 git 워크트리를 사용한다. [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Traycer](https://traycer.ai) - 22개의 코딩 에이전트와 모델 공급자를 하나의 공유 계획에서 병렬로 실행하는 오픈소스 데스크톱 앱. [![][OSS]](https://github.com/traycerai/traycer) ![][FREE]
@@ -753,6 +754,7 @@ Awesome Mac
 * [Pinstill](https://pinstill.echovic.com/en/) - 선택 영역에 바로 주석을 달고 복사, 저장, 데스크톱 고정까지 할 수 있는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - 블러, 모자이크, 워터마크를 지원하는 스크린샷 주석 및 캔버스 도구. [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - 스크롤 캡처, OCR, 주석, 고정, MP4 또는 GIF 화면 녹화를 지원하며 네트워크 코드가 없는 오픈 소스 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
+* [Shookshok](https://shookshok.link/) - 범위 캡처·표시, 캡처 고정, 화면 판서, 실시간 확대, 클립보드 기록을 단축키 하나씩으로 쓰는 무료 화면 도구. [![][OSS]](https://github.com/djqanrudgns12/screen-ink) ![][FREE]
 * [Shottr](https://shottr.cc/) - 스크롤 캡처, OCR 등 기능을 갖춘 캡처 앱.
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 스타일 스크린샷 도구. ⌘C로 클립보드에 바로 복사, 캡처 후 작업 자동 실행, 마지막 영역 다시 캡처, 스크롤 캡처 지원. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - 테이퍼드 화살표, 블러, 모자이크를 지원하며 완전히 오프라인으로 동작하는 Skitch 스타일 스크린샷 주석 도구. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
@@ -845,12 +847,14 @@ Awesome Mac
 * [AppuBot](https://appubot.com) - 각자 역할을 맡은 봇들이 서로 작업을 넘겨주며 실제 앱과 파일에서 일하는 오픈 소스(Apache 2.0) AI 봇 팀으로, 이미 쓰고 있는 Claude, ChatGPT, Cursor, Grok 또는 Copilot 요금제로 실행. [![][OSS]](https://github.com/sarthakguptadev/AppuBot) ![][FREE]
 * [AQBot](https://app.aqbot.top/) - 다중 제공자 채팅, 에이전트 워크플로, 지식 베이스, MCP 도구, OpenAI 호환 API 게이트웨이를 지원하는 오픈 소스 데스크톱 AI 작업 공간. [![][OSS]](https://github.com/AQBot-Desktop/AQBot) ![][FREE]
 * [Aris](https://arismac.app) - 말하거나 입력하면 이미 쓰는 AI로 앱에서 작업을 수행하고, 보내기·쓰기·삭제 전에는 먼저 확인하는 MacBook 노치 속 오픈 소스 AI 에이전트. [![][OSS]](https://github.com/LumenJSN/Aris) ![][FREE]
+* [Asterism](https://asterism.dearain.dev) - 캔버스에서 여러 AI 에이전트를 서로 연결하고 파일, 노트, 터미널과 연동하며 이전 대화에서 새 분기를 만들 수 있는 데스크톱 작업 공간. [![][OSS]](https://github.com/d3ara1n/asterism) ![][FREE]
 * [Atomic Agent](https://atomicagent.io/) - 오픈 웨이트 모델을 기기에서 완전히 실행하는 로컬 우선 CLI 및 TUI 코딩 에이전트. MCP와 56개의 기본 제공 도구 지원. [![][OSS]](https://github.com/AtomicBot-ai/atomic-agent) ![][FREE]
 * [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - 로컬 및 클라우드 모델을 지원하는 MCP 기반 오픈 소스 AI 채팅 클라이언트. [![][OSS]](https://github.com/AtomicBot-ai/Atomic-Chat)
 * [Atticus](https://saarthurr.github.io/atticus-mac/) - Claude 요금제로 실행되는 오픈 소스 음성 비서. 한 번 수행한 작업을 학습하며 받아쓰기, 화면 안내, 백그라운드 에이전트를 지원. [![][OSS]](https://github.com/SaarthurR/atticus-mac) ![][FREE]
 * [Autark](https://openautark.com/) - 매니저 에이전트가 구성한 AI 에이전트 팀이 서로 작업을 넘기며 일정에 따라 일하고, 이미 사용 중인 Claude 또는 ChatGPT 요금제로 동작하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/teydra/OpenAutark) ![][FREE]
 * [BaseHalf](https://basehalf.com) - 폴더를 노트, PDF, 미디어의 캔버스로 열고 Claude Code나 Codex 같은 AI 에이전트가 옆에서 같은 파일을 다루는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/Pointa-Labs/basehalf) ![][FREE]
 * [BitFun](https://openbitfun.com/) - 작업마다 전용 인터랙티브 화면을 만들고 채팅을 실시간 상태와 연결하는 오픈 소스 AI 에이전트. [![][OSS]](https://github.com/GCWing/BitFun) ![][FREE]
+* [Bob the Notchling](https://notchling.souravdey.space) - Claude Code 세션을 지켜보고, 허락을 받은 뒤 앱에서 작업을 수행하며, 말한 내용을 커서 위치에 입력하는 MacBook 노치 속 오픈 소스 AI 동반자(Claude, Gemini, 로컬 모델 지원). [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - Mac용 아름답고 강력한 ChatGPT 앱.
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, Hermes를 하나로 통합하는 오픈 소스(MIT) 데스크톱 워크스페이스. 멀티 에이전트 협업 룸, 계정별 프록시 격리, 승인 기반 로컬 MCP 지원. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI 공식 데스크톱 앱.
@@ -898,6 +902,7 @@ Awesome Mac
 * [kwant](https://kwant.si) - 하나의 Rust 바이너리로 동작하는 셀프 호스팅 AI 봇 팀. 스페이스, 로컬 모델, 핸드오프, 승인을 지원합니다. [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
 * [Linggen](https://linggen.dev) - 음악, 돈, 건강, 놀이를 돌보는 로컬 우선 개인 AI 어시스턴트로, 이 모두에 걸쳐 하나의 기억을 공유하며 선택한 모델로 Mac에서 실행됩니다. [![][OSS]](https://github.com/linggen/linggen)
 * [LingShu](https://royzhao1991.github.io/LingShu/) - 오픈 소스 모델 독립형 macOS 에이전트로, 검증된 코드·문서·슬라이드·컴퓨터 작업을 제공합니다. [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
+* [LiveBridge](https://getlivebridge.com) - 음성으로 Claude Code와 대화하는 오픈 소스 메뉴 막대 앱으로, 대화는 ChatGPT 요금제의 GPT-Live가 맡고 작업은 열려 있는 Claude Code 세션이 수행합니다. [![][OSS]](https://github.com/getLiveBridge/LiveBridge) ![][FREE] ![][NAT]
 * [LokalBot](https://www.lokalbot.com/) - macOS용 온디바이스 회의 노트, 받아쓰기, 인라인 자동 완성, 검색 가능한 업무 메모리. [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - 코딩 어시스턴트가 로드하는 항목을 확인하고 관리 — Claude Code의 스킬, 서브에이전트, 슬래시 명령, 플러그인, MCP 서버를 실제 사용 횟수와 함께 표시. [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - Splash 또는 llama.cpp 서버를 실행하고 메모리와 생성 속도를 보여 주며 Hugging Face에서 모델을 내려받는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
@@ -920,6 +925,7 @@ Awesome Mac
 * [mu](https://github.com/qybaihe/mu) - CLI와 데스크톱 앱을 갖춘 오픈 소스 코딩 에이전트로, 어떤 내용을 컨텍스트에 넣을지, 차단된 명령이 요청한 것인지 같은 일상적인 판단을 작은 판정 모델이 맡습니다. [![][OSS]](https://github.com/qybaihe/mu) ![][FREE]
 * [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Claude Code, Codex 같은 코딩 에이전트를 프로젝트의 쓰기 시 복사 클론 위 Linux 마이크로 VM에서 실행하고, 풀 리퀘스트처럼 변경 사항을 검토하고 적용하는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/Kernel-Hunter/mudroom) ![][FREE] ![][NAT]
 * [Murmury](https://github.com/GianlucaBave/murmury) - 화상 통화 중 내 문서를 바탕으로 질문에 답하는 플로팅 창. 화면 공유에 잡히지 않으며 음성 인식은 기기에서 처리합니다. [![][OSS]](https://github.com/GianlucaBave/murmury) ![][FREE]
+* [Notchi](https://notch.website/?utm_source=awesome-mac&utm_medium=listing&utm_campaign=evergreen) - Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key. [![][OSS]](https://github.com/cyrus-cai/notchi) ![][FREE] ![][NAT]
 * [Octuo](https://www.tutuo.ai/en/octuo/) - AI, 도구, 전문 서비스를 아우르는 개인 비서. 연결하고 승인한 도구와 계정을 조율하며, 목표를 중심으로 진행 상황을 추적하고 결과를 모아 줌.
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - 비공개 로컬 우선 AI 도구. 로컬 LLM 채팅, 이미지 생성, 음성 받아쓰기, 메모리 검색을 모두 기기 내에서 실행. [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
 * [Olympus Coder](https://github.com/martianacademy/olympus-coder) - Claude Code, Codex, Antigravity 등 18개 이상의 ACP 코딩 에이전트를 하나로 통합하는 오픈 소스 데스크톱 워크벤치 겸 헤드리스 서버. 공유 프로젝트 메모리, 병렬 서브세션 오케스트레이션, Git worktree, 헝크 단위 diff 리뷰, 내장 터미널 및 E2E 암호화 모바일 원격 접속을 지원합니다. [![][OSS]](https://github.com/martianacademy/olympus-coder) ![][FREE]
@@ -1167,6 +1173,7 @@ Awesome Mac
 * [Keyameleon](https://keyameleon.app/) - 물리 키보드마다 입력 소스를 지정해 두고, 입력 중인 키보드에 맞춰 자동으로 전환해 주는 오픈 소스 도구. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - 잘못된 키보드 레이아웃으로 입력한 텍스트를 고쳐주는 변환 도구. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Rust로 만든 크로스 플랫폼 병음 입력기로, 후보 단어 옆에 학습 중인 언어의 번역어를 표시합니다. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
+* [Retyper](https://geragaraza.com/apps/retyper/) - ghbdtn을 привет으로 바꿔 주는 키보드 레이아웃 교정 도구. 영어, 러시아어, 우크라이나어 지원. [![][OSS]](https://github.com/geragarazagh/retyper) ![][FREE] ![][NAT]
 * [Rocket](https://matthewpalmer.net/rocket/) - Slack 스타일의 단축키를 사용하여 이모지를 더 빠르게 입력. ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - iPhone을 Mac이나 Windows PC의 무선 키보드, 트랙패드, 음성 입력으로 사용하는 도구. 로컬 Wi-Fi로 연결. [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 병음과 주음 입력을 지원하며 간체자·번체자 전용 사전을 제공하는 중국어 입력기. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
@@ -1374,6 +1381,7 @@ Awesome Mac
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - 메뉴 바와 노치에 AI 코딩 에이전트(Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI)의 실시간 상태를 보여주고, Claude Code·Codex·Copilot의 권한 요청을 한 번의 클릭으로 허용하거나 거부하는 앱. [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - AI 코딩 도구가 Mac에 남기는 디스크 사용량, 백그라운드 프로세스, MCP 서버, 로그인 항목을 보여 주고 업데이트마다 변경 내역을 기록하는 읽기 전용 메뉴 막대 앱. [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
 * [AI Meter](https://github.com/getguruhat/ai-meter) - 메뉴 바에 Claude Code 또는 Codex의 남은 사용량과 초기화 시간을 보여주는 도구. [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
+* [AI Token Bar](https://serefkaynak.github.io/AITokenBar/) - 메뉴 바에 Claude와 ChatGPT 요금제 한도를 두 개의 링으로 보여주고, Claude Code, Codex, Copilot, Gemini CLI 등 AI 도구의 토큰, 비용, 예산, 기록도 함께 보여주는 도구. [![][OSS]](https://github.com/serefkaynak/AITokenBar) ![][FREE] ![][NAT]
 * [AirPoise](https://airpoise.vercel.app/) - AirPods 모션 센서로 머리 자세를 알려주고 머리 제스처에 단축 동작을 지정할 수 있는 메뉴 바 앱. [![][OSS]](https://github.com/jaskirat1616/AirPoise) ![][FREE]
 * [AirStats](https://airstats.app) - CPU, GPU, 메모리, 네트워크, 디스크, 배터리, 온도를 보여주고 데스크톱 위젯도 제공하는 가벼운 메뉴 바 시스템 모니터. [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
 * [Anvil](https://anvilformac.com/) - 로컬 정적 사이트와 Rack 앱을 손쉽게 띄우는 도구. ![][FREE]
@@ -1552,6 +1560,7 @@ Awesome Mac
 * [SpaceMap](https://github.com/renkagod/spacemap) - 디스크를 확대해 들어갈 수 있는 중첩 트리맵으로 그려 주는 디스크 사용량 분석기로, 스캔하는 동안 실시간으로 채워집니다. [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 무료 오픈소스 디스크 사용량 분석기. 선버스트와 트리맵으로 디스크와 클라우드 스토리지를 시각화. [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
 * [Sseuksak](https://itchworks.net/sseuksak) - 정해 둔 시간에 캐시·로그·개발 도구 찌꺼기·오래된 큰 파일·중복 파일·앱 잔여 파일을 찾아 모두 휴지통으로 옮기는 메뉴 바 정리 도구. [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
+* [Sweep](https://github.com/amlun/sweep) - 캐시, 로그, 개발 도구 및 AI 도구 데이터를 검토할 수 있는 목록으로 정리하는 오픈 소스 정리 및 공간 관리 도구입니다. 스캔은 읽기 전용이고 결과는 기본적으로 선택되지 않으며, 확인하기 전에는 휴지통으로 옮기지 않습니다. [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 앱을 관련 파일과 함께 제거하고, 이미 삭제한 앱의 남은 파일을 찾고, 개발자 캐시를 정리하며, 디스크 사용량을 보여 주고 손상된 설정을 초기화하는, 모든 항목을 휴지통으로 옮기는 오픈 소스 정리 도구. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 항목을 휴지통으로만 옮기는 오픈소스 디스크 정리 도구. 중복 파일을 삭제하기 전에 프로젝트 스크립트가 참조하는지 확인. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 
@@ -1595,6 +1604,7 @@ Awesome Mac
 * [Freshen](https://freshen.gatheon.com) - 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - Philips Hue 집을 설정합니다: 방과 구역, 장면, 스위치와 모션 센서 프로그램, 펌웨어 업데이트, 브리지 백업을 로컬 네트워크에서만 처리합니다. [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Apple Silicon Mac용 부팅 가능한 macOS/OS X 설치 프로그램 생성기. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
+* [Live Wallpaper](https://github.com/jeremiah123-luma/live-wallpaper) - Lukyan Art의 4K 픽셀 아트 애니메이션을 데스크톱 아이콘 뒤에서 재생하고 정해진 간격으로 바꿔 주는 메뉴 막대 앱. [![][OSS]](https://github.com/jeremiah123-luma/live-wallpaper) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - 로컬 AI 모델로 사진과 동영상을 업스케일, 노이즈 제거, 복원하는 오픈소스 앱. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [lostSomething](https://venkat-rj.github.io/lostSomething/) - Mac에 내장된 Bluetooth로 잃어버린 기기까지의 거리를 보여 주고 그 위치까지 안내하는 오픈소스 찾기 도구. [![][OSS]](https://github.com/Venkat-RJ/lostSomething) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - 우주, 자연, 바다 루프 영상과 Apple Aerials를 모든 디스플레이에 보여 주는 4K 라이브 배경화면 앱. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
@@ -1654,6 +1664,7 @@ Awesome Mac
 
 * [1440 Minutes Left Today](https://1440app.com/) - 메뉴 막대에서 오늘 남은 시간을 분 단위로 보여주는 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [Alfred](https://www.alfredapp.com/) - 검색, 실행, 자동화를 한곳에 모은 런처.
+* [Beamstream](https://getbeamstream.github.io) - 클립보드 기록, 스니펫, 창 배치, 스크립트 확장을 지원하는 오픈 소스 키보드 런처. [![][OSS]](https://github.com/getbeamstream/beamstream) ![][FREE]
 * [Better Launchpad](https://github.com/rewhex/better-launchpad) - 빠른 검색을 지원하는 맞춤형 앱 런처.
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - Wacom Intuos Pro M(2025, PTK-670)용 앱별 ExpressKey, 길게 누르기 동작, 다중 모드 다이얼을 설정하는 도구로, 공식 드라이버와 함께 실행된다. [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]
 * [BetterMouse](https://better-mouse.com) - 서드파티 마우스의 스크롤, 가속, 버튼, 제스처를 조정하는 도구.
@@ -1797,9 +1808,11 @@ Awesome Mac
 * [DropExe](https://hollowbit.dev/dropexe/) - Wine을 통해 Apple Silicon에서 Windows 게임과 앱을 실행합니다. Steam과 Epic을 원클릭으로 설치하고, 아무 .exe나 끌어다 놓을 수 있으며, 'Make it run' 버튼이 게임이 실행될 때까지 그래픽 설정(DXMT, DXVK, D3DMetal)을 자동으로 시도합니다. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/dropexe)
 * [DualSenseMac](https://github.com/samuelsluiter-cyber/DualSenseMac) - PS5 DualSense 및 DualShock 4 컨트롤러용 네이티브 Swift 6 macOS 앱. 커스텀 어댑티브 트리거, USB-C 실시간 Audio-to-Haptics(BlackHole 불필요), 전체 Mac 데스크톱 제어 및 Wine/CrossOver UDP 브리지를 지원합니다. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/DualSenseMac)
 * [Highball](https://gethighball.com) - Wine을 통해 Apple Silicon에서 Windows 게임을 실행하며, 공개 호환성 데이터베이스에서 게임별로 그래픽 계층(DXMT, DXVK 또는 D3DMetal)을 선택합니다. [![][OSS] ![][FREE]](https://github.com/gauthierpiarrette/highball)
+* [InputConfig](https://inputconfig.com) - 게임 컨트롤러와 어댑티브 컨트롤러를 마우스와 키보드로 바꿔 주는, 접근성을 위해 만든 오픈 소스 컨트롤러·MIDI·키보드 매핑 도구. [![][OSS] ![][FREE]](https://github.com/ryleighnewman/InputConfig) [![][APP]](https://apps.apple.com/us/app/inputconfig/id6777759147)
 * [KChess](https://ketansingrole.github.io/KChess/) - Stockfish와 대국하거나 Lichess에서 레이팅 대국을 하고, Stockfish로 대국을 복기하며, Lichess 퍼즐로 훈련할 수 있는 오픈 소스 체스 앱. [![][OSS] ![][FREE]](https://github.com/ketansingrole/KChess)
 * [OpenEmu](https://openemu.org/) - 여러 콘솔을 지원하는 레트로 게임 에뮬레이터 프런트엔드. [![][OSS]](https://github.com/OpenEmu/OpenEmu) ![][FREE]
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - 키 한 번으로 컷신과 Wine으로 실행되는 Windows 게임을 포함한 게임을 일시정지합니다. 창이 얼음으로 덮이고 다시 시작하면 깨집니다. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
+* [Polymerium](https://polymerium.dearain.dev) - 독립된 인스턴스와 모드팩을 관리하고 Modrinth와 CurseForge에서 직접 모드를 찾을 수 있는 Apple Silicon Mac용 Minecraft Java 에디션 런처입니다. [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
 * [Soju](https://didimlabs.com) - Wine과 Apple GPTK로 Apple Silicon에 공식 Windows용 Battle.net, Steam, Epic, GOG, EA 앱, Rockstar, Ubisoft Connect를 설치하고, 모든 게임을 네이티브 라이브러리에서 관리합니다. [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)
 * [Steam](https://store.steampowered.com/) - 게임 플랫폼 및 커뮤니티. ![][FREE]
 * [Whisky](https://github.com/frankea/Whisky) - macOS에서 Windows 앱을 실행하는 도구로, SwiftUI로 제작되었으며 D3DMetal 및 DXVK 백엔드를 지원합니다. [![][OSS] ![][FREE]](https://github.com/frankea/Whisky)
