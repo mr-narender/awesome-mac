@@ -533,6 +533,7 @@ Awesome Mac
 * [LINQPad](https://www.linqpad.net/) - コード実行、クエリ作成、データベース探索のための.NETスクラッチパッド。 ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - AIエージェント対応の出力を生成するアクセシビリティインスペクター。 [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
 * [MacSystemColors](https://github.com/kaunteya/MacSystemColors) - Cocoa開発者向けに、ライトモードとダークモードの全システムカラーを表示するMacアプリ。 [![][OSS] ![][FREE]](https://github.com/kaunteya/MacSystemColors)
+* [Mailtrap Local](https://github.com/mailtrap/mailtrap-local) - アプリが SMTP で送信するすべてのメールを捕捉し、Web UI と JSON API で確認できるオープンソースのローカルメールサンドボックス。 [![][OSS]](https://github.com/mailtrap/mailtrap-local) ![][FREE]
 * [Medio](https://github.com/nuance-dev/medio) - クリーンなUIとリアルタイムハイライト機能を備えた、ネイティブで軽量なテキスト差分ツール。 [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - デベロッパモードやXcodeなしで、iPhoneミラーリング経由でAIエージェントが実機iPhoneを見て、タップ、スワイプ、入力できるオープンソースのMCPサーバー兼CLI。 [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - セマンティックな構文とリッチなコンポーネントでレスポンシブメールを作成。 [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
@@ -1075,9 +1076,11 @@ Awesome Mac
 * [Sesame](https://github.com/qiwei66/sesame) - Claude Code や Codex が納品したダッシュボード、レポート、サイト、PR、ファイルをローカルに収録し、数文字入力するか一言話すだけで開き直せるオープンソースアプリ。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - 終了した Claude Code セッションが残した開発サーバー、ウォッチャー、ブラウザを見つけて終了させるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
 * [SnipToss](https://github.com/Moy339339/SnipToss) - 画像、動画、画面上のあらゆるものに注釈を付け、1枚の画像として、または Claude Code や Codex が読めるファイルとして AI に渡せるオープンソースアプリ。 [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
+* [SpaceO](https://www.parthjadhav.com/products/spaceo) - AI エージェントが専用の仮想ディスプレイで Mac アプリを操作する間も、自分の作業を続けられるオープンソースツール。 [![][OSS]](https://github.com/ParthJadhav/SpaceO) ![][FREE] ![][NAT]
 * [SpecWithCode](https://specwithcode.com) - Claude Code、Codex、GitHub Copilot のスレッドを並べて実行できるオープンソース（MIT）のデスクトップアプリ。プロジェクトコーディネーターを備え、タスクごとに専用の git worktree を使います。 [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 * [SpotAsk](https://github.com/shiquda/SpotAsk) - すばやい質問のためのネイティブ macOS メニューバー AI アシスタント。まず質問を記録し、自分で設定した AI サービスで回答を得るか、他の AI・アプリ・ターミナルコマンドに送れます。 [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
 * [SummonOS](https://sumonos.rohi-lab.org/) - コーディングエージェントに MCP 経由で Mac のライブ情報を渡し、対応する設定の変更前にスナップショットを保存して元に戻せるようにする、メニューバーアプリと CLI。 [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
+* [Supervisor](https://www.parthjadhav.com/products/supervisor) - 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。 [![][OSS]](https://github.com/ParthJadhav/Supervisor) ![][FREE]
 * [SwarmHub](https://swarmhub.org) - Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。 [![][OSS]](https://github.com/conrader/swarmhub) ![][FREE] ![][NAT]
 * [Tally](https://tally-site.vercel.app) - Claude Code、Codex、Cursor、Grok、OpenCode の利用上限、リセット時刻、消費ペース、コストを表示し、AI コーディングを Wrapped 風に振り返れるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/PratikRai0101/tally) ![][FREE] ![][NAT]
 * [Tendbar](https://github.com/DabuSoft-pl/tendbar) - どの Claude Code セッションが完了したか、入力待ちか、失敗したかを表示し、該当するターミナルのタブへすぐ戻れて、各アカウントの利用上限も追跡するネイティブのメニューバーアプリ。 [![][OSS]](https://github.com/DabuSoft-pl/tendbar) ![][FREE] ![][NAT]
@@ -2126,6 +2129,7 @@ Awesome Mac
 * [contexts](https://contexts.co/) - マルチディスプレイ環境でアプリやウィンドウを素早く切り替えるツール。
 * [Defi](https://getdefi.app/) - Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。 [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
 * [Dimsum](https://github.com/nshi/dimsum) - 非アクティブなウィンドウを暗くしてフォーカス中のウィンドウを際立たせる、ミニマルなメニューバーユーティリティ。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
+* [DockDart](https://www.dockdart.com) - アプリ、ブラウザのタブ、AIチャット、Notionノート、ウィンドウプレビュー、日常のMacユーティリティへワンクリックでアクセスできるネイティブDockサイドバー。 ![][FREE] ![][NAT]
 * [DockDoor](https://dockdoor.net) - macOS用の無料でオープンソースのウィンドウプレビュー＆Alt-Tab。 [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
 * [DockFixer](https://reppden.github.io/dockfixer/) - Dockが大きくなっても、小さくなっても、別のモニターに移っても、ウィンドウを常にDockのすぐ端に保ち、Dockの下に隠れないようにする。 [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - Dockのウィンドウリスト（ブラウザのタブ付き）、Flip 3D風の⌘Tabウィンドウスイッチャー、Windows風のスナップを1つにまとめたアプリ。 [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)

@@ -5,9 +5,67 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:16:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:53:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Mailtrap Local</title>
+      <link>https://github.com/mailtrap/mailtrap-local</link>
+      <guid isPermaLink="false">3e030ebc333732d0222b8871dfa96101f04b406e:Mailtrap Local</guid>
+      <pubDate>Thu, 24 Dec 2026 07:53:46 GMT</pubDate>
+      <category>开发者工具 / 开发者实用工具</category>
+      <description>Category: 开发者工具 / 开发者实用工具
+App: Mailtrap Local
+Description: 开源本地邮件沙盒，捕获应用通过 SMTP 发送的所有邮件，并提供 Web 界面和 JSON API 用于查看。
+Open Source: https://github.com/mailtrap/mailtrap-local
+Commit: Add Mailtrap Local to Developer Utilities (#6148)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: Mailtrap Local<br/>Description: 开源本地邮件沙盒，捕获应用通过 SMTP 发送的所有邮件，并提供 Web 界面和 JSON API 用于查看。<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
+    </item>
+    <item>
+      <title>Supervisor</title>
+      <link>https://www.parthjadhav.com/products/supervisor</link>
+      <guid isPermaLink="false">1d20ba885a520d9b40cf048038501b58e55257c3:Supervisor</guid>
+      <pubDate>Thu, 24 Dec 2026 07:20:49 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Supervisor
+Description: 在画布上排列多个 Claude Code 会话，并为每个会话指定项目文件夹。
+Website: https://www.parthjadhav.com/products/supervisor
+Open Source: https://github.com/ParthJadhav/Supervisor
+Commit: Add Supervisor to AI tools (#6146)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Supervisor<br/>Description: 在画布上排列多个 Claude Code 会话，并为每个会话指定项目文件夹。<br/>Website: https://www.parthjadhav.com/products/supervisor<br/>Open Source: https://github.com/ParthJadhav/Supervisor<br/>Commit: Add Supervisor to AI tools (#6146)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3]]></content:encoded>
+    </item>
+    <item>
+      <title>DockDart</title>
+      <link>https://www.dockdart.com/zh</link>
+      <guid isPermaLink="false">0ac8829b040804189dc4abc09c171656effd92b2:DockDart</guid>
+      <pubDate>Wed, 23 Dec 2026 14:11:10 GMT</pubDate>
+      <category>其它实用工具 / 窗口管理</category>
+      <description>Category: 其它实用工具 / 窗口管理
+App: DockDart
+Description: 原生程序坞侧边栏，一键直达应用、已开浏览器标签页、AI 对话、Notion 笔记、窗口悬停预览及常用 Mac 系统工具。
+Website: https://www.dockdart.com/zh
+Commit: Add DockDart to Window Management (#5539)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 窗口管理<br/>App: DockDart<br/>Description: 原生程序坞侧边栏，一键直达应用、已开浏览器标签页、AI 对话、Notion 笔记、窗口悬停预览及常用 Mac 系统工具。<br/>Website: https://www.dockdart.com/zh<br/>Commit: Add DockDart to Window Management (#5539)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2]]></content:encoded>
+    </item>
+    <item>
+      <title>SpaceO</title>
+      <link>https://www.parthjadhav.com/products/spaceo</link>
+      <guid isPermaLink="false">a67a77a16601d4db441be62a8391641445dbd664:SpaceO</guid>
+      <pubDate>Wed, 23 Dec 2026 12:35:16 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: SpaceO
+Description: 开源工具，让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。
+Website: https://www.parthjadhav.com/products/spaceo
+Open Source: https://github.com/ParthJadhav/SpaceO
+Commit: Add SpaceO to AI Tools (#6143)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: SpaceO<br/>Description: 开源工具，让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
+    </item>
     <item>
       <title>Verve</title>
       <link>https://www.parthjadhav.com/products/verve</link>
@@ -679,63 +737,6 @@ App Store: https://apps.apple.com/us/app/installory/id6772879429?mt=12
 Commit: Add Installory to AI Tools (#5984)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d9648eda33b6469d1702f522fc8cbf8a860e76cb</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Installory<br/>Description: 只读检查 AI 编程工具安装和更改了什么，并审计 MCP 与智能体权限，给出安全的清理判定。<br/>Website: https://installory.app/<br/>Open Source: https://github.com/william-ricchiuti/Installory<br/>App Store: https://apps.apple.com/us/app/installory/id6772879429?mt=12<br/>Commit: Add Installory to AI Tools (#5984)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d9648eda33b6469d1702f522fc8cbf8a860e76cb]]></content:encoded>
-    </item>
-    <item>
-      <title>EdgeDock</title>
-      <link>https://github.com/z5396120-maker/edgedock</link>
-      <guid isPermaLink="false">0081bf57ed890c4734d905ad6bd9b4597bddb71a:EdgeDock</guid>
-      <pubDate>Thu, 17 Dec 2026 17:13:22 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: EdgeDock
-Description: 停靠在屏幕边缘的侧栏，显示 Claude Code、Codex、Antigravity 每个会话的进度，可直接批准它们的权限请求，并显示各家额度。
-Open Source: https://github.com/z5396120-maker/edgedock
-Commit: Add EdgeDock to AI Tools (#5977)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: EdgeDock<br/>Description: 停靠在屏幕边缘的侧栏，显示 Claude Code、Codex、Antigravity 每个会话的进度，可直接批准它们的权限请求，并显示各家额度。<br/>Open Source: https://github.com/z5396120-maker/edgedock<br/>Commit: Add EdgeDock to AI Tools (#5977)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a]]></content:encoded>
-    </item>
-    <item>
-      <title>7-Zip for Mac</title>
-      <link>https://github.com/marekkijo/7zip-mac</link>
-      <guid isPermaLink="false">bb234c8aad40d44da38346d96c80683959eabbbe:7-Zip for Mac</guid>
-      <pubDate>Thu, 17 Dec 2026 14:26:14 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: 7-Zip for Mac
-Description: 7-Zip 文件管理器的原生移植版，解压前即可浏览压缩包内容，支持 Finder 右键菜单和校验和。
-Open Source: https://github.com/marekkijo/7zip-mac
-Commit: Add 7-Zip for Mac (#5976)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: 7-Zip for Mac<br/>Description: 7-Zip 文件管理器的原生移植版，解压前即可浏览压缩包内容，支持 Finder 右键菜单和校验和。<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenBot</title>
-      <link>https://open.bot</link>
-      <guid isPermaLink="false">19f7ec10a56227a527bc54a75f966681537aa1c8:OpenBot</guid>
-      <pubDate>Thu, 17 Dec 2026 14:12:36 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: OpenBot
-Description: AI 同事的桌面工作空间，每个同事都有自己的电脑和浏览器，可自选模型，并使用 MCP 工具和智能体。
-Website: https://open.bot
-Open Source: https://github.com/CopilotKit/OpenBot
-Commit: Add OpenBot by CopilotKit (#5967)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: OpenBot<br/>Description: AI 同事的桌面工作空间，每个同事都有自己的电脑和浏览器，可自选模型，并使用 MCP 工具和智能体。<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
-    </item>
-    <item>
-      <title>PianoFlow</title>
-      <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
-      <guid isPermaLink="false">64f7dbbe608e89dbc8f9dd430184d806e2256de5:PianoFlow</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:22 GMT</pubDate>
-      <category>教育</category>
-      <description>Category: 教育
-App: PianoFlow
-Description: 零依赖 SwiftUI macOS 钢琴学习应用，提供矢量五线谱排版、瀑布流视图、MIDI 键盘与麦克风音高识别，以及免费 Mutopia 曲库。
-Open Source: https://github.com/samuelsluiter-cyber/PianoFlow
-Commit: Add PianoFlow to Education (#5965)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5</description>
-      <content:encoded><![CDATA[Category: 教育<br/>App: PianoFlow<br/>Description: 零依赖 SwiftUI macOS 钢琴学习应用，提供矢量五线谱排版、瀑布流视图、MIDI 键盘与麦克风音高识别，以及免费 Mutopia 曲库。<br/>Open Source: https://github.com/samuelsluiter-cyber/PianoFlow<br/>Commit: Add PianoFlow to Education (#5965)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5]]></content:encoded>
     </item>
   </channel>
 </rss>
