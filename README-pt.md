@@ -447,6 +447,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Orca](https://onorca.dev) - Uma IDE de código aberto para executar agentes de programação com IA em paralelo (Claude Code, Codex, Cursor, Gemini, OpenCode), cada um em sua própria worktree git isolada. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - Ambiente de programação de código aberto para trabalhar com um agente Pi ou dividir uma tarefa entre vários agentes Pi em paralelo. [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
 * [Sikemux](https://sikemux.com) - Espaço de trabalho nativo e de código aberto para agentes de programação (Claude Code, Codex, OpenCode, Pi), com terminais, Git, um editor e abas de navegador ao lado de cada chat. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
+* [Superagent](https://superagent.computer/) - Aplicativo de desktop de código aberto para agentes de programação (Claude Code, Codex, Antigravity), em que um único chat Conductor coordena uma equipe de agentes, cada um em seu próprio branch git, com um navegador real, um Simulador iOS e um app para iPhone. [![][OSS]](https://github.com/pungme/superagent-desktop) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - Aplicativo de desktop de código aberto para agentes de programação (Claude Code, Codex, OpenCode, Cursor), no qual vários agentes podem compartilhar uma mesma thread e cada thread recebe sua própria worktree git. [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Trae](https://www.trae.ai/) - IDE com IA para programação e desenvolvimento de software.
 * [Visual Studio Code](https://code.visualstudio.com/) - Editor gratuito e de código aberto da Microsoft, compatível com TypeScript, [Plugins do VSCode](editor-plugin.md#vscode-plugin). [![][OSS]](https://github.com/Microsoft/vscode) ![][FREE] [![][AL]](https://github.com/viatsko/awesome-vscode#readme)
@@ -714,6 +715,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SurrealDB](https://github.com/surrealdb/surrealdb) - Um banco de dados de documentos e grafos escalável, distribuído e colaborativo, para a web em tempo real. [![][OSS]](https://github.com/surrealdb/surrealdb)
 * [TablePlus](https://tableplus.io) - Suporta: PostgreSQL, MySQL, RedShift, MariaDB... Segurança de alto nível garantida.
 * [TablePro](https://github.com/datlechin/TablePro) - Cliente de banco de dados rápido com edição de SQL assistida por IA e suporte aos principais mecanismos SQL/NoSQL. [![][OSS]](https://github.com/datlechin/TablePro) ![][FREE] ![][NAT]
+* [Tabletist](https://igor.works/tabletist/) - Cliente de banco de dados rápido e nativo para PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis e arquivos CSV/Parquet/JSON/Excel. [![][OSS]](https://github.com/igor-alexandrov/tabletist) ![][FREE] ![][NAT]
 * [Tabularis](https://tabularis.dev) - Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual. [![][OSS]](https://github.com/TabularisDB/tabularis) ![][FREE]
 * [TrailBase](https://trailbase.io) - Plataforma de backend de código aberto com APIs type-safe, autenticação e ferramentas de administração, construída sobre SQLite. [![][OSS]](https://github.com/trailbaseio/trailbase)
 * [redis-pro](https://github.com/cmushroom/redis-pro) - Gerenciador de Redis pequeno e fácil de usar, escrito com SwiftUI, com suporte ao modo escuro. [![][OSS]](https://github.com/cmushroom/redis-pro) ![][FREE]
@@ -728,6 +730,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Command Book](https://commandbookapp.com) - Um companheiro de terminal para comandos de terminal de longa duração (freemium)
 * [Cue](https://cue.8starlabs.com) - Autocompletar no estilo IDE para comandos, opções, branches do Git e arquivos no zsh, no Terminal da Apple e no terminal integrado do VS Code. [![][OSS]](https://github.com/8starlabs/cue) ![][FREE]
 * [Cyberdog](https://pickywawa.github.io/cyberdog/) - Cliente SSH e SFTP com terminal integrado, painel de saúde dos servidores e suporte a FTP, S3 e WebDAV. [![][OSS]](https://github.com/pickywawa/cyberdog) ![][FREE]
+* [Detour](https://detourssh.com/) - Cliente SSH e SFTP com sincronização criptografada via Git ou pasta compartilhada e permissões de acesso por servidor. [![][OSS]](https://github.com/INotSleep/Detour) ![][FREE]
 * [electerm](https://electerm.github.io/electerm/) - Cliente de terminal, SSH e SFTP. [![][OSS]](https://github.com/electerm/electerm) ![][FREE]
 * [Escale](https://github.com/ATTILA-KRB/escale) - Cliente SSH nativo com abas, navegador SFTP ao lado do terminal, túneis, execução em vários hosts e servidor X11 integrado. [![][OSS]](https://github.com/ATTILA-KRB/escale) ![][FREE]
 * [Farol](https://github.com/snowztech/farol) - Terminal construído com libghostty que mostra qual agente de programação está trabalhando, aguardando ou concluído. [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
@@ -1271,6 +1274,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [FOLX](https://mac.eltima.com/download-manager.html) - Gerenciador de downloads gratuito para Mac OS X com uma interface verdadeiramente no estilo Mac. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - Um acelerador e gerenciador de downloads poderoso, fácil de usar e totalmente gratuito. ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - Gerenciador de downloads de código aberto para HTTP(S), links magnet e arquivos `.torrent`. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
+* [Hydra Torrent](https://hydratorrent.org/mac.html) - Cliente BitTorrent de código aberto com kill switch de VPN, organização automática para Plex e Jellyfin e importação do qBittorrent. Assinado e notarizado, fica na barra de menus. [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](https://jdownloader.org/) - Gerenciador de downloads de código aberto para links, arquivos e conteúdo hospedado. ![][FREE] ![][OSS]
 * [Motrix](https://motrix.app/) - Gerenciador de downloads para HTTP, FTP, BitTorrent, links magnet e muito mais. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - Gerenciador de downloads leve com um mecanismo de transferência otimizado. ![][FREE]
@@ -1311,6 +1315,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - Use seu iPhone como teclado sem fio, trackpad e entrada de voz para seu Mac ou PC com Windows pela rede Wi-Fi local. [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - Seletor de emojis para a Touch Bar do MacBook Pro. [![][OSS]](https://github.com/lessmess-dev/touch-emoji)
 * [Type2Phone](https://www.houdah.com/type2Phone/) - Use seu Mac como teclado para iPhone, iPad e Apple TV.
+* [TypePilot](https://github.com/Adonis0123/typepilot) - Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão. [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - Método de entrada chinês com suporte a Pinyin e Zhuyin, com dicionários criados especificamente para isso. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [betterglobekey](https://github.com/Serpentiel/betterglobekey) - Faça a tecla Globe do macOS voltar a ser incrível! [![][OSS]](https://github.com/Serpentiel/betterglobekey) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - Ferramenta para trocar automaticamente a fonte de entrada por app ou site. [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]
@@ -1366,6 +1371,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Firefox](https://www.firefox.com/) - Um navegador web gratuito e de código aberto desenvolvido pela Mozilla. [![][OSS] ![][FREE]](https://hg.mozilla.org/)
   * [LibreWolf](https://librewolf.net) - Um fork do Firefox, focado em privacidade, segurança e liberdade. [![][OSS]](https://gitlab.com/librewolf-community) ![][FREE]
 * [Helium](https://helium.computer/) - Navegador baseado em Chromium com foco em privacidade e bloqueio de anúncios integrado. [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
+* [Hop Browser](https://hop.800liangshan.com/) - Navegador nativo com WebKit e servidor MCP local integrado, para agentes de IA trabalharem em um espaço separado enquanto você acompanha. [![][OSS]](https://github.com/ldd502966120-ux/hop-browser-open) ![][FREE]
 * [Lilo](https://getlilo.app/) - Navegador nativo com WebKit, espaços no estilo Arc, extensões do Chrome, abas de terminal na barra lateral e um servidor MCP integrado para agentes de IA. [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
 * [Lun](https://lunbrowser.com/) - Navegador WebKit pequeno e silencioso, com abas na barra lateral, espaços, Split View, extensões do Chrome e importação do Arc. [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, baseado em Chromium, mas desenvolvido pela MS ![][FREE]
@@ -1613,6 +1619,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Ice](https://github.com/jordanbaird/Ice) - Gerenciador da barra de menus para ocultar ícones e organizar layouts. [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]
 * [ILoveNotch](https://github.com/niyamvora/ILoveNotch) - Transforma o notch do MacBook em uma bandeja para mídia, arquivos, calendário, lembretes, notas e timers. [![][OSS]](https://github.com/niyamvora/ILoveNotch) ![][FREE] ![][NAT]
 * [InputBattery](https://github.com/dirkkredinger/InputBattery) - Mostra o nível de bateria de teclados, mouses e headsets Bluetooth e dos AirPods na barra de menus e em um widget, com aviso antes que a bateria acabe. [![][OSS]](https://github.com/dirkkredinger/InputBattery) ![][FREE] ![][NAT]
+* [Isola](https://github.com/petanikajj/Isola) - App de código-fonte disponível que transforma o notch do MacBook em uma Dynamic Island para o que está tocando, indicadores de volume e brilho, uma prateleira de arquivos e widgets. ![][FREE] ![][NAT]
 * [Itsycal](https://www.mowglii.com/itsycal/) - Calendário minúsculo para a barra de menus do seu Mac. [![][OSS] ![][FREE]](https://github.com/sfsam/itsycal)
 * [Itsyhome](https://itsyhome.app) - Controle sua casa inteligente HomeKit e Home Assistant pela barra de menus. [![][OSS]](https://github.com/nickustinov/itsyhome-macos) [![][APP]](https://apps.apple.com/app/itsyhome/id6758070650?platform=mac)
 * [Itsytv](https://itsytv.app/) - Controle sua Apple TV pela barra de menus. [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)
@@ -1773,6 +1780,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - Transforme qualquer vídeo em um papel de parede Aerial nativo para a tela de bloqueio e a área de trabalho, em seu próprio grupo nas Configurações do Sistema. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [AirServer](https://www.airserver.com/Download) - Software receptor de espelhamento de tela mais avançado para Mac, PC e Xbox One.
 * [Cadran](https://cadranapp.com) - Exibe 22 relógios personalizáveis no papel de parede e no protetor de tela do seu Mac.
+* [Corbase](https://corbase.app) - App desktop local-first para análise de recuperação, sono e resistência no Apple Health com DuckDB integrado. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - Um alterador de DNS e ferramenta de teste de desempenho para dispositivos Apple (macOS e iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
 * [DevKnife](https://devknife.app) - Um app nativo para Mac com dezenas de tarefas diárias para desenvolvedores, de varreduras de rede à formatação de JSON.
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Caixa de ferramentas offline que ajuda desenvolvedores em tarefas do dia a dia. ![][OSS] ![][FREE]
@@ -2195,6 +2203,7 @@ Se você encontrar sites que oferecem software pirateado ou cracks, por favor, p
 * [Homebrew](https://brew.sh/) - O gerenciador de pacotes que faltava para macOS. ![][FREE] [![][OSS]](https://github.com/Homebrew/brew/)
 * [MacPorts](https://www.macports.org/) - Gerenciador de pacotes para instalar e manter software de código aberto. ![][FREE] [![][OSS]](https://github.com/macports/)
 * [MacUpdate Desktop](https://www.macupdate.com/) - Simplifica a busca, a compra e a instalação de apps para o seu Mac.
+* [Rustyard](https://rustyard.store) - Loja de apps e gerenciador de pacotes de código aberto para apps escritos em Rust, que mostra quais programas conhecidos cada app substitui. ![][FREE] [![][OSS]](https://github.com/rustyardorg/rustyard) ![][NAT]
 
 ## Sites para Download de Apps para Mac
 
