@@ -253,6 +253,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [AgentEd](https://agentedapp.com/) - Editor visual de Markdown de código aberto, com edição de frontmatter YAML e estimativas de tokens em tempo real (Apple Silicon). [![][OSS]](https://github.com/cgxopen/AgentEd) ![][FREE]
 * [Archimedes](https://furnacecreek.org/archimedes/) - Editor de Markdown nativo para macOS voltado à escrita matemática, com suporte a LaTeX em linha.
+* [Constly](https://constly.com) - Editor de Markdown WYSIWYG que renderiza enquanto você digita e nunca reescreve o Markdown que você não alterou.
 * [Downright](https://downright.cc/) - Leitor e editor de Markdown nativo e de código aberto para arquivos comuns, com pré-visualizações do Quick Look, miniaturas no Finder e recarregamento ao vivo quando outro app ou agente altera o arquivo. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - Editor de Markdown minimalista e nativo para macOS, com pré-visualização ao vivo; funciona com seus arquivos existentes, sem cofre. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
 * [EME](https://github.com/egoist/eme) - Editor de Markdown de código aberto com interface semelhante à do Chrome. ![][OSS]
@@ -1251,6 +1252,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - App na barra de menus que executa os efeitos de áudio do JamesDSP, incluindo EQ, AutoEQ, convolver, crossfeed e ViPER-DDC, em todo o áudio do sistema. [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - App na barra de menus que grava chamadas e reuniões e as transcreve no dispositivo com Whisper, com reconhecimento de falantes, detecção de chamadas e ditado em qualquer app. [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com/logic-pro/) - Estação de trabalho de áudio digital profissional para produção musical e de áudio. [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
+* [NexQ](https://getnexq.com/) - Assistente de reuniões de código aberto que transcreve os dois lados de uma chamada em tempo real, sem bot entrando na chamada, com modelos locais ou o seu próprio provedor de IA. [![][OSS]](https://github.com/naxhq/NexQ) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - Aplicativo de código aberto na barra de menus que altera a tonalidade do áudio de qualquer app em tempo real, sem mudar o andamento. [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
 * [Segue](https://segue.npearce.me/) - Reprodução de áudio para transmissão com crossfade, corte, temporizadores de rampa e camas com pausa para rádio ao vivo e podcasts. [![][OSS]](https://github.com/pearcenuk/Segue) ![][FREE]
 * [Shiyin](https://shiyin.weibuilds.com) - Gravador de reuniões de código aberto que transcreve no dispositivo, identifica os falantes e gera anotações com marcação de tempo usando sua própria assinatura do Claude ou do ChatGPT. [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
@@ -1764,6 +1766,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Keka](https://www.keka.io) - Ferramenta de compressão e extração de código aberto com amplo suporte a formatos. ![][FREE] [![][APP]](https://apps.apple.com/app/keka/id470158793?platform=mac)
 * [muCommander](https://www.mucommander.com) - Gerenciador de arquivos leve com interface de dois painéis. [![][OSS]](https://github.com/mucommander/mucommander) ![][FREE]
 * [Modal File Manager](https://github.com/raguay/ModalFileManager/) - Gerenciador de arquivos em painel duplo com atalhos estilo Vim e extensões personalizáveis. [![][OSS]](https://GitHub.com/raguay/ModalFileManager) ![][FREE]
+* [nodh](https://nodh.dev) - Aplicativo e CLI de backup incremental em Rust que mantém arquivos normais, verifica cópias com BLAKE3, suporta armazenamento compatível com S3 e oferece busca offline com os discos desconectados. [![][OSS]](https://github.com/uttam-gelot/nodh) ![][FREE]
 * [neatly](https://alpozaydin.github.io/neatly/) - Renomeador de arquivos com IA que nomeia downloads, capturas de tela e fotos pelo conteúdo, no próprio dispositivo com Apple Intelligence. [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - Utilitário de compactação com suporte a RAR, extração em lote e arquivos protegidos por senha. [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
 * [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) - Ótima ferramenta para marcar e arquivar tarefas. [![][OSS]](https://github.com/JulianKahnert/PDF-Archiver) [![][APP]](https://apps.apple.com/app/pdf-archiver/id1433801905?platform=mac)
@@ -1891,6 +1894,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
 * [Linear Mouse](https://linearmouse.app/) - Controle total do mouse. Altere a velocidade, a direção da rolagem, o tipo de ponteiro e muito mais. [![][OSS]](https://github.com/linearmouse/linearmouse)
+* [Link Director](https://itsmrakhil.github.io/link-director/) - Seletor de navegador de código aberto que abre cada link no navegador, perfil do Chrome ou app que você escolhe com uma tecla, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/ItsMrAkhil/link-director) ![][FREE] ![][NAT]
 * [TaBear](https://www.tabear.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Macaify](https://macaify.com) - Uso rápido do ChatGPT, leve, limpo e com foco no teclado. ![][FREE]
 * [Mac Mouse Fix](https://macmousefix.com) - Uma forma simples de melhorar o seu mouse. [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
