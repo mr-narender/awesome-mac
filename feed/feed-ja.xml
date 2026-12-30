@@ -5,9 +5,128 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:45:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacCare</title>
+      <link>https://github.com/kaanuunl/MacCare</link>
+      <guid isPermaLink="false">79e79367db9c5e94737d1635ced07ea369021ea3:MacCare</guid>
+      <pubDate>Tue, 29 Dec 2026 18:45:29 GMT</pubDate>
+      <category>ユーティリティ / システム関連ツール</category>
+      <description>Category: ユーティリティ / システム関連ツール
+App: MacCare
+Description: メニューバー表示とキャッシュクリーナーを備えた、CPU・GPU・メモリ・SSD・バッテリーのセンサー温度を表示するオープンソースの温度モニター。
+Open Source: https://github.com/kaanuunl/MacCare
+Commit: Add MacCare to System Related Tools (#6277)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: MacCare<br/>Description: メニューバー表示とキャッシュクリーナーを備えた、CPU・GPU・メモリ・SSD・バッテリーのセンサー温度を表示するオープンソースの温度モニター。<br/>Open Source: https://github.com/kaanuunl/MacCare<br/>Commit: Add MacCare to System Related Tools (#6277)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3]]></content:encoded>
+    </item>
+    <item>
+      <title>BoltTorrent</title>
+      <link>https://github.com/Piwqust/BoltTorrent</link>
+      <guid isPermaLink="false">8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf:BoltTorrent</guid>
+      <pubDate>Tue, 29 Dec 2026 18:37:42 GMT</pubDate>
+      <category>ダウンロード管理ツール</category>
+      <description>Category: ダウンロード管理ツール
+App: BoltTorrent
+Description: 検索、RSS の自動ダウンロードルール、qBittorrent 互換の Web API を備えた、Rust 製のオープンソース BitTorrent クライアント。
+Open Source: https://github.com/Piwqust/BoltTorrent
+Commit: Add BoltTorrent to Download Management Tools (#6276)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf</description>
+      <content:encoded><![CDATA[Category: ダウンロード管理ツール<br/>App: BoltTorrent<br/>Description: 検索、RSS の自動ダウンロードルール、qBittorrent 互換の Web API を備えた、Rust 製のオープンソース BitTorrent クライアント。<br/>Open Source: https://github.com/Piwqust/BoltTorrent<br/>Commit: Add BoltTorrent to Download Management Tools (#6276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf]]></content:encoded>
+    </item>
+    <item>
+      <title>V2pn</title>
+      <link>https://v2pn.angleford.co/</link>
+      <guid isPermaLink="false">a9b766e9747e30f694ff4c013c7c5243a46795ad:V2pn</guid>
+      <pubDate>Tue, 29 Dec 2026 18:33:13 GMT</pubDate>
+      <category>プロキシ・VPNツール</category>
+      <description>Category: プロキシ・VPNツール
+App: V2pn
+Description: v2rayN をベースに Xray、sing-box、mihomo のコアを使い、自分のサーバーやプロバイダーのサブスクリプションに接続するオープンソースの VPN クライアント。
+Website: https://v2pn.angleford.co/
+Open Source: https://github.com/Piwqust/V2pn
+Commit: Add V2pn to Proxy and VPN Tools (#6275)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a9b766e9747e30f694ff4c013c7c5243a46795ad</description>
+      <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: V2pn<br/>Description: v2rayN をベースに Xray、sing-box、mihomo のコアを使い、自分のサーバーやプロバイダーのサブスクリプションに接続するオープンソースの VPN クライアント。<br/>Website: https://v2pn.angleford.co/<br/>Open Source: https://github.com/Piwqust/V2pn<br/>Commit: Add V2pn to Proxy and VPN Tools (#6275)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a9b766e9747e30f694ff4c013c7c5243a46795ad]]></content:encoded>
+    </item>
+    <item>
+      <title>Storbit</title>
+      <link>https://wangchujiang.com/storbit/</link>
+      <guid isPermaLink="false">371dbefc6c0be267ff53510e7bedd49c0d6d2b1f:Storbit</guid>
+      <pubDate>Tue, 29 Dec 2026 17:59:17 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Storbit
+Description: ディスクの使用量と空き容量をメニューバーに表示し、残量が少なくなると通知します。
+Website: https://wangchujiang.com/storbit/
+App Store: https://apps.apple.com/app/id6850116642?platform=mac
+Commit: Add Storbit
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Storbit<br/>Description: ディスクの使用量と空き容量をメニューバーに表示し、残量が少なくなると通知します。<br/>Website: https://wangchujiang.com/storbit/<br/>App Store: https://apps.apple.com/app/id6850116642?platform=mac<br/>Commit: Add Storbit<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenClicky</title>
+      <link>https://openclicky.org/</link>
+      <guid isPermaLink="false">d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9:OpenClicky</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:42 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: OpenClicky
+Description: 画面上の答えをポインターで指し示し、手書きで説明し、頼めばクリックや入力も行い、どのアプリでも音声入力できるオープンソースの音声アシスタント。自分のキーまたは無料アカウントで使えます。
+Website: https://openclicky.org/
+Open Source: https://github.com/prasanthsasikumar/openclicky
+Commit: Add OpenClicky to AI Tools (#6274)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: OpenClicky<br/>Description: 画面上の答えをポインターで指し示し、手書きで説明し、頼めばクリックや入力も行い、どのアプリでも音声入力できるオープンソースの音声アシスタント。自分のキーまたは無料アカウントで使えます。<br/>Website: https://openclicky.org/<br/>Open Source: https://github.com/prasanthsasikumar/openclicky<br/>Commit: Add OpenClicky to AI Tools (#6274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenIntelligence</title>
+      <link>https://openintelligence.me</link>
+      <guid isPermaLink="false">1d76f96752603002937a135a29173d78b582fa2e:OpenIntelligence</guid>
+      <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: OpenIntelligence
+Description: Apple のオンデバイス Foundation Models を使って自分のドキュメントから質問に答え、根拠となった箇所を引用するオープンソースアプリ。
+Website: https://openintelligence.me
+Open Source: https://github.com/Gunnarguy/OpenIntelligence
+App Store: https://apps.apple.com/app/id6756559175?platform=mac
+Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: OpenIntelligence<br/>Description: Apple のオンデバイス Foundation Models を使って自分のドキュメントから質問に答え、根拠となった箇所を引用するオープンソースアプリ。<br/>Website: https://openintelligence.me<br/>Open Source: https://github.com/Gunnarguy/OpenIntelligence<br/>App Store: https://apps.apple.com/app/id6756559175?platform=mac<br/>Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e]]></content:encoded>
+    </item>
+    <item>
+      <title>Luster</title>
+      <link>https://atelier-astra.github.io/luster/</link>
+      <guid isPermaLink="false">93c5f9aa31117a70d758a79f93d4edb6ad227817:Luster</guid>
+      <pubDate>Tue, 29 Dec 2026 17:08:17 GMT</pubDate>
+      <category>ユーティリティ / クリーンアップとアンインストール</category>
+      <description>Category: ユーティリティ / クリーンアップとアンインストール
+App: Luster
+Description: 無料・オープンソースのネイティブ SwiftUI 製 Mac クリーナー。マルチコア APFS ツリーマップによる容量分析、Docker/Podman やローカル LLM の整理、アプリアンインストーラー、アクティブポート監視を備え、ゴミ箱移動＋取り消し対応・テレメトリーなし。
+Website: https://atelier-astra.github.io/luster/
+Open Source: https://github.com/atelier-astra/luster
+Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Luster<br/>Description: 無料・オープンソースのネイティブ SwiftUI 製 Mac クリーナー。マルチコア APFS ツリーマップによる容量分析、Docker/Podman やローカル LLM の整理、アプリアンインストーラー、アクティブポート監視を備え、ゴミ箱移動＋取り消し対応・テレメトリーなし。<br/>Website: https://atelier-astra.github.io/luster/<br/>Open Source: https://github.com/atelier-astra/luster<br/>Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817]]></content:encoded>
+    </item>
+    <item>
+      <title>BitMatch</title>
+      <link>https://bitmatchapp.github.io/</link>
+      <guid isPermaLink="false">d22939a32ee690a4fe80563494497ee27e127db8:BitMatch</guid>
+      <pubDate>Tue, 29 Dec 2026 12:32:20 GMT</pubDate>
+      <category>オーディオ・ビデオツール</category>
+      <description>Category: オーディオ・ビデオツール
+App: BitMatch
+Description: カメラのメモリーカードの内容を複数のドライブにコピーし、標準設定では各コピーを SHA-256 で検証するツール。
+Website: https://bitmatchapp.github.io/
+Open Source: https://github.com/BitmatchApp/Bitmatch
+Commit: Add BitMatch to Audio and Video Tools in four languages (#3037)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d22939a32ee690a4fe80563494497ee27e127db8</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: BitMatch<br/>Description: カメラのメモリーカードの内容を複数のドライブにコピーし、標準設定では各コピーを SHA-256 で検証するツール。<br/>Website: https://bitmatchapp.github.io/<br/>Open Source: https://github.com/BitmatchApp/Bitmatch<br/>Commit: Add BitMatch to Audio and Video Tools in four languages (#3037)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d22939a32ee690a4fe80563494497ee27e127db8]]></content:encoded>
+    </item>
     <item>
       <title>Constly</title>
       <link>https://constly.com</link>
@@ -622,121 +741,6 @@ Open Source: https://github.com/zzzziqi/nimbletab
 Commit: Add NimbleTab to Window Management (#6149)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023</description>
       <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: NimbleTab<br/>Description: ライブプレビュー付きのオープンソースウィンドウスイッチャー。コーディングエージェントから使えるコマンドラインも備えています。<br/>Open Source: https://github.com/zzzziqi/nimbletab<br/>Commit: Add NimbleTab to Window Management (#6149)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023]]></content:encoded>
-    </item>
-    <item>
-      <title>Mailtrap Local</title>
-      <link>https://github.com/mailtrap/mailtrap-local</link>
-      <guid isPermaLink="false">3e030ebc333732d0222b8871dfa96101f04b406e:Mailtrap Local</guid>
-      <pubDate>Thu, 24 Dec 2026 07:53:46 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: Mailtrap Local
-Description: アプリが SMTP で送信するすべてのメールを捕捉し、Web UI と JSON API で確認できるオープンソースのローカルメールサンドボックス。
-Open Source: https://github.com/mailtrap/mailtrap-local
-Commit: Add Mailtrap Local to Developer Utilities (#6148)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Mailtrap Local<br/>Description: アプリが SMTP で送信するすべてのメールを捕捉し、Web UI と JSON API で確認できるオープンソースのローカルメールサンドボックス。<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
-    </item>
-    <item>
-      <title>Supervisor</title>
-      <link>https://www.parthjadhav.com/products/supervisor</link>
-      <guid isPermaLink="false">1d20ba885a520d9b40cf048038501b58e55257c3:Supervisor</guid>
-      <pubDate>Thu, 24 Dec 2026 07:20:49 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Supervisor
-Description: 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。
-Website: https://www.parthjadhav.com/products/supervisor
-Open Source: https://github.com/ParthJadhav/Supervisor
-Commit: Add Supervisor to AI tools (#6146)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Supervisor<br/>Description: 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。<br/>Website: https://www.parthjadhav.com/products/supervisor<br/>Open Source: https://github.com/ParthJadhav/Supervisor<br/>Commit: Add Supervisor to AI tools (#6146)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3]]></content:encoded>
-    </item>
-    <item>
-      <title>DockDart</title>
-      <link>https://www.dockdart.com</link>
-      <guid isPermaLink="false">0ac8829b040804189dc4abc09c171656effd92b2:DockDart</guid>
-      <pubDate>Wed, 23 Dec 2026 14:11:10 GMT</pubDate>
-      <category>ユーティリティ / ウィンドウ管理</category>
-      <description>Category: ユーティリティ / ウィンドウ管理
-App: DockDart
-Description: アプリ、ブラウザのタブ、AIチャット、Notionノート、ウィンドウプレビュー、日常のMacユーティリティへワンクリックでアクセスできるネイティブDockサイドバー。
-Website: https://www.dockdart.com
-Commit: Add DockDart to Window Management (#5539)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: DockDart<br/>Description: アプリ、ブラウザのタブ、AIチャット、Notionノート、ウィンドウプレビュー、日常のMacユーティリティへワンクリックでアクセスできるネイティブDockサイドバー。<br/>Website: https://www.dockdart.com<br/>Commit: Add DockDart to Window Management (#5539)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceO</title>
-      <link>https://www.parthjadhav.com/products/spaceo</link>
-      <guid isPermaLink="false">a67a77a16601d4db441be62a8391641445dbd664:SpaceO</guid>
-      <pubDate>Wed, 23 Dec 2026 12:35:16 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: SpaceO
-Description: AI エージェントが専用の仮想ディスプレイで Mac アプリを操作する間も、自分の作業を続けられるオープンソースツール。
-Website: https://www.parthjadhav.com/products/spaceo
-Open Source: https://github.com/ParthJadhav/SpaceO
-Commit: Add SpaceO to AI Tools (#6143)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: SpaceO<br/>Description: AI エージェントが専用の仮想ディスプレイで Mac アプリを操作する間も、自分の作業を続けられるオープンソースツール。<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
-    </item>
-    <item>
-      <title>Verve</title>
-      <link>https://www.parthjadhav.com/products/verve</link>
-      <guid isPermaLink="false">af1e17982bfd480659099bcb6c8c71ee2ead96ac:Verve</guid>
-      <pubDate>Wed, 23 Dec 2026 09:16:11 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: Verve
-Description: キーボードでアプリやファイル、フォルダを検索し、その場で計算もできるランチャー。
-Website: https://www.parthjadhav.com/products/verve
-Open Source: https://github.com/ParthJadhav/Verve
-Commit: Add Verve to Productivity (#6141)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Verve<br/>Description: キーボードでアプリやファイル、フォルダを検索し、その場で計算もできるランチャー。<br/>Website: https://www.parthjadhav.com/products/verve<br/>Open Source: https://github.com/ParthJadhav/Verve<br/>Commit: Add Verve to Productivity (#6141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac]]></content:encoded>
-    </item>
-    <item>
-      <title>AgentLens</title>
-      <link>https://github.com/amlun/agentlens</link>
-      <guid isPermaLink="false">726631844bef781a0dd75d7d3df1916dfcf72a78:AgentLens</guid>
-      <pubDate>Wed, 23 Dec 2026 06:18:47 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AgentLens
-Description: Codex、Claude Code、Cursorのセッションをプロジェクトごとに閲覧し、メッセージ、コマンド、ファイルパスを検索し、トークン使用量と推定コストを確認できるオープンソースのローカルセッションビューア。
-Open Source: https://github.com/amlun/agentlens
-Commit: Add AgentLens to AI Tools (#6137)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AgentLens<br/>Description: Codex、Claude Code、Cursorのセッションをプロジェクトごとに閲覧し、メッセージ、コマンド、ファイルパスを検索し、トークン使用量と推定コストを確認できるオープンソースのローカルセッションビューア。<br/>Open Source: https://github.com/amlun/agentlens<br/>Commit: Add AgentLens to AI Tools (#6137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78]]></content:encoded>
-    </item>
-    <item>
-      <title>Sweep</title>
-      <link>https://github.com/amlun/sweep</link>
-      <guid isPermaLink="false">9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53:Sweep</guid>
-      <pubDate>Tue, 22 Dec 2026 10:27:33 GMT</pubDate>
-      <category>ユーティリティ / クリーンアップとアンインストール</category>
-      <description>Category: ユーティリティ / クリーンアップとアンインストール
-App: Sweep
-Description: キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。
-Open Source: https://github.com/amlun/sweep
-Commit: Add Sweep to Cleanup and Uninstall (#6135)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Sweep<br/>Description: キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。<br/>Open Source: https://github.com/amlun/sweep<br/>Commit: Add Sweep to Cleanup and Uninstall (#6135)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53]]></content:encoded>
-    </item>
-    <item>
-      <title>Piⁿ</title>
-      <link>https://github.com/zhexusun10/Pi-n</link>
-      <guid isPermaLink="false">4318a6c7a4cb96f14ec9b939f470ecade95aa643:Piⁿ</guid>
-      <pubDate>Tue, 22 Dec 2026 10:12:44 GMT</pubDate>
-      <category>開発ツール / IDE</category>
-      <description>Category: 開発ツール / IDE
-App: Piⁿ
-Description: 1 つの Pi でコードを書いたり、タスクを分割して複数の Pi で並列実行したりできるオープンソースの開発環境。
-Open Source: https://github.com/zhexusun10/Pi-n
-Commit: Add Piⁿ to IDEs in five languages (#6132)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4318a6c7a4cb96f14ec9b939f470ecade95aa643</description>
-      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Piⁿ<br/>Description: 1 つの Pi でコードを書いたり、タスクを分割して複数の Pi で並列実行したりできるオープンソースの開発環境。<br/>Open Source: https://github.com/zhexusun10/Pi-n<br/>Commit: Add Piⁿ to IDEs in five languages (#6132)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4318a6c7a4cb96f14ec9b939f470ecade95aa643]]></content:encoded>
     </item>
   </channel>
 </rss>
