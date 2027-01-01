@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Codex または Claude Code に「リポジトリのスター数をメニューバーに表示して」と頼みましょう。</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">3 つのツールを同時に無料で実行できます。コード</a > <code>AWESOME-MAC</code> で <b>20%</b> オフ。
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -245,6 +253,7 @@ Awesome Mac
 
 * [Kantor](https://kantor.paparanai.id) - Excel、Word、PowerPointのファイルを開いて保存できるネイティブのオフィススイート（Sheets、Docs、Slides）。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 美しいプレゼンテーションを作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
+* [LeanDoc](https://abooodbah.github.io/leandoc/) - Word（.docx）文書をページ単位で表示する、オープンソースの読み取り専用ビューア。マクロを実行せず、文書が参照する外部の内容も取得しません（macOS版はプレビュー版）。 [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
 * [LibreOffice](https://www.libreoffice.org) - 大規模なコミュニティで日々使用・テストされている無料のオープンソースオフィスソフトウェア。 [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/en-us/mac/microsoft-office-for-mac) - 紛れもなくOffice、Mac用に設計。 [![][APP]](https://www.apple.com/search/office?page=1&sel=accessories&f=software#!&f=software&fh=4649)
 * [Numbers](https://apps.apple.com/app/numbers/id361304891?platform=mac) - 印象的なスプレッドシートを作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/numbers/id361304891?platform=mac)
@@ -267,6 +276,7 @@ Awesome Mac
 * [Imark](https://github.com/migsilva89/imark) - コメントをHTMLコメントとしてドキュメント自体に保存するオープンソースのMarkdownビューア。 [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 選択したノートからWikiを作成し、AIの回答から原文を参照できるオープンソースのMarkdownワークスペース（Apple Silicon向けのソースプレビュー）。 [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - ローカルファイルを直接編集し、編集中の行以外の構文記号を隠すオープンソースのMarkdownエディタ。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
+* [LeanMark](https://abooodbah.github.io/leanmark/) - 数式とMermaid図をオフラインで表示し、ファイルの変更時に再読み込みする、オープンソースの読み取り専用Markdownビューア（macOS版はプレビュー版）。 [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - ライブプレビューおよびHTML/PDF出力に対応した、macOS向けのオープンソースMarkdownエディタ。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](http://marked2app.com/) - すべてのライターのための洗練された強力なツールセットを備えたMarkdownプレビュー。
 * [MarkText](https://github.com/marktext/marktext) - macOS、Windows、Linuxで動作する次世代Markdownエディタ。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
@@ -494,6 +504,7 @@ Awesome Mac
 * [Cacher](https://www.cacher.io/) - Gist同期とマルチプラットフォーム対応のクラウドベースコードスニペット管理ツール。
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code、Codex、OpenCodeなどのAIコーディングエージェントの設定とモデル切り替えを管理するクロスプラットフォームのデスクトップツール。 [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - DerivedData、キャッシュ、アーカイブ、古いシミュレータやランタイムなど、Xcodeが残すデータを削除してディスク容量を空けるオープンソースツール。 [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+* [Clew](https://github.com/RutaTang/Clew) - AIが生成したコードも人が書いたコードも、読み、探索し、理解するためのオープンソースの統合理解環境（IUE）。 [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - コンパイルと自動リフレッシュのためのWeb開発ツール。
 * [CodeMenu](https://extiri.com/codemenu.html) - IDE統合、自然言語検索などを備えた高度なスニペット管理ツール。
 * [CoilPad](https://coilpad.com) - 即時プロトタイピングとインタラクティブな学習のために設計されたネイティブmacOS Pythonスクラッチパッド。 ![][FREE]
@@ -631,6 +642,7 @@ Awesome Mac
 * [Proxyman](https://proxyman.app) - macOS向けのモダンで直感的なHTTPデバッグプロキシ。 ![][FREE]
 * [Rockxy](https://rockxy.io) - リクエストの傍受、確認、変更、再送に対応したオープンソースのHTTP(S)デバッグプロキシ。 [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - ネットワークトラフィックを快適に監視するアプリケーション。 [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - コンピューターのインターネット接続をインタラクティブな世界地図上に可視化するローカルファーストのネットワークモニター。 [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - ライブトラフィックのキャプチャとPCAP/PCAPNGファイルのローカル分析に対応した、オープンソースのセッション中心型ネットワークインテリジェンスツール。 [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - ネイティブなオープンソースWi-Fiアナライザーおよびネットワーク診断アプリ。リアルタイムスペクトラムスキャン、チャネル混雑の可視化、BLEデバイストラッキングに対応。 [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - 世界で最も有名で広く使われているネットワークプロトコルアナライザー。 [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
@@ -1134,6 +1146,7 @@ Awesome Mac
 * [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Claude Code や Codex などのコーディングエージェントを、プロジェクトのコピーオンライトクローン上の Linux マイクロ VM で実行し、プルリクエストのように変更をレビューして適用できるオープンソースのアプリと CLI。 [![][OSS]](https://github.com/Kernel-Hunter/mudroom) ![][FREE] ![][NAT]
 * [Murmury](https://github.com/GianlucaBave/murmury) - ビデオ通話中に自分の資料から質問への答えを表示するフローティングウィンドウ。画面共有には映らず、音声認識はデバイス上で行います。 [![][OSS]](https://github.com/GianlucaBave/murmury) ![][FREE]
 * [Notchi](https://notch.website/?utm_source=awesome-mac&utm_medium=listing&utm_campaign=evergreen) - Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key. [![][OSS]](https://github.com/cyrus-cai/notchi) ![][FREE] ![][NAT]
+* [MyAgents](https://myagents.io/) - Tauri 2 製の Apache-2.0 ローカルファースト AI アシスタント作業環境。マルチランタイム引き継ぎ、ゼロトークン条件付きタスク、IM 同期、E2EE AgentNet に対応。 [![][OSS]](https://github.com/hAcKlyc/MyAgents) ![][FREE]
 * [Octuo](https://www.tutuo.ai/en/octuo/) - AI・ツール・専門サービスをまたいで働くパーソナルアシスタント。接続・許可したツールやアカウントを連携させ、目標に沿って進捗を追跡し、結果をまとめる。
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - プライベートなローカルファーストAIツール。ローカルLLMチャット、画像生成、音声入力、記憶検索をすべて端末上で実行。 [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
 * [Olympus Coder](https://github.com/martianacademy/olympus-coder) - Claude Code、Codex、Antigravity をはじめ 18 以上の ACP コーディングエージェントを統合管理できるオープンソースのデスクトップワークベンチ兼ヘッドレスサーバー。共有プロジェクトメモリ、並列サブセッション、Git worktree、ハンク単位の差分レビュー、内蔵ターミナル、E2E 暗号化モバイルアクセスに対応。 [![][OSS]](https://github.com/martianacademy/olympus-coder) ![][FREE]
@@ -1719,6 +1732,7 @@ Awesome Mac
 
 ### メニューバーツール
 
+* [Metrix.Bar](https://metrix.bar/?ref=awesome-mac) - AIでデスクトップ用ミニアプリを作成・実行できるクロスプラットフォームアプリ。
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Apple シリコン向けの軽量なメニューバー型システムモニター。CPU、メモリ、温度を表示し、使っていないアプリの終了やファン速度の手動調整ができる。 [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - メニューバーとノッチにAIコーディングエージェント（Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI）の状態を表示し、Claude Code・Codex・Copilotの権限リクエストをワンクリックで許可または拒否できるアプリ。 [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - AIコーディングツールがMacに残すディスク使用量、バックグラウンドプロセス、MCPサーバー、ログイン項目を表示し、アップデートごとに変更内容を記録する読み取り専用のメニューバーアプリ。 [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
@@ -1731,6 +1745,7 @@ Awesome Mac
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - macOS 27向けのメニューバー管理ツール。アプリごとにアイコンを非表示にし、クリック、ホバー、ショートカットで再表示できる。 [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com) - Macのメニューバーアイコンを整理または非表示。
 * [Bartu](https://github.com/bvrtu/bartu) - macOSとiPhoneの通知、再生中の音楽、ライブアクティビティ、ファイルシェルフ、クリップボード履歴、コーディングエージェントのステータスカードをノッチにまとめるオープンソースのDynamic Island。 [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
+* [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - 純 Objective-C 製の超軽量ネイティブメニューバー用カウントダウン＆ポモドーロタイマー（約 13 MB メモリ、アイドル時 0.0% CPU、220 KB ユニバーサルバイナリ）。カスタムプリセット、プログレスヘアライン、URL スキーム自動化に対応。 [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - Keeps your Mac awake only while a local AI coding agent is working, and lets it sleep the moment the work stops. ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
 * [Candela](https://candela.fyi) - 外部ディスプレイをいたわるメニューバーアプリ。OLED焼き付き防止、パネルの使用履歴、そして輝度・音量・コントラストの日常操作。 [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - macOS 27向けのメニューバー管理ツール。ノッチに隠れたものも含めてアイコンを隠し、カピバラのアイコンから開くパネルにまとめる。 [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
@@ -1802,6 +1817,7 @@ Awesome Mac
 * [Itsytv](https://itsytv.app/) - メニューバーからApple TVを操作できるツール。 [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)
 * [Keelhaven](https://keelhaven.app) - ローカルディスク、S3、SFTP、RESTサーバーへ暗号化された restic バックアップをスケジュール実行するメニューバーアプリ。 [![][OSS]](https://github.com/shenxianpeng/keelhaven) ![][FREE]
 * [KeyStats](https://keystats.vercel.app) - 毎日のキー入力、クリック、移動、スクロールを追跡するメニューバーツール。 [![][OSS]](https://github.com/debugtheworldbot/keyStats) ![][FREE]
+* [Knot](https://github.com/jackPanyj/knot) - ウィジェット付きランチャー、スクリーンショット、画面録画、翻訳、リアルタイム二か国語字幕、ファイル変換、クリップボード履歴、二要素認証コードをまとめたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/jackPanyj/knot) ![][FREE] ![][NAT]
 * [Later](https://getlater.app/) - ワンクリックですべてのMacアプリを後で使うために保存。 [![][OSS]](https://github.com/alyssaxuu/later/) ![][FREE]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - ウインドウの上に積もる雪を降らせ、実際の天気に合わせることもでき、画面下の雪だまりが集中タイマーになり、マウスでなでると鳴る新年のライトと雪だるまもある。 [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Ledge](https://ledgeapp.dev) - ノッチを、再生中の曲・タイマー・次の予定・天気・メモ・スリープ防止を表示するDynamic Island風のステータス領域に変える（macOS 26以降）。 [![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
@@ -1886,6 +1902,8 @@ Awesome Mac
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - MacBook のノッチを、メディア操作、音量・明るさ HUD、通知、メッセージ、iPhone の通話、カレンダー、天気、タイマー、ファイルシェルフを備えた Dynamic Island 風の領域に変えます。 [![][OSS]](https://github.com/veaceslavmafteiaevoluta/yana) ![][FREE] ![][NAT]
 * [YummyOrange](https://yummyorange.com) - メニューバーのファイルホイール：ファイルをドラッグ中に Shift・Command・Option を押して花びらにドロップすると、形式変換、PDF のテキスト編集、圧縮、トリミング、YouTube や Instagram のリンクからの動画保存ができます。 [![][OSS]](https://github.com/furqan4545/yummyorange) ![][FREE] ![][NAT]
 * [FunKey](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac) - キーボード入力にメカニカル風の打鍵音を加えるツール。 [![][APP]](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac)
+
+* [Zone](https://zoneatwork.com/ja/) - カメラ映像をMac内で処理し、座った姿勢が低くなるとそっと知らせるオープンソースのアプリ。 [![][OSS]](https://github.com/poltergeist25/zone) ![][FREE] ![][NAT]
 
 ### クリーンアップとアンインストール
 
@@ -2152,6 +2170,7 @@ Awesome Mac
 * [Trace](https://github.com/lxyeternal/Trace) - アプリ、ウィンドウ、ファイル、Web ページを自動で記録する時間トラッカー。データはすべて Mac 内に保存。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [Trello](https://trello.com) - プロジェクトをカンバンボードで整理するコラボレーションツール。 ![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [TripleClick](https://github.com/wilu222/tripleclick) - トラックパッドの3本指クリックを中クリックに変換し、中ボタンドラッグにも対応するオープンソースのメニューバーツール。 [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
+* [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - メニューバーで使うタイムブロックプランナー。カンバンボード、作業タイマー、AI アシスタントに加え、Claude などの AI ツールと連携する MCP サーバーを内蔵。 [![][OSS]](https://github.com/shahriarpshuvo/tymbloc) ![][FREE]
 * [Ukelele](http://scripts.sil.org/ukelele) - Unicodeキーボードレイアウトエディター。
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Google、iCloud、Outlook、Apple リマインダー、Canvas などの LMS の締め切り、Todoist、Asana、Trello をまとめて表示し、メニューバーから素早く追加できるデスクトップカレンダーウィジェット。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [uvim](https://www.uvim.app/) - macOS アプリのテキストフィールドで Vim のモーションと編集コマンドを使えるようにする、オープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/celve/uvim) ![][FREE] ![][NAT]

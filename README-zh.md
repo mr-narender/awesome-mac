@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/zh?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/zh.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac"><b>Metrix.Bar</b> — 对 Codex 或 Claude Code 说「在菜单栏显示我仓库的 Star 数」。</a ><br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac">免费版可同时启用 3 款工具。结账时输入</a > <code>AWESOME-MAC</code> 享 <b>8 折</b>。
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -289,6 +297,7 @@ Awesome Mac
 * [Beyond Compare](http://www.scootersoftware.com/download.php) - 对比两个文件夹或者文件，并将差异以颜色标示。
 * [Breaker](https://github.com/wata/Breaker) - 监控你自己设置的 launchd 任务、cron 任务、文件夹操作和 SwiftBar 插件，出问题时立即通知。 [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - 开源工具，清理 Xcode 留下的 DerivedData、缓存、归档以及旧的模拟器和运行时，释放磁盘空间。 [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+* [Clew](https://github.com/RutaTang/Clew) - 开源的集成理解环境（IUE），用于阅读、探索和理解 AI 生成及人工编写的代码。 [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - 自动编译 Less、Sass、Stylus、CoffeeScript、Jade & Haml等文件。
 * [Cacher](https://www.cacher.io/) - 基于云的团队代码片段管理器，具有Gist同步，VSCode/Atom/Sublime软件包和Mac/Windows/Linux/Web客户端。
 * [Swifka](https://github.com/Ender-Wang/Swifka) - 只读 Kafka 监控工具，可安全查看主题、消息和消费状态。 [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
@@ -411,6 +420,7 @@ Awesome Mac
 * [Proxie](https://proxieapp.com/) - HTTP 调试客户端。 [![][APP]](https://apps.apple.com/cn/app/cellist/id897814548?platform=mac)
 * [Proxyman](https://proxyman.app) - 适用于 macOS 的现代直观 HTTP 调试代理. ![][FREE]
 * [Rockxy](https://rockxy.io) - 用于拦截、查看、修改和重放请求的开源 HTTP(S) 调试代理。 [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - 本地优先的网络监控工具，在交互式世界地图上可视化电脑的互联网连接。 [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - 开源、以会话为中心的网络智能工具，用于在本地捕获实时流量并分析 PCAP/PCAPNG 文件。 [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - 原生开源 Wi-Fi 分析器和网络诊断应用，支持实时频谱扫描、信道拥塞可视化和 BLE 设备追踪。 [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - 世界上最广泛使用的网络协议分析软件。 [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
@@ -867,6 +877,7 @@ Awesome Mac
 * [mu](https://github.com/qybaihe/mu) - 开源编程智能体，提供命令行和桌面端，由小型判定模型做例行判断，比如哪些内容进入上下文、被拦下的命令是不是用户要求的。 [![][OSS]](https://github.com/qybaihe/mu) ![][FREE]
 * [Mudroom](https://github.com/Kernel-Hunter/mudroom) - 开源应用和命令行工具，在 Linux 微虚拟机中基于项目的写时复制克隆运行 Claude Code、Codex 等编程智能体，并可像审查 Pull Request 一样审阅和应用其改动。 [![][OSS]](https://github.com/Kernel-Hunter/mudroom) ![][FREE] ![][NAT]
 * [Murmury](https://github.com/GianlucaBave/murmury) - 在视频通话中根据你自己的文档回答问题的浮动窗口，不会被屏幕共享捕获，语音识别在本机完成。 [![][OSS]](https://github.com/GianlucaBave/murmury) ![][FREE]
+* [MyAgents](https://myagents.io/) - 基于 Tauri 2 的开源（Apache-2.0）本地优先个人 AI 助理工作台，支持多引擎一键接续、零 Token 条件触发定时任务、IM 私聊同步与端到端加密 AgentNet。 [![][OSS]](https://github.com/hAcKlyc/MyAgents) ![][FREE]
 * [Notchi](https://notch.website/?utm_source=awesome-mac&utm_medium=listing&utm_campaign=evergreen) - Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key. [![][OSS]](https://github.com/cyrus-cai/notchi) ![][FREE] ![][NAT]
 * [Octuo](https://www.tutuo.ai/en/octuo/) - 面向 AI、工具与专业服务的个人助理，协调已连接并授权的工具和账号，围绕你的目标跟踪进度并汇总结果。
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - 私密的本地优先 AI 工具，支持本地大模型对话、图像生成、语音听写和记忆搜索，全部在端侧运行。 [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
@@ -1201,6 +1212,7 @@ Awesome Mac
 * [Kantor](https://kantor.paparanai.id) - 原生办公套件（Sheets、Docs、Slides），可打开并保存 Excel、Word 和 PowerPoint 文件。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [KOffice](https://www.kde.org/applications/office/) - 集成化办公套件，包含文字处理器、电子 表格、幻灯片制作、项目管理等多种工具。![][FREE]
 * [Keynote 讲演](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac) - 构建炫目的演示文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac)
+* [LeanDoc](https://abooodbah.github.io/leandoc/) - 开源只读 Word（.docx）文档查看器，按页面显示文档，不会运行宏，也不会获取文档指向的任何内容（macOS 版本为预览版）。 [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
 * [LibreOffice](https://www.libreoffice.org) - 免费开源的办公软件，广泛被用户社区日常使用和测试。[![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/zh-cn/mac) - 微软Office办公套件
 * [Numbers 表格](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac) - 创建令人印象深刻的电子表格。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac)
@@ -1240,6 +1252,7 @@ Awesome Mac
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 开源 Markdown 工作台，可将选定笔记整理为 Wiki，并在 AI 回答中引用原文段落（提供 Apple Silicon 源码预览）。 [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
 * [Joplin](https://joplinapp.org/) - 跨平台开源记事本，支持 Markdown 和待办事项管理。 [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - 开源 Markdown 编辑器，直接编辑本地文件，并隐藏当前编辑行之外的语法标记。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
+* [LeanMark](https://abooodbah.github.io/leanmark/) - 开源只读 Markdown 查看器，离线渲染数学公式和 Mermaid 图表，文件更改时自动重新加载（macOS 版本为预览版）。 [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - macOS 开源 Markdown 编辑器，支持实时预览以及导出为 HTML 或 PDF。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](http://marked2app.com/) - Markdown 文本预览编辑，为所有作家提供一套优雅而强大的工具。
 * [MarkText](https://marktext.app/) - 简单而优雅的 Markdown 编辑器，专注于速度和可用性。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
@@ -1830,6 +1843,7 @@ Awesome Mac
 
 ### 菜单栏工具
 
+* [Metrix.Bar](https://metrix.bar/zh?ref=awesome-mac) - 利用 AI 创建和运行桌面小工具的跨平台应用。
 * [Iris](https://harshwardhangalande.github.io/Iris/) - 原生 macOS 20-20-20 护眼与休息提醒工具，支持液态毛玻璃界面、计划休息日程与触控板触觉反馈。 [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - 适用于 Apple 芯片的轻量菜单栏系统监视器，显示 CPU、内存和温度，可关闭不用的应用，并支持手动调节风扇转速。 [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - 在菜单栏和刘海中显示 AI 编程代理（Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI）的实时状态，并可一键允许或拒绝 Claude Code、Codex 和 Copilot 的权限请求。 [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
@@ -1843,6 +1857,7 @@ Awesome Mac
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - 适用于 macOS 27 的菜单栏管理工具，按应用隐藏图标，并可通过点击、悬停或快捷键重新显示。 [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com) - 组织或隐藏Mac上的菜单栏图标。
 * [Bartu](https://github.com/bvrtu/bartu) - 开源的刘海动态岛，集中显示 macOS 和 iPhone 通知、正在播放、实时活动、文件暂存架、剪贴板历史以及编程代理的状态卡片。 [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
+* [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - 极简纯 Objective-C 原生菜单栏倒计时与番茄钟工具（约 13 MB 内存、空闲 0.0% CPU、220 KB 通用二进制），支持自定义预设、进度细线和 URL Scheme 自动化。 [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - 仅在本地 AI 编程智能体工作时让 Mac 保持唤醒，工作一停，Mac 即可照常进入睡眠。 ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
 * [Candela](https://candela.fyi) - 照看外接显示器的菜单栏应用：OLED 防烧屏、面板健康记录，以及亮度、音量和对比度的日常控制。 [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - 适用于 macOS 27 的菜单栏管理工具，把图标（包括被刘海挡住的图标）收进点击水豚图标打开的面板。 [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
@@ -1917,6 +1932,7 @@ Awesome Mac
 * [Itsytv](https://itsytv.app/) - 从菜单栏控制 Apple TV。[![][OSS]](https://github.com/nickustinov/itsytv-macos) ![][FREE]
 * [Keelhaven](https://keelhaven.app) - 按计划把文件夹加密备份到本地磁盘、S3、SFTP 或 REST 服务器的菜单栏工具。 [![][OSS]](https://github.com/shenxianpeng/keelhaven) ![][FREE]
 * [KeyStats](https://keystats.vercel.app) - 统计每日按键、点击、移动和滚动数据的菜单栏工具。 [![][OSS]](https://github.com/debugtheworldbot/keyStats) ![][FREE]
+* [Knot](https://github.com/jackPanyj/knot) - 开源菜单栏工具箱，集成带小组件的启动器、截图、录屏、翻译、实时双语字幕、格式转换、剪贴板历史和两步验证码。 [![][OSS]](https://github.com/jackPanyj/knot) ![][FREE] ![][NAT]
 * [Ledge](https://ledgeapp.dev) - 将刘海区域变成灵动岛风格的状态区，显示正在播放、计时器、下一场会议、天气、备忘录和保持唤醒（需 macOS 26+）。[![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
 * [Logoer](https://github.com/lihaoyun6/Logoer) - 更换 macOS 菜单栏苹果 Logo 样式的小工具。[![][OSS]](https://github.com/lihaoyun6/Logoer) ![][FREE]
 * [LogoLight](https://logolight.app) - 从菜单栏关闭、调暗配备 PROLED XDR 显示屏的 MacBook Pro 背面的发光 Apple 标志，或为它添加呼吸等动画效果。[![][OSS]](https://github.com/Ark0N/LogoLight) ![][FREE] ![][NAT]
@@ -1985,6 +2001,8 @@ Awesome Mac
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - 将 MacBook 刘海变成灵动岛，提供媒体控制、音量和亮度提示、通知、信息、iPhone 通话、日历、天气、计时器和文件暂存架。 [![][OSS]](https://github.com/veaceslavmafteiaevoluta/yana) ![][FREE] ![][NAT]
 * [YummyOrange](https://yummyorange.com) - 菜单栏文件轮盘：拖动文件时按 Shift、Command 或 Option，把文件放到花瓣上即可转换格式、编辑 PDF 文字、压缩、剪辑，或从 YouTube、Instagram 链接保存视频。 [![][OSS]](https://github.com/furqan4545/yummyorange) ![][FREE] ![][NAT]
 
+* [Zone](https://zoneatwork.com/zh-Hans/) - 开源坐姿提醒工具，在 Mac 本地处理摄像头画面，坐姿变低时轻轻提醒你。 [![][OSS]](https://github.com/poltergeist25/zone) ![][FREE] ![][NAT]
+
 ### 待办事项工具
 
 * [2Do](http://www.2doapp.com/) - 比较好的 TODO 应用程序。
@@ -2020,6 +2038,7 @@ Awesome Mac
 * [Trace](https://trace.techulus.xyz) - 开源的 Spotlight 替代品和快捷工具套件。 [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - 自动记录应用、窗口、文件和网页的时间追踪工具，数据全部保存在本机。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - 通过一个面板来帮助你高效管理所有项目信息。[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
+* [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - 菜单栏时间块规划工具，提供看板、工作计时和 AI 助手，并内置 MCP 服务器，可与 Claude 等 AI 工具配合使用。 [![][OSS]](https://github.com/shahriarpshuvo/tymbloc) ![][FREE]
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台的截止日期以及 Todoist、Asana、Trello，并支持菜单栏快速添加。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [uvim](https://www.uvim.app/) - 开源菜单栏应用，让 macOS 应用的文本框支持 Vim 的移动与编辑命令。 [![][OSS]](https://github.com/celve/uvim) ![][FREE] ![][NAT]
 * [UsageOS](https://usageos.app/) - 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。 [![][OSS]](https://github.com/f-gozie/usage-os) ![][FREE]

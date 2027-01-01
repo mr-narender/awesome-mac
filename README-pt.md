@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Peça ao Codex ou ao Claude Code: “Mostre a contagem de estrelas do meu repositório na barra de menus.”</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">Execute 3 ferramentas ao mesmo tempo gratuitamente. Economize <b>20%</b> com o código</a > <code>AWESOME-MAC</code>.
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -242,6 +250,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Kantor](https://kantor.paparanai.id) - Suíte de escritório nativa (Sheets, Docs, Slides) que abre e salva arquivos do Excel, Word e PowerPoint. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Crie apresentações impressionantes. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
+* [LeanDoc](https://abooodbah.github.io/leandoc/) - Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia). [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
 * [LibreOffice](https://www.libreoffice.org) - Software de escritório gratuito e de código aberto, usado e testado diariamente por uma grande comunidade. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/en-us/mac/microsoft-office-for-mac) - Inconfundivelmente Office, projetado para Mac. [![][APP]](https://www.apple.com/search/office?page=1&sel=accessories&f=software#!&f=software&fh=4649)
 * [Numbers](https://apps.apple.com/app/numbers/id361304891?platform=mac) - Crie planilhas impressionantes. ![][FREE] [![][APP]](https://apps.apple.com/app/numbers/id361304891?platform=mac)
@@ -261,6 +270,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [iA Writer](https://ia.net/writer/) - App de escrita com foco em simplicidade e design.
 * [Imark](https://github.com/migsilva89/imark) - Leitor de Markdown de código aberto que armazena seus comentários dentro do próprio documento como comentários HTML. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE] ![][NAT]
 * [JustMD](https://justmd.nuta.life/) - Editor de Markdown de código aberto para arquivos locais que oculta a sintaxe fora da linha que está sendo editada. [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
+* [LeanMark](https://abooodbah.github.io/leanmark/) - Visualizador de Markdown somente leitura e de código aberto que renderiza fórmulas matemáticas e diagramas Mermaid offline e recarrega quando o arquivo muda (a versão para macOS é uma prévia). [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - Editor de Markdown de código aberto para macOS com pré-visualização ao vivo e exportação para HTML/PDF. [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](https://marked2app.com/) - Esta é a pré-visualização de Markdown com um conjunto elegante e poderoso de ferramentas para todos os escritores.
 * [MarkText](https://github.com/marktext/marktext) - Editor de markdown de nova geração, executado nas plataformas macOS, Windows e Linux. [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
@@ -470,6 +480,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Breaker](https://github.com/wata/Breaker) - Monitora os jobs do launchd, jobs do cron, Ações de Pasta e plugins do SwiftBar que você configurou e notifica quando um deles falha. [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [Cacher](https://www.cacher.io/) - Gerenciador de trechos de código na nuvem com sincronização via Gist e suporte a múltiplas plataformas.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Um assistente completo e multiplataforma para desktop para Claude Code, Codex, OpenCode e agentes de programação com IA. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
+* [Clew](https://github.com/RutaTang/Clew) - Ambiente Integrado de Compreensão (IUE) de código aberto para ler, explorar e entender código gerado por IA e escrito por pessoas. [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - Ferramenta de desenvolvimento web para compilar e atualizar automaticamente.
 * [CodeMenu](https://extiri.com/codemenu.html) - Gerenciador avançado de snippets com integração à IDE, busca em linguagem natural e muito mais.
 * [Conduktor](https://www.conduktor.io) - Cliente desktop para Kafka.  ![][FREE]
@@ -594,6 +605,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Proxyman](https://proxyman.app) - Proxy de depuração HTTP moderno e intuitivo para macOS. ![][FREE]
 * [Rockxy](https://rockxy.io) - Proxy de depuração HTTP(S) de código aberto para interceptar, inspecionar, modificar e reenviar requisições. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Aplicativo para monitorar o tráfego da sua rede com conforto. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - Monitor de rede local-first que visualiza as conexões de internet do seu computador em um mapa-múndi interativo. [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - Inteligência de rede de código aberto baseada em sessões para capturar tráfego em tempo real e investigar arquivos PCAP/PCAPNG localmente. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - Analisador de Wi-Fi e aplicativo de diagnóstico de rede nativo e de código aberto, com varredura de espectro em tempo real, visualização de congestionamento de canais e rastreamento de dispositivos BLE. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - O analisador de protocolos de rede mais renomado e amplamente utilizado. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
@@ -1565,6 +1577,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas da Barra de Menus
 
+* [Metrix.Bar](https://metrix.bar/?ref=awesome-mac) - App multiplataforma para criar e executar miniapps de desktop com IA.
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - App somente leitura da barra de menus que mostra o espaço em disco, processos em segundo plano, servidores MCP e itens de início de sessão que as ferramentas de codificação com IA deixam no seu Mac, com um registro para cada atualização. [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
 * [AI Meter](https://github.com/getguruhat/ai-meter) - Mostra o uso restante do Claude Code ou Codex e o horário de reinício na barra de menus. [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
 * [AI Token Bar](https://serefkaynak.github.io/AITokenBar/) - Mostra os limites dos planos do Claude e do ChatGPT como dois anéis na barra de menus, com tokens, custo, orçamentos e histórico do Claude Code, Codex, Copilot, Gemini CLI e outras ferramentas de IA. [![][OSS]](https://github.com/serefkaynak/AITokenBar) ![][FREE] ![][NAT]
@@ -1575,6 +1588,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - Gerenciador da barra de menus para macOS 27 que oculta ícones por app e os exibe com um clique, passagem do mouse ou atalho. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com) - Organize ou oculte ícones da barra de menus no seu Mac.
 * [Bartu](https://github.com/bvrtu/bartu) - Dynamic Island de código aberto para o notch com notificações do macOS e do iPhone, Tocando Agora, atividades ao vivo, prateleira de arquivos, histórico da área de transferência e cartões de status para agentes de código. [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
+* [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - Temporizador regressivo e Pomodoro nativo ultraminimalista em Objective-C puro para a barra de menus (~13 MB de RAM, 0,0% de CPU ociosa, binário universal de 220 KB) com predefinições personalizáveis, barra de progresso fina e automação via URL scheme. [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - Mantém seu Mac acordado somente enquanto um agente local de codificação com IA estiver trabalhando, e permite que ele entre em repouso assim que o trabalho terminar. ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
 * [Candela](https://candela.fyi) - Cuidado com telas para monitores externos: proteção contra queimadura de OLED, histórico de saúde do painel e controles de brilho, volume e contraste do dia a dia. [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - Gerenciador da barra de menus para macOS 27 que oculta ícones, inclusive os escondidos atrás do notch, em um painel aberto pelo ícone da capivara. [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
@@ -1633,6 +1647,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Itsytv](https://itsytv.app/) - Controle sua Apple TV pela barra de menus. [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)
 * [Keelhaven](https://keelhaven.app) - App da barra de menus que executa backups agendados e criptografados com restic para um disco local, S3, SFTP ou um servidor REST. [![][OSS]](https://github.com/shenxianpeng/keelhaven) ![][FREE]
 * [KeyStats](https://keystats.vercel.app) - Rastreador na barra de menus de teclas digitadas, cliques, movimento e rolagem diários. [![][OSS]](https://github.com/debugtheworldbot/keyStats) ![][FREE]
+* [Knot](https://github.com/jackPanyj/knot) - Kit de ferramentas de código aberto para a barra de menus com lançador com widgets, capturas de tela, gravação de tela, tradução, legendas bilíngues ao vivo, conversão de arquivos, histórico da área de transferência e códigos de autenticação em dois fatores. [![][OSS]](https://github.com/jackPanyj/knot) ![][FREE] ![][NAT]
 * [Later](https://getlater.app/) - Salve todos os seus apps do Mac para depois com um clique. [![][OSS]](https://github.com/alyssaxuu/later/) ![][FREE]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - Neve que se acumula sobre as janelas e pode seguir o tempo real, com um monte de neve que serve de temporizador de foco, luzes de Ano Novo que tocam ao passar o mouse e um boneco de neve. [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Ledge](https://ledgeapp.dev) - Transforma o notch do MacBook em uma área de status estilo Dynamic Island para reprodução atual, timers, sua próxima reunião, clima, notas e Keep Awake (macOS 26+). [![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
