@@ -5,9 +5,110 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:33:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SeeU</title>
+      <link>https://github.com/Mr-Bingoo/seeu-computeruse</link>
+      <guid isPermaLink="false">41160c10dd933797d5d5d18c7bec0826a05f963c:SeeU</guid>
+      <pubDate>Fri, 01 Jan 2027 17:33:42 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: SeeU
+Description: 开源的 MCP 服务器和 Python 库，让 AI 在后台操作 Mac 应用、Safari 和 Chrome 标签页以及 iPhone 镜像，每一步都会核对结果。
+Open Source: https://github.com/Mr-Bingoo/seeu-computeruse
+Commit: Add SeeU to AI Tools (EN/ZH/JA/KO/PT) (#6333)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41160c10dd933797d5d5d18c7bec0826a05f963c</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: SeeU<br/>Description: 开源的 MCP 服务器和 Python 库，让 AI 在后台操作 Mac 应用、Safari 和 Chrome 标签页以及 iPhone 镜像，每一步都会核对结果。<br/>Open Source: https://github.com/Mr-Bingoo/seeu-computeruse<br/>Commit: Add SeeU to AI Tools (EN/ZH/JA/KO/PT) (#6333)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41160c10dd933797d5d5d18c7bec0826a05f963c]]></content:encoded>
+    </item>
+    <item>
+      <title>MacTouch</title>
+      <link>https://github.com/kashmeister/mactouch</link>
+      <guid isPermaLink="false">9d722c43630aab3dcf33a30a184f51d785f83f2b:MacTouch</guid>
+      <pubDate>Fri, 01 Jan 2027 17:30:31 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: MacTouch
+Description: 让 USB 触摸屏显示器在 Mac 上可用的驱动，支持多点触控手势、校准和按屏幕设置。
+Open Source: https://github.com/kashmeister/mactouch
+Commit: Add MacTouch to System Related Tools (#6332)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9d722c43630aab3dcf33a30a184f51d785f83f2b</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: MacTouch<br/>Description: 让 USB 触摸屏显示器在 Mac 上可用的驱动，支持多点触控手势、校准和按屏幕设置。<br/>Open Source: https://github.com/kashmeister/mactouch<br/>Commit: Add MacTouch to System Related Tools (#6332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9d722c43630aab3dcf33a30a184f51d785f83f2b]]></content:encoded>
+    </item>
+    <item>
+      <title>Honeyguide</title>
+      <link>https://github.com/anton15656/Honeyguide</link>
+      <guid isPermaLink="false">e201dcaa5dc5124e8205feea0720fd14ff1daa03:Honeyguide</guid>
+      <pubDate>Fri, 01 Jan 2027 17:21:15 GMT</pubDate>
+      <category>教育</category>
+      <description>Category: 教育
+App: Honeyguide
+Description: 帮助你学会任何应用的开源助手：提出问题，它会直接在屏幕上指出答案或一步步引导你，使用你已有的 Claude 或 ChatGPT 订阅，或本地模型。
+Open Source: https://github.com/anton15656/Honeyguide
+Commit: Add Honeyguide to Education in all four READMEs (#6331)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e201dcaa5dc5124e8205feea0720fd14ff1daa03</description>
+      <content:encoded><![CDATA[Category: 教育<br/>App: Honeyguide<br/>Description: 帮助你学会任何应用的开源助手：提出问题，它会直接在屏幕上指出答案或一步步引导你，使用你已有的 Claude 或 ChatGPT 订阅，或本地模型。<br/>Open Source: https://github.com/anton15656/Honeyguide<br/>Commit: Add Honeyguide to Education in all four READMEs (#6331)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e201dcaa5dc5124e8205feea0720fd14ff1daa03]]></content:encoded>
+    </item>
+    <item>
+      <title>TouchSnap</title>
+      <link>https://usmannoor90.github.io/touchsnap/</link>
+      <guid isPermaLink="false">ea925a2aa16b1b3eaf1cd0394bd569ab6bef55b7:TouchSnap</guid>
+      <pubDate>Fri, 01 Jan 2027 17:17:53 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: TouchSnap
+Description: 轻点即时点按，轻点拖移时手指一抬起就立即放下，还支持在访达中剪切和粘贴文件。
+Website: https://usmannoor90.github.io/touchsnap/
+Open Source: https://github.com/usmannoor90/touchsnap
+Commit: Add TouchSnap to Menu Bar Tools (#6329)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea925a2aa16b1b3eaf1cd0394bd569ab6bef55b7</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: TouchSnap<br/>Description: 轻点即时点按，轻点拖移时手指一抬起就立即放下，还支持在访达中剪切和粘贴文件。<br/>Website: https://usmannoor90.github.io/touchsnap/<br/>Open Source: https://github.com/usmannoor90/touchsnap<br/>Commit: Add TouchSnap to Menu Bar Tools (#6329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea925a2aa16b1b3eaf1cd0394bd569ab6bef55b7]]></content:encoded>
+    </item>
+    <item>
+      <title>Crimson Download Manager</title>
+      <link>https://github.com/arsch4n/Softwares/tree/main/Crimson%20Download%20Manager</link>
+      <guid isPermaLink="false">d5a6ef06a4e106cb6f2bf508cf8205d796c3bf39:Crimson Download Manager</guid>
+      <pubDate>Fri, 01 Jan 2027 16:33:19 GMT</pubDate>
+      <category>下载工具</category>
+      <description>Category: 下载工具
+App: Crimson Download Manager
+Description: 支持多连接分段下载、暂停续传、定时队列和浏览器扩展集成的开源 HTTP/HTTPS 下载管理器。
+Open Source: https://github.com/arsch4n/Softwares
+Commit: Add Crimson Download Manager to Download Management Tools (#6328)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5a6ef06a4e106cb6f2bf508cf8205d796c3bf39</description>
+      <content:encoded><![CDATA[Category: 下载工具<br/>App: Crimson Download Manager<br/>Description: 支持多连接分段下载、暂停续传、定时队列和浏览器扩展集成的开源 HTTP/HTTPS 下载管理器。<br/>Open Source: https://github.com/arsch4n/Softwares<br/>Commit: Add Crimson Download Manager to Download Management Tools (#6328)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5a6ef06a4e106cb6f2bf508cf8205d796c3bf39]]></content:encoded>
+    </item>
+    <item>
+      <title>SoloMD</title>
+      <link>https://solomd.app/zh</link>
+      <guid isPermaLink="false">d501ffb7ebf7d6ad882c851d9bf265517b3ed8d5:SoloMD</guid>
+      <pubDate>Fri, 01 Jan 2027 16:24:36 GMT</pubDate>
+      <category>阅读与写作工具 / Markdown</category>
+      <description>Category: 阅读与写作工具 / Markdown
+App: SoloMD
+Description: 基于 Tauri 2 + Rust 构建的免费开源本地优先 Markdown 编辑器与知识库，支持整篇笔记无损思维导图、Excalidraw/tldraw 白板、五端端到端加密同步、免 Pandoc 多格式导出及 16 工具 MCP 服务。
+Website: https://solomd.app/zh
+Open Source: https://github.com/zhitongblog/solomd
+App Store: https://apps.apple.com/cn/app/id6762498874
+Commit: Add SoloMD to Markdown Tools (#6326)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d501ffb7ebf7d6ad882c851d9bf265517b3ed8d5</description>
+      <content:encoded><![CDATA[Category: 阅读与写作工具 / Markdown<br/>App: SoloMD<br/>Description: 基于 Tauri 2 + Rust 构建的免费开源本地优先 Markdown 编辑器与知识库，支持整篇笔记无损思维导图、Excalidraw/tldraw 白板、五端端到端加密同步、免 Pandoc 多格式导出及 16 工具 MCP 服务。<br/>Website: https://solomd.app/zh<br/>Open Source: https://github.com/zhitongblog/solomd<br/>App Store: https://apps.apple.com/cn/app/id6762498874<br/>Commit: Add SoloMD to Markdown Tools (#6326)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d501ffb7ebf7d6ad882c851d9bf265517b3ed8d5]]></content:encoded>
+    </item>
+    <item>
+      <title>ThermalBar</title>
+      <link>https://github.com/evilork/thermalbar</link>
+      <guid isPermaLink="false">8fef4931f7e980ce6a89d998a2a84757c349bb3c:ThermalBar</guid>
+      <pubDate>Fri, 01 Jan 2027 16:13:49 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: ThermalBar
+Description: 适用于 Apple Silicon 的菜单栏温度监控工具，同时显示功耗、内存压力和过热降频，并可导出历史记录。
+Open Source: https://github.com/evilork/thermalbar
+Commit: Add ThermalBar to System Related Tools (#4186)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: ThermalBar<br/>Description: 适用于 Apple Silicon 的菜单栏温度监控工具，同时显示功耗、内存压力和过热降频，并可导出历史记录。<br/>Open Source: https://github.com/evilork/thermalbar<br/>Commit: Add ThermalBar to System Related Tools (#4186)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c]]></content:encoded>
+    </item>
     <item>
       <title>Metrix.Bar</title>
       <link>https://metrix.bar/zh?ref=awesome-mac</link>
@@ -641,109 +742,6 @@ Open Source: https://github.com/dvd90/hone
 Commit: Add Hone to AI Tools (#6207)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea47546869ba300487f0a79534a2847aff4ff7fc</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Hone<br/>Description: 在任意应用中选中文本后按快捷键，即可改进提示词或执行 AI 文本操作（改写、校对、翻译及自定义操作），使用你已有的 Claude、ChatGPT 或 Gemini 订阅，或 API 密钥。<br/>Open Source: https://github.com/dvd90/hone<br/>Commit: Add Hone to AI Tools (#6207)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea47546869ba300487f0a79534a2847aff4ff7fc]]></content:encoded>
-    </item>
-    <item>
-      <title>Vahren</title>
-      <link>https://vahren.rall.digital/</link>
-      <guid isPermaLink="false">1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc:Vahren</guid>
-      <pubDate>Sun, 27 Dec 2026 13:36:26 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Vahren
-Description: 本地优先的加密私密 AI 聊天、纯内存临时聊天与 XChaCha20-Poly1305 加密个人保险库（笔记、PDF、语音备忘录），内置 Apple Silicon Metal 本地模型、Touch ID 解锁与可选端到端加密同步。
-Website: https://vahren.rall.digital/
-Open Source: https://github.com/ericrall/vahren
-Commit: Add Vahren to AI Tools in four languages (#6205)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Vahren<br/>Description: 本地优先的加密私密 AI 聊天、纯内存临时聊天与 XChaCha20-Poly1305 加密个人保险库（笔记、PDF、语音备忘录），内置 Apple Silicon Metal 本地模型、Touch ID 解锁与可选端到端加密同步。<br/>Website: https://vahren.rall.digital/<br/>Open Source: https://github.com/ericrall/vahren<br/>Commit: Add Vahren to AI Tools in four languages (#6205)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc]]></content:encoded>
-    </item>
-    <item>
-      <title>Corbase</title>
-      <link>https://corbase.app</link>
-      <guid isPermaLink="false">26444bdb63e092534973ca65bca633d514dc4b03:Corbase</guid>
-      <pubDate>Sun, 27 Dec 2026 13:24:58 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: Corbase
-Description: 本地优先的 Apple Health 恢复、睡眠与耐力训练桌面分析应用，内置 DuckDB 数据库。
-Website: https://corbase.app
-Open Source: https://github.com/apogex/corbase
-Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Corbase<br/>Description: 本地优先的 Apple Health 恢复、睡眠与耐力训练桌面分析应用，内置 DuckDB 数据库。<br/>Website: https://corbase.app<br/>Open Source: https://github.com/apogex/corbase<br/>Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03]]></content:encoded>
-    </item>
-    <item>
-      <title>Skyrocket</title>
-      <link>https://skyrocket-downloads.pages.dev/</link>
-      <guid isPermaLink="false">0f5edf5422d5a4938bdc86e4f5f9109726b491de:Skyrocket</guid>
-      <pubDate>Sat, 26 Dec 2026 21:11:31 GMT</pubDate>
-      <category>金融</category>
-      <description>Category: 金融
-App: Skyrocket
-Description: Mac 桌面股价小窗，查看价格和分时，到价提醒。
-Website: https://skyrocket-downloads.pages.dev/
-Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
-Commit: Add Skyrocket (#6201)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
-      <content:encoded><![CDATA[Category: 金融<br/>App: Skyrocket<br/>Description: Mac 桌面股价小窗，查看价格和分时，到价提醒。<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
-    </item>
-    <item>
-      <title>Riffle</title>
-      <link>https://github.com/khlq29/riffle</link>
-      <guid isPermaLink="false">82a5926f834527dd79f266a7164e185d2f5e14fe:Riffle</guid>
-      <pubDate>Sat, 26 Dec 2026 21:05:35 GMT</pubDate>
-      <category>设计和产品 / 其它工具</category>
-      <description>Category: 设计和产品 / 其它工具
-App: Riffle
-Description: 开源全屏照片查看器：打开一张照片后，轻扫、滚动或按方向键即可浏览整个文件夹。
-Open Source: https://github.com/khlq29/riffle
-Commit: Add Riffle to Other Tools (#6200)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 其它工具<br/>App: Riffle<br/>Description: 开源全屏照片查看器：打开一张照片后，轻扫、滚动或按方向键即可浏览整个文件夹。<br/>Open Source: https://github.com/khlq29/riffle<br/>Commit: Add Riffle to Other Tools (#6200)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe]]></content:encoded>
-    </item>
-    <item>
-      <title>Shotty</title>
-      <link>https://sanyyxx.github.io/Shotty/</link>
-      <guid isPermaLink="false">c5b0c852b095dcff78094e39acc606e7ada8cca7:Shotty</guid>
-      <pubDate>Sat, 26 Dec 2026 21:04:46 GMT</pubDate>
-      <category>设计和产品 / 截图工具</category>
-      <description>Category: 设计和产品 / 截图工具
-App: Shotty
-Description: 开源截图工具，截图直接进入剪贴板，带可拖出的悬浮历史面板，支持滚动截屏、模糊、OCR 以及 GIF 或 MP4 录屏。
-Website: https://sanyyxx.github.io/Shotty/
-Open Source: https://github.com/sanyyxx/Shotty
-Commit: Add Shotty to Screenshot Tools (#6199)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 截图工具<br/>App: Shotty<br/>Description: 开源截图工具，截图直接进入剪贴板，带可拖出的悬浮历史面板，支持滚动截屏、模糊、OCR 以及 GIF 或 MP4 录屏。<br/>Website: https://sanyyxx.github.io/Shotty/<br/>Open Source: https://github.com/sanyyxx/Shotty<br/>Commit: Add Shotty to Screenshot Tools (#6199)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7]]></content:encoded>
-    </item>
-    <item>
-      <title>SparkLine Studio</title>
-      <link>https://sparkline.studio/en/</link>
-      <guid isPermaLink="false">fff694f5fdfa7fb98d4b15f000a0a4812d9a5299:SparkLine Studio</guid>
-      <pubDate>Sat, 26 Dec 2026 14:11:23 GMT</pubDate>
-      <category>设计和产品 / 设计工具</category>
-      <description>Category: 设计和产品 / 设计工具
-App: SparkLine Studio
-Description: 用于激光切割和雕刻的开源二维 CAD 软件。
-Website: https://sparkline.studio/en/
-Open Source: https://github.com/FerX/sparkline-studio
-Commit: Add SparkLine Studio to Design Tools (#6190)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 设计工具<br/>App: SparkLine Studio<br/>Description: 用于激光切割和雕刻的开源二维 CAD 软件。<br/>Website: https://sparkline.studio/en/<br/>Open Source: https://github.com/FerX/sparkline-studio<br/>Commit: Add SparkLine Studio to Design Tools (#6190)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299]]></content:encoded>
-    </item>
-    <item>
-      <title>Meet Float</title>
-      <link>https://github.com/chdominguez/meet-float</link>
-      <guid isPermaLink="false">9c729106259dbaafecc4dfd94475c291f4204b10:Meet Float</guid>
-      <pubDate>Sat, 26 Dec 2026 12:17:04 GMT</pubDate>
-      <category>通信</category>
-      <description>Category: 通信
-App: Meet Float
-Description: 开源的 Safari 版 Google Meet 置顶悬浮窗，带通话控制按钮。
-Open Source: https://github.com/chdominguez/meet-float
-Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10</description>
-      <content:encoded><![CDATA[Category: 通信<br/>App: Meet Float<br/>Description: 开源的 Safari 版 Google Meet 置顶悬浮窗，带通话控制按钮。<br/>Open Source: https://github.com/chdominguez/meet-float<br/>Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10]]></content:encoded>
     </item>
   </channel>
 </rss>
